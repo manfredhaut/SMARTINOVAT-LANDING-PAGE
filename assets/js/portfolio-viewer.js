@@ -695,7 +695,7 @@
     return 'pt';
   }
 
-  var LANDINGS_VERSION = '20261218b';
+  var LANDINGS_VERSION = '20261218e';
 
   function resolveAppUrl(fileName) {
     var prefix =
@@ -780,6 +780,34 @@
       }
     }
     return null;
+  }
+
+  // logomarca de cada app, como aparece no cabeçalho dele (fundo original)
+  var APP_LOGOS = {
+    produthivia: '#eff7fa',
+    capacittai: '#ffffff',
+    presenthia: '#fbf8f4',
+    eckkoai: '#f8f8f8',
+    strikeflow3: '#faf8f3',
+    edumaxia: '#f8fafd',
+    bellavitia: '#fbf8f2',
+    solochordys: '#fbf7f0',
+    parthituria: '#faf8f1',
+    ohmnitouria: '#faf8f3',
+    vittoriai: '#f2f2f0'
+  };
+
+  function getAppArtHtml(app) {
+    var bg = APP_LOGOS[app.slug];
+    if (!bg) {
+      return '<div class="sp-card__art">' + getAppGraphicSvg(app.graphicType, app.accent) + '</div>';
+    }
+    return (
+      '<div class="sp-card__art sp-card__art--logo" style="background:' + bg + '">' +
+      '<img class="sp-card__logo" src="' + escapeHtml(resolveAppUrl('assets/images/logos/' + app.slug + '.webp')) + '"' +
+      ' alt="' + escapeHtml(app.name) + '" width="480" height="180" loading="lazy" decoding="async">' +
+      '</div>'
+    );
   }
 
   function getAppGraphicSvg(type, accent) {
@@ -1013,9 +1041,7 @@
       escapeHtml(copy.tagline) +
       '</p>' +
       '</div>' +
-      '<div class="sp-card__art">' +
-      getAppGraphicSvg(app.graphicType, app.accent) +
-      '</div>' +
+      getAppArtHtml(app) +
       '<span class="sp-card__hover-cue">' +
       escapeHtml(dict.liveCue) +
       '</span>' +

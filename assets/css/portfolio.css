@@ -660,6 +660,31 @@
   transform: translateY(-2px);
 }
 
+.sp-card__art--logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 176px;
+  height: 104px;
+  padding: 7px;
+  border-color: rgba(var(--app-accent-rgb), 0.34);
+  overflow: hidden;
+}
+
+.sp-card__logo {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.sp-card__viewport:has(.sp-card__art--logo) {
+  grid-template-columns: minmax(0, 1fr) 176px;
+}
+
 .sp-card__graphic {
   display: block;
   width: 100%;
@@ -700,6 +725,15 @@
   .sp-card__art {
     width: 100%;
     max-width: 200px;
+  }
+
+  .sp-card__viewport:has(.sp-card__art--logo) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sp-card__art--logo {
+    width: 100%;
+    max-width: 240px;
   }
 }
 
