@@ -14,14 +14,14 @@
       stripNoteRest:
         ' — arquitetura de nova geração sustentada por +30 anos de expertise industrial real. ',
       stripAnchor: 'Solicitar projeto sob medida →',
-      mockupBadge: 'Demo Interativa • Aplicação Mocada',
+      mockupBadge: 'Demonstração interativa • offline',
       mockupShort: 'demo interativa',
       counterAll: '11 de 11 aplicações demonstrativas exibidas',
       counterFiltered: function (n) {
         return 'Exibindo ' + n + ' de 11 aplicações';
       },
       filterToolbarAria: 'Filtrar aplicações por eixo de solução',
-      searchPlaceholder: 'Buscar por dor, stack, Keycloak, IA...',
+      searchPlaceholder: 'Buscar por dor, módulo, setor, IA...',
       searchAria: 'Buscar entre as 11 aplicações do portfólio',
       clearSearch: 'Limpar busca',
       emptyTitle: 'Nenhuma aplicação encontrada para esse filtro',
@@ -34,7 +34,7 @@
       },
       painLabel: 'Dor Operacional Resolvida',
       modulesLabel: 'Módulos Demonstrados',
-      proofStrong: 'Arquitetura & Prova Técnica:',
+      proofStrong: 'Como foi construída:',
       btnPreview: 'Abrir preview',
       btnFullPage: 'Página completa ↗',
       navGroupAria: 'Navegar entre as 11 aplicações',
@@ -50,7 +50,7 @@
       sidebarAria: 'Resumo executivo da aplicação',
       reloadBtn: '↻ Recarregar',
       reloadTitle: 'Recarregar página demonstrativa',
-      localPreviewLabel: 'Aplicação Mocada Local',
+      localPreviewLabel: 'Demonstração offline',
       loadingApp: function (name) {
         return 'Carregando demo interativa de ' + name + '...';
       },
@@ -60,7 +60,7 @@
       sbWhatHeading: 'O que a aplicação faz',
       sbPainHeading: 'Dor que resolve',
       sbModulesHeading: 'Módulos demonstrados',
-      sbProofHeading: 'Arquitetura & Prova Técnica',
+      sbProofHeading: 'Como foi construída',
       sbConsultBtn: 'Conversar sobre solução similar',
       categories: {
         all: 'Todas',
@@ -76,14 +76,14 @@
       stripNoteRest:
         ' — next-generation software architecture backed by 30+ years of real industrial expertise. ',
       stripAnchor: 'Request a custom solution →',
-      mockupBadge: 'Interactive Mockup • Local Demo',
+      mockupBadge: 'Interactive demo • offline',
       mockupShort: 'interactive demo',
       counterAll: 'Showing all 11 interactive application demos',
       counterFiltered: function (n) {
         return 'Showing ' + n + ' of 11 applications';
       },
       filterToolbarAria: 'Filter applications by solution axis',
-      searchPlaceholder: 'Search by pain point, stack, Keycloak, AI...',
+      searchPlaceholder: 'Search by pain point, module, industry, AI...',
       searchAria: 'Search across the 11 portfolio applications',
       clearSearch: 'Clear search',
       emptyTitle: 'No applications match this filter',
@@ -96,7 +96,7 @@
       },
       painLabel: 'Operational Pain Solved',
       modulesLabel: 'Demonstrated Modules',
-      proofStrong: 'Architecture & Technical Proof:',
+      proofStrong: 'How it was built:',
       btnPreview: 'Open preview',
       btnFullPage: 'Full page ↗',
       navGroupAria: 'Navigate across the 11 applications',
@@ -112,17 +112,17 @@
       sidebarAria: 'Executive application summary',
       reloadBtn: '↻ Reload',
       reloadTitle: 'Reload demonstration page',
-      localPreviewLabel: 'Local Interactive Mockup',
+      localPreviewLabel: 'Offline demo',
       loadingApp: function (name) {
         return 'Loading interactive demo for ' + name + '...';
       },
       iframeTitle: function (name) {
-        return 'Interactive preview — ' + name + ' (Interactive Mockup)';
+        return 'Interactive preview — ' + name + ' (Interactive demo)';
       },
       sbWhatHeading: 'What the application does',
       sbPainHeading: 'Business pain solved',
       sbModulesHeading: 'Demonstrated modules',
-      sbProofHeading: 'Architecture & Technical Proof',
+      sbProofHeading: 'How it was built',
       sbConsultBtn: 'Discuss a similar solution',
       categories: {
         all: 'All',
@@ -153,42 +153,42 @@
       accentRgb: '29, 183, 196',
       graphicType: 'matrix',
       pt: {
-        axis: 'Diagnóstico',
-        tagline: 'Gêmeo de processo & priorização com prova',
+        axis: 'Diagnóstico de Processos',
+        tagline: 'Diagnóstico, plano e ganho com prova, por processos',
         summary:
-          'Plataforma de produtividade empresarial apoiada em IA que conduz do mapeamento por processos ao plano priorizado, conectando diagnóstico, simulação e comprovação de ganho.',
+          'Mapeia a empresa por processos, mostra onde está o desperdício e monta um plano priorizado em ciclos de 90 dias. O processo pode ser contado falando, gravando ou por foto, e cada ganho só conta quando tem evidência.',
         pain:
-          'A organização não sabe por qual gargalo começar e precisa comprovar o retorno operacional antes de escalar investimentos em automação e IA.',
+          'A empresa não sabe por qual gargalo começar e precisa provar o retorno antes de investir em automação e IA.',
         modules: [
-          'Entrevista Guiada',
-          'Gêmeo de Processo',
+          'Roteiro por Segmento',
+          'Captura por Voz, Vídeo e Foto',
+          'Mapa da Empresa',
           'Matriz de Priorização',
-          'Roteiro & Ficha',
           'Caixa de Ideias',
-          'Agentes & Resultados'
+          'Ganho com Evidência'
         ],
         proof:
-          'HTML5/CSS3 estático enxuto de 13 seções estruturadas, sem dependência pesada no cliente e concebido para Content Security Policy (CSP) restritiva.',
-        contactTopic: 'Diagnóstico de Processos & Maturidade Digital (inspirado no ProduthivIA)'
+          'Contas separadas para consultorias e empresas, dados isolados por conta e registro de cada mudança. Modelos de decisão conferem os números e o modelo de linguagem só escreve o texto.',
+        contactTopic: 'Diagnóstico de Processos & Maturidade Digital (ProduthivIA)'
       },
       en: {
-        axis: 'Diagnostics',
-        tagline: 'Process twin & ROI-backed prioritization',
+        axis: 'Process Diagnostics',
+        tagline: 'Diagnosis, plan and proven gains, process by process',
         summary:
-          'AI-assisted enterprise productivity platform guiding organizations from structured process mapping to a prioritized roadmap with measurable operational gains.',
+          'Maps the company process by process, shows where the waste is and builds a prioritized plan in 90-day cycles. A process can be described by speaking, recording or taking a photo, and a gain only counts when there is evidence.',
         pain:
-          'Companies struggle to identify which operational bottleneck to tackle first and need verifiable ROI proof before scaling automation or AI investments.',
+          'The company does not know which bottleneck to tackle first and needs to prove the return before investing in automation and AI.',
         modules: [
-          'Guided Interview',
-          'Process Twin',
+          'Industry Playbook',
+          'Voice, Video and Photo Capture',
+          'Company Map',
           'Prioritization Matrix',
-          'Roadmap & Spec Sheet',
-          'Idea Vault',
-          'AI Agents & Results'
+          'Idea Box',
+          'Evidence-Based Gains'
         ],
         proof:
-          'Ultra-lean static HTML5/CSS3 architecture across 13 structured sections, zero heavy client dependencies, designed for strict Content Security Policy (CSP).',
-        contactTopic: 'Process Diagnostics & Digital Maturity Roadmap (ProduthivIA)'
+          'Separate accounts for consultancies and companies, data isolated per account and every change logged. Decision models check the numbers and the language model only writes the text.',
+        contactTopic: 'Process Diagnostics & Digital Maturity (ProduthivIA)'
       }
     },
     {
@@ -201,42 +201,42 @@
       accentRgb: '236, 169, 76',
       graphicType: 'tracks',
       pt: {
-        axis: 'Governança & Capacitação',
-        tagline: 'Documentação interna convertida em trilha viva',
+        axis: 'Capacitação com IA',
+        tagline: 'A documentação da empresa vira treinamento',
         summary:
-          'Plataforma de treinamento corporativo com IA que transforma normas, manuais e documentos da própria empresa em trilhas gamificadas de carreira e operação.',
+          'Manuais, normas e procedimentos entram na base de conhecimento. A IA gera cursos por setor e cargo, monta trilhas obrigatórias, acompanha cada colaborador e prepara quem quer crescer para a próxima função.',
         pain:
-          'Resolve a barreira clássica pós-implantação: sistemas e máquinas são modernizados, mas a equipe não domina o procedimento padrão no dia a dia.',
+          'Sistemas e máquinas são modernizados, mas a equipe não domina o procedimento padrão no dia a dia.',
         modules: [
-          'Trilhas Gamificadas',
-          'Tutor Virtual & Copiloto',
-          'Importação de Documentos',
-          'Sala de Aula',
-          'Ranking & Troféus',
-          'Certificados & Dashboards'
+          'Base de Conhecimento',
+          'Cursos Gerados por IA',
+          'Trilhas por Cargo',
+          'Orientador Virtual',
+          'Gamificação & Ranking',
+          'Painéis por Equipe'
         ],
         proof:
-          'Vitrine web desacoplada da aplicação operacional, arquitetura orientada a ingestão documental corporativa e painéis gerenciais de evolução por equipe.',
-        contactTopic: 'Capacitação Corporativa com IA a partir de Documentação Própria (CapacittAI)'
+          'Plataforma pronta para operar como serviço, com cada empresa isolada, três perfis (gestão, instrutor e colaborador) e módulos ligados conforme o plano.',
+        contactTopic: 'Capacitação Corporativa com IA a partir da Documentação da Empresa (CapacittAI)'
       },
       en: {
-        axis: 'Governance & Enablement',
-        tagline: 'Internal documentation turned into active tracks',
+        axis: 'AI-Powered Training',
+        tagline: 'Company documentation turned into training',
         summary:
-          'AI-powered corporate learning platform that transforms a company’s own SOPs, manuals, and standards into gamified career paths and operational training.',
+          'Manuals, standards and procedures go into the knowledge base. AI builds courses by department and role, sets up mandatory tracks, follows each employee and prepares those who want to grow for their next role.',
         pain:
-          'Solves the classic post-deployment failure mode: new machinery or software is deployed, yet teams lack structured mastery of standard operating procedures.',
+          'Systems and machines get modernized, but the team does not master the standard procedure in day-to-day work.',
         modules: [
-          'Gamified Learning Tracks',
-          'AI Tutor & Copilot',
-          'Document Ingestion',
-          'Virtual Classroom',
-          'Leaderboards & Badges',
-          'Certificates & Management Dashboards'
+          'Knowledge Base',
+          'AI-Generated Courses',
+          'Role-Based Tracks',
+          'Virtual Mentor',
+          'Gamification & Ranking',
+          'Team Dashboards'
         ],
         proof:
-          'Decoupled web storefront and dedicated learning application engineered for corporate document ingestion and team-level competency analytics.',
-        contactTopic: 'AI Corporate Enablement from Internal Documentation (CapacittAI)'
+          'A platform ready to run as a service, with each company isolated, three profiles (management, instructor and employee) and modules switched on by plan.',
+        contactTopic: 'Corporate AI Training Built from Company Documentation (CapacittAI)'
       }
     },
     {
@@ -249,90 +249,90 @@
       accentRgb: '66, 154, 142',
       graphicType: 'kanban',
       pt: {
-        axis: 'Inteligência & Atendimento',
-        tagline: 'Atendimento, agenda e qualificação no WhatsApp',
+        axis: 'Atendimento com IA',
+        tagline: 'Atendimento, agenda e vendas no WhatsApp',
         summary:
-          'Atendente com IA no WhatsApp para PMEs, clínicas e operações de serviços: responde com dados da empresa, agenda horários, identifica intenção de compra e aciona o humano na hora certa.',
+          'Atendente com IA no WhatsApp que responde com as informações da empresa, marca horários na agenda, identifica quem quer comprar e chama a equipe quando precisa, de dia, de noite e no fim de semana.',
         pain:
-          'Estanca a perda de receita por demora de resposta no canal principal, estruturando conversas dispersas em funil comercial auditável.',
+          'Cliente que escreve fora do horário fica sem resposta e a venda se perde. As conversas espalhadas não viram agenda nem funil de vendas.',
         modules: [
-          'Atendente Contextual IA',
-          'Kanban & Funil',
+          'Atendente com IA',
+          'Base de Conhecimento',
+          'Fila em Tempo Real',
           'Agenda Integrada',
-          'Transbordo Humano',
-          'Dashboard & Equipe',
-          'Cofre & Documentos'
+          'CRM & Funil',
+          'Transbordo para a Equipe'
         ],
         proof:
-          'Orquestração conversacional contextualizada para múltiplos segmentos de serviço, com gestão visual de pipeline e fluxos comerciais integrados.',
-        contactTopic: 'Agentes Conversacionais & Automação de Atendimento e Funil (Presenthia)'
+          'Painel único com fila em tempo real, kanban de arrastar e soltar e agenda por profissional. Os dados ficam com a empresa.',
+        contactTopic: 'Atendimento com IA, Agenda e Funil de Vendas (Presenthia)'
       },
       en: {
-        axis: 'Intelligence & Service',
-        tagline: 'WhatsApp AI concierge, booking & sales funnel',
+        axis: 'AI Customer Service',
+        tagline: 'Service, scheduling and sales on WhatsApp',
         summary:
-          'AI WhatsApp attendant built for SMBs, clinics, and service operations: answers from company knowledge, books appointments, detects buying intent, and escalates to human staff on cue.',
+          'An AI attendant on WhatsApp that answers with the company information, books appointments, spots who is ready to buy and calls the team when needed, day or night and on weekends.',
         pain:
-          'Eliminates lost leads caused by slow messaging responses while structuring scattered conversations into an auditable Kanban sales pipeline.',
+          'Customers who write after hours get no answer and the sale is lost. Scattered conversations never become a schedule or a sales funnel.',
         modules: [
-          'Contextual AI Attendant',
-          'Kanban & Sales Funnel',
-          'Appointment Scheduling',
-          'Smart Human Handoff',
-          'Team & Operations Dashboard',
-          'Vault & Documents'
+          'AI Attendant',
+          'Knowledge Base',
+          'Real-Time Queue',
+          'Integrated Scheduling',
+          'CRM & Funnel',
+          'Handoff to the Team'
         ],
         proof:
-          'Domain-grounded conversational orchestration across multiple service verticals, featuring visual pipeline management and integrated commercial workflows.',
-        contactTopic: 'Conversational AI Agents & Funnel Automation (Presenthia)'
+          'A single dashboard with a real-time queue, drag-and-drop kanban and per-professional schedules. The data stays with the company.',
+        contactTopic: 'AI Customer Service, Scheduling and Sales Funnel (Presenthia)'
       }
     },
     {
       slug: 'eckkoai',
       indexLabel: '04 / 11',
-      name: 'eckko.ai',
+      name: 'EckkoAI',
       file: 'eckkoai-landing.html',
       category: 'ia-atendimento',
       accent: '#c63368',
       accentRgb: '198, 51, 104',
       graphicType: 'studio',
       pt: {
-        axis: 'Inteligência & Comunicação',
-        tagline: 'Estúdio multi-tenant de vídeo com avatar digital',
+        axis: 'Vídeo com Avatar e IA',
+        tagline: 'Estúdio de vídeo com avatar digital',
         summary:
-          'Estúdio completo de vídeo generativo onde o avatar digital apresenta roteiros com rosto e voz, combinando cenas, mídia de apoio, podcast e aprovação etapa por etapa.',
+          'Um avatar com o rosto e a voz da pessoa apresenta o roteiro escrito por ela ou pela IA. Cena, imagens de apoio e edição ficam no mesmo lugar, cada etapa é aprovada antes de seguir e o vídeo sai no formato de cada rede.',
         pain:
-          'Viabiliza comunicação institucional, técnica e comercial em escala sem depender de estúdio físico, mantendo controle editorial em cada etapa do vídeo.',
+          'Quem precisa aparecer com frequência não consegue gravar toda semana, e produzir vídeo em estúdio custa caro e demora.',
         modules: [
-          'Avatar Digital (Rosto & Voz)',
+          'Avatar com Rosto e Voz',
+          'Roteiro com IA',
           'Editor de Cenas',
-          'Mídia de Apoio',
-          'Estúdio de Podcast',
-          'Aprovação por Etapa',
-          'Player Nativo'
+          'Imagens de Apoio',
+          'Podcast com Dois Avatares',
+          'Formato por Rede'
         ],
         proof:
-          'Aplicação React + Vite em arquitetura multi-tenant, isolamento de estilos via Shadow DOM e pipeline multimodal de geração audiovisual em 13 seções.',
-        contactTopic: 'Comunicação em Escala & IA Generativa Multimodal (eckko.ai)'
+          'Fluxo em etapas com aprovação em cada uma, legenda sincronizada com a fala e montagem final do vídeo no próprio navegador.',
+        contactTopic: 'Vídeo em Escala com Avatar Digital e IA (EckkoAI)'
       },
       en: {
-        axis: 'Intelligence & Media',
-        tagline: 'Multi-tenant digital avatar video studio',
+        axis: 'AI Avatar Video',
+        tagline: 'Video studio with a digital avatar',
         summary:
-          'End-to-end generative video studio where digital avatars deliver scripts with custom face and voice, combining scenes, B-roll media, podcasting, and stage-by-stage approval.',
+          'An avatar with the person\'s own face and voice presents a script written by them or by AI. Scenes, supporting images and editing live in one place, each step is approved before moving on and the video comes out in each social network format.',
         pain:
-          'Enables scalable technical, corporate, and marketing video production without physical studio bottlenecks while preserving strict editorial governance.',
+          'People who need to show up often cannot record every week, and studio video production is expensive and slow.',
         modules: [
-          'Digital Avatar (Face & Voice)',
-          'Multi-Scene Timeline',
-          'Supporting Media Library',
-          'Podcast Studio',
-          'Stage-Gate Approval',
-          'Embedded Video Player'
+          'Avatar with Face and Voice',
+          'AI Script',
+          'Scene Editor',
+          'Supporting Images',
+          'Two-Avatar Podcast',
+          'Format per Network'
         ],
         proof:
-          'Multi-tenant React + Vite architecture utilizing Shadow DOM style isolation and an end-to-end multimodal video/voice generation pipeline across 13 sections.',
-        contactTopic: 'Scalable Corporate Media & Multimodal Generative AI (eckko.ai)'
+          'A step-by-step workflow with approval at each step, captions synced to speech and final video assembly right in the browser.',
+        contactTopic: 'Video at Scale with a Digital Avatar and AI (EckkoAI)'
       }
     },
     {
@@ -345,42 +345,42 @@
       accentRgb: '219, 138, 80',
       graphicType: 'quant',
       pt: {
-        axis: 'Conexão & Engenharia em Tempo Real',
-        tagline: 'Telemetria de mercado, risco e IA quantitativa',
+        axis: 'Mercado Financeiro em Tempo Real',
+        tagline: 'Robôs, análises e IA para operar com método',
         summary:
-          'Plataforma quantitativa de operação em mercado financeiro com IA sobre preços reais em conta simulada, reunindo mesas operacionais, radar de volatilidade e travas de risco.',
+          'Reúne em um só painel a criação de robôs, a leitura quantitativa do mercado, previsões com a prova à vista e um conselho de IA. A plataforma mede, testa e protege; a decisão continua com quem opera.',
         pain:
-          'Evidencia engenharia crítica de fluxo contínuo: processar eventos em tempo real sob limites rigorosos de exposição, governança e rastreabilidade.',
+          'Quem opera decide no impulso, sem definir o risco antes da entrada nem provar que a estratégia funciona.',
         modules: [
-          'Mesas Futuros / Opções / Ações',
-          'Motor Quantitativo',
-          'Radar de Volatilidade',
-          'Bots & Modelos de IA',
-          'Gestão de Risco & Limites',
-          'Cofre & Trilha de Auditoria'
+          'Quatro Mesas de Operação',
+          'Sete Instrumentos de Leitura',
+          'Robôs Passo a Passo',
+          'Previsão com Prova',
+          'Conselho de IA',
+          'Travas de Risco'
         ],
         proof:
-          'SPA React de bundle otimizado com gráficos de alta frequência em HTML5 Canvas, CSP restritiva, cofre de credenciais e trilha completa de auditoria.',
-        contactTopic: 'Engenharia de Dados em Tempo Real, Telemetria & Governança de Risco (StrikeFlow3)'
+          'Painel de alta frequência em várias telas na mesma conta, travas antes, durante e depois de cada ordem e simulação antes da conta real. Na demonstração, tudo roda com dados simulados.',
+        contactTopic: 'Dados em Tempo Real, Robôs e Gestão de Risco (StrikeFlow3)'
       },
       en: {
-        axis: 'Real-Time Connectivity & Quant',
-        tagline: 'Live market telemetry, risk guardrails & quant AI',
+        axis: 'Real-Time Financial Markets',
+        tagline: 'Bots, analytics and AI to trade with method',
         summary:
-          'Quantitative financial trading platform running AI models over live market prices in simulated accounts, uniting multi-asset desks, volatility radar, and strict risk controls.',
+          'Brings together bot building, quantitative market reading, forecasts with visible proof and an AI advisory board in a single dashboard. The platform measures, tests and protects; the decision stays with the trader.',
         pain:
-          'Demonstrates mission-critical stream engineering: processing high-frequency live data under hard exposure limits, credential security, and full auditability.',
+          'Traders decide on impulse, without setting the risk before entry or proving that the strategy works.',
         modules: [
-          'Futures / Options / Equities Desks',
-          'Quantitative Engine',
-          'Volatility & Signal Radar',
-          'Automated Bots & AI Lab',
-          'Risk & Exposure Guardrails',
-          'Credential Vault & Audit Trail'
+          'Four Trading Desks',
+          'Seven Market Instruments',
+          'Step-by-Step Bots',
+          'Forecast with Proof',
+          'AI Advisory Board',
+          'Risk Locks'
         ],
         proof:
-          'Single-bundle React SPA featuring high-frequency HTML5 Canvas charting, strict Content Security Policy, encrypted credential vault, and full audit logging.',
-        contactTopic: 'Real-Time Telemetry Engineering, Quantitative Models & Risk Governance (StrikeFlow3)'
+          'A high-frequency dashboard across several screens on the same account, locks before, during and after every order and simulation before going live. In the demo, everything runs on simulated data.',
+        contactTopic: 'Real-Time Data, Trading Bots and Risk Management (StrikeFlow3)'
       }
     },
     {
@@ -393,40 +393,42 @@
       accentRgb: '29, 183, 196',
       graphicType: 'federated',
       pt: {
-        axis: 'Arquitetura Corporativa & Educação',
-        tagline: 'Identidade federada Keycloak & portais por papel',
+        axis: 'Gestão da Rede de Ensino',
+        tagline: 'A rede municipal de ensino em uma só plataforma',
         summary:
-          'Plataforma educacional multi-perfil para redes de ensino com autenticação federada e roteamento automático de portais conforme o papel institucional do usuário.',
+          'Plataforma para redes municipais de ensino: um só acesso leva estudante, professor, gestão e família ao portal certo, e a IA apoia o planejamento das aulas, a secretaria escolar, a merenda e a vida escolar de cada aluno.',
         pain:
-          'Garante governança centralizada de acesso, segurança e segregação por perfil (gestão, docentes e formação) exigida por grandes redes e setor público.',
+          'A rede trabalha com papel, planilhas e sistemas que não conversam, e o professor perde tempo com tarefas que não são ensinar.',
         modules: [
-          'Single Sign-On (Keycloak)',
-          'Portal Segmentado por Papel',
-          'Rota Docente Dedicada',
-          'Área de Formação',
-          'Governança de Identidade'
+          'Um Acesso, Portal Certo',
+          'IA para o Professor',
+          'Vida Escolar num Cadastro',
+          'Merenda do Almoxarifado ao Prato',
+          'Secretaria Escolar',
+          'Educação Especial & Inclusão'
         ],
         proof:
-          'Aplicação React servida por Vite estruturada para servidor dedicado de identidade federada Keycloak (IAM corporativo e controle granular de permissões).',
-        contactTopic: 'Arquitetura Corporativa Multi-Perfil com Identidade Federada Keycloak (EduMaxia)'
+          'Acesso único com perfis por papel (estudante, professor, gestão e família), marca própria de cada rede e IA que segue as regras do município.',
+        contactTopic: 'Plataforma para Redes de Ensino com Acesso Único e IA (EduMaxia)'
       },
       en: {
-        axis: 'Enterprise Architecture & EdTech',
-        tagline: 'Keycloak federated SSO & role-segmented portals',
+        axis: 'School Network Management',
+        tagline: 'The whole municipal school network on one platform',
         summary:
-          'Multi-role educational platform built for school networks, combining enterprise federated authentication with role-driven workspaces for administrators and educators.',
+          'A platform for municipal school networks: a single login takes students, teachers, management and families to the right portal, and AI supports lesson planning, the school office, school meals and each student\'s record.',
         pain:
-          'Solves centralized identity governance, Single Sign-On security, and strict role segregation demanded by enterprise clients and public-sector networks.',
+          'The network runs on paper, spreadsheets and systems that do not talk to each other, and teachers lose time on tasks that are not teaching.',
         modules: [
-          'Federated SSO (Keycloak)',
-          'Role-Segmented Portals',
-          'Dedicated Educator Workspace',
-          'Continuous Training Hub',
-          'Enterprise IAM Governance'
+          'One Login, Right Portal',
+          'AI for Teachers',
+          'Student Record in One Place',
+          'School Meals from Stock to Plate',
+          'School Office',
+          'Special Education & Inclusion'
         ],
         proof:
-          'React + Vite frontend engineered for dedicated Keycloak federated identity integration delivering enterprise IAM and role-based access control.',
-        contactTopic: 'Multi-Role Enterprise Architecture & Federated Keycloak IAM (EduMaxia)'
+          'Single sign-on with role-based profiles (student, teacher, management and family), each network with its own brand and AI that follows the municipality\'s rules.',
+        contactTopic: 'School Network Platform with Single Sign-On and AI (EduMaxia)'
       }
     },
     {
@@ -439,40 +441,42 @@
       accentRgb: '66, 154, 142',
       graphicType: 'wellness',
       pt: {
-        axis: 'Saúde & Visão Aplicada',
-        tagline: 'Jornada guiada de saúde, movimento e exames',
+        axis: 'Saúde & Bem-Estar',
+        tagline: 'Treino pela câmera, prato pela foto e exames guardados',
         summary:
-          'Plataforma digital de bem-estar e saúde que integra sessões guiadas, interface de acompanhamento de movimento e nutrição, respiração orientada e cofre estruturado de exames.',
+          'Treino com a câmera, refeição registrada pela foto e exames guardados pela própria pessoa. Nutricionista, personal, fisioterapeuta e médico acompanham o mesmo plano, cada um vendo só o que ela decidir mostrar.',
         pain:
-          'Reúne indicadores dispersos de rotina, alimentação, sessões práticas e histórico de exames em uma experiência digital coesa e acessível em qualquer tela.',
+          'Cada profissional vê só um pedaço da rotina, e exames e orientações ficam espalhados em papéis e aplicativos diferentes.',
         modules: [
-          'Sessões Guiadas',
-          'Movimento por Câmera',
-          'Registro de Refeição',
-          'Práticas de Respiração',
-          'Cofre de Exames'
+          'Treino pela Câmera',
+          'Prato pela Foto',
+          'Cofre de Exames',
+          'Corpo & Mente',
+          'Equipe de Profissionais',
+          'Assistente do Plano'
         ],
         proof:
-          'Interface responsiva construída em 16 seções com 121 gráficos vetoriais SVG inline de carregamento leve e organização modular de jornada.',
-        contactTopic: 'Plataforma Digital Especializada & Interfaces de Visão/Saúde (Bellavitia)'
+          'Os dados ficam com a pessoa, que decide quem vê o quê e até quando. Planos para indivíduo, família, profissionais e empresas.',
+        contactTopic: 'Plataforma de Saúde com Visão Computacional e Equipe Multiprofissional (Bellavitia)'
       },
       en: {
-        axis: 'Digital Health & Applied Vision UI',
-        tagline: 'Guided wellness sessions, motion & exam vault',
+        axis: 'Health & Wellness',
+        tagline: 'Camera workouts, meals by photo and stored exams',
         summary:
-          'Digital health and wellness platform integrating guided sessions, camera-based motion and meal capture interfaces, breathwork routines, and a structured medical exam vault.',
+          'Workouts with the camera, meals logged by photo and exams kept by the person. Nutritionist, personal trainer, physiotherapist and doctor follow the same plan, each seeing only what the person chooses to share.',
         pain:
-          'Consolidates fragmented daily wellness routines, nutritional logging, guided sessions, and personal exam records into one cohesive mobile-ready experience.',
+          'Each professional sees only part of the routine, and exams and guidance are scattered across papers and different apps.',
         modules: [
-          'Guided Sessions',
-          'Camera Motion Interface',
-          'Meal Photo Logging',
-          'Guided Breathwork',
-          'Structured Exam Vault'
+          'Camera Workouts',
+          'Meal by Photo',
+          'Exam Vault',
+          'Body & Mind',
+          'Care Team',
+          'Plan Assistant'
         ],
         proof:
-          'Responsive static architecture across 16 sections featuring 121 lightweight inline SVG vector illustrations and modular user journeys.',
-        contactTopic: 'Specialized Digital Health & Applied Vision Interfaces (Bellavitia)'
+          'The data stays with the person, who decides who sees what and until when. Plans for individuals, families, professionals and companies.',
+        contactTopic: 'Health Platform with Computer Vision and a Multidisciplinary Team (Bellavitia)'
       }
     },
     {
@@ -485,40 +489,42 @@
       accentRgb: '236, 169, 76',
       graphicType: 'harmony',
       pt: {
-        axis: 'Plataformas de Ensino',
-        tagline: 'Ensino musical multi-instrumento em Next.js SSR',
+        axis: 'Ensino de Música',
+        tagline: 'Toque a música que você ama, com retorno de verdade',
         summary:
-          'Plataforma estruturada para formação musical completa cobrindo instrumentos harmônicos, rítmicos, técnica vocal e prática de estúdio em trilhas progressivas.',
+          'O aluno envia uma música ou um vídeo e só o áudio é usado. A plataforma separa as faixas, escreve a cifra e a bateria em três níveis e escuta o aluno tocar e cantar para dar retorno.',
         pain:
-          'Entrega conteúdo técnico denso com carregamento imediato e indexação limpa, compondo com CapacittAI e EduMaxia a prova de engenharia em educação digital.',
+          'O aluno estuda sozinho sem saber se está tocando certo, e o professor não acompanha o que cada um praticou entre as aulas.',
         modules: [
-          'Violão & Guitarra',
-          'Contrabaixo & Ukulele',
-          'Teclado & Bateria',
-          'Técnica Vocal',
-          'Prática de Estúdio'
+          'Separação de Faixas',
+          'Cifra no Compasso',
+          'Três Níveis por Música',
+          'Estúdio por Instrumento',
+          'Bateria em Três Níveis',
+          'Avaliação da Voz'
         ],
         proof:
-          'Arquitetura Next.js com renderização no servidor (SSR) em 14 seções estruturadas e tipografia auto-hospedada para performance consistente.',
-        contactTopic: 'Plataforma Digital de Ensino e Conteúdo em Next.js SSR (Solochordys)'
+          'Áudio separado em faixas, cifra sincronizada com a gravação e leitura em grade, tablatura e pentagrama. Escolas com marca e painel próprios.',
+        contactTopic: 'Plataforma de Ensino de Música com Análise de Áudio (Solochordys)'
       },
       en: {
-        axis: 'Learning Platforms',
-        tagline: 'Multi-instrument music academy on Next.js SSR',
+        axis: 'Music Education',
+        tagline: 'Play the music you love, with real feedback',
         summary:
-          'Structured digital learning platform for comprehensive music education spanning fretted instruments, keys, drums, vocals, and studio production.',
+          'The student sends a song or a video and only the audio is used. The platform separates the tracks, writes chords and drums in three levels and listens to the student play and sing to give feedback.',
         pain:
-          'Delivers rich curriculum structures with instant server-rendered load times and SEO-ready indexing alongside CapacittAI and EduMaxia.',
+          'Students practice alone without knowing if they are playing right, and teachers cannot follow what each one practiced between lessons.',
         modules: [
-          'Acoustic & Electric Guitar',
-          'Bass & Ukulele',
-          'Keyboards & Drums',
-          'Vocal Technique',
-          'Studio Production'
+          'Track Separation',
+          'Chords in Time',
+          'Three Levels per Song',
+          'Studio per Instrument',
+          'Drums in Three Levels',
+          'Voice Assessment'
         ],
         proof:
-          'Next.js architecture utilizing Server-Side Rendering (SSR) across 14 structured sections with self-hosted typography for zero layout shift.',
-        contactTopic: 'Next.js SSR Digital Learning & Content Platform (Solochordys)'
+          'Audio split into tracks, chords synced to the recording and reading in grid, tablature and staff. Schools with their own brand and dashboard.',
+        contactTopic: 'Music Education Platform with Audio Analysis (Solochordys)'
       }
     },
     {
@@ -531,40 +537,42 @@
       accentRgb: '198, 51, 104',
       graphicType: 'score',
       pt: {
-        axis: 'Engenharia Vetorial & Áudio',
-        tagline: 'Gravura coral SATB & áudio sincronizado na web',
+        axis: 'Música Coral',
+        tagline: 'Do áudio à partitura coral, cada voz no seu lugar',
         summary:
-          'Estúdio coral SATB e gravura musical interativa no navegador, combinando renderização vetorial de altíssima precisão com player de áudio integrado.',
+          'Transforma a gravação de um coral em partitura SATB, separa soprano, contralto, tenor e baixo e monta uma mesa de ensaio para cada naipe, tudo no navegador.',
         pain:
-          'Supera o limite gráfico de navegadores comuns ao manipular dezenas de camadas vetoriais e milhares de traçados musicais sincronizados ao estudo das vozes.',
+          'Cada cantor precisa estudar a própria voz antes do ensaio, mas a gravação mistura todas e escrever a partitura à mão leva dias.',
         modules: [
-          'Estúdio Coral SATB',
-          'Gravura Musical Vetorial',
-          '83 SVGs / 1.848 Traçados',
-          'Player de Áudio Integrado',
-          'Leitura Multi-Voz'
+          'Separação das Vozes',
+          'Partitura Vetorial Interativa',
+          'Mesa de Ensaio por Naipe',
+          'Equalizador de 8 Bandas',
+          'Letra no Compasso',
+          'Downloads Prontos'
         ],
         proof:
-          'Engenharia frontend em React sustentando DOM de ~17 mil elementos, geometria SVG de alta densidade (83 SVGs e 1.848 paths) e processamento de áudio web.',
-        contactTopic: 'Engenharia Frontend de Alta Complexidade Vetorial & Áudio (Parthituria)'
+          'Partitura em vetor que acompanha o áudio, com milhares de traçados desenhados no navegador sem perder nitidez em nenhum zoom.',
+        contactTopic: 'Partitura Coral a partir do Áudio e Ensaio por Naipe (Parthituria)'
       },
       en: {
-        axis: 'Vector & Web Audio Engineering',
-        tagline: 'SATB choral engraving & synced browser audio',
+        axis: 'Choral Music',
+        tagline: 'From audio to choral score, every voice in place',
         summary:
-          'Browser-native SATB choral studio and interactive music engraving environment uniting ultra-dense vector sheet rendering with an integrated audio player.',
+          'Turns a choir recording into an SATB score, separates soprano, alto, tenor and bass and sets up a rehearsal desk for each section, all in the browser.',
         pain:
-          'Pushes browser rendering boundaries by orchestrating dozens of vector score layers and thousands of precision glyph paths synchronized with multi-voice playback.',
+          'Each singer needs to study their own part before rehearsal, but the recording mixes them all and writing the score by hand takes days.',
         modules: [
-          'SATB Choral Studio',
-          'Vector Music Engraving',
-          '83 SVGs / 1,848 Vector Paths',
-          'Integrated Web Audio Player',
-          'Multi-Voice Rehearsal'
+          'Voice Separation',
+          'Interactive Vector Score',
+          'Rehearsal Desk per Section',
+          '8-Band Equalizer',
+          'Lyrics in Time',
+          'Ready Downloads'
         ],
         proof:
-          'High-density React frontend sustaining ~17,000 live DOM nodes, 83 synchronized SVG surfaces with 1,848 vector paths, and browser-based audio playback.',
-        contactTopic: 'High-Density Vector Graphics & Web Audio Engineering (Parthituria)'
+          'A vector score that follows the audio, with thousands of strokes drawn in the browser and sharp at any zoom level.',
+        contactTopic: 'Choral Scores from Audio and Section Rehearsal (Parthituria)'
       }
     },
     {
@@ -592,8 +600,8 @@
           'Entrega em Óculos VR & Sala 4D'
         ],
         proof:
-          'Estúdio multi-cliente em React e TypeScript com prévia 360° no navegador, áudio espacial, roteiro gerado por IA e fila de renderização em GPU em vídeo 360° 8K a 60 fps.',
-        contactTopic: 'Passeios Imersivos em Realidade Virtual 360° (inspirado na Ohmnitouria)'
+          'Estúdio web multi-cliente com prévia 360° no navegador, áudio espacial, roteiro gerado por IA e fila de renderização em GPU em vídeo 360° 8K a 60 fps.',
+        contactTopic: 'Passeios Imersivos em Realidade Virtual 360° (Ohmnitouria)'
       },
       en: {
         axis: '360° Video & Virtual Reality',
@@ -611,7 +619,7 @@
           'Delivery to VR Headsets & 4D Room'
         ],
         proof:
-          'Multi-client studio in React and TypeScript with an in-browser 360° preview, spatial audio, AI-generated scripts and a GPU render queue producing 360° 8K video at 60 fps.',
+          'Multi-client web studio with an in-browser 360° preview, spatial audio, AI-generated scripts and a GPU render queue producing 360° 8K video at 60 fps.',
         contactTopic: 'Immersive 360° Virtual Reality Tours (Ohmnitouria)'
       }
     },
@@ -632,16 +640,16 @@
         pain:
           'Assessores perdem tempo juntando informações de clientes, carteiras e contratos espalhadas em várias ferramentas, e a gestão não enxerga a operação do escritório em um só lugar.',
         modules: [
-          'Painel do Escritório',
-          'CRM & Carteiras',
-          'Agenda de Reuniões',
-          'Contratos',
-          'Ranking de Assessores',
+          'Painel da Carteira',
+          'Ficha do Cliente',
+          'Agenda & Régua de Contato',
+          'Contratos & Termos',
+          'Gestão da Equipe',
           'Copiloto de IA'
         ],
         proof:
-          'Aplicação React com perfis por função (gestão, assessor e cliente), dados de demonstração e Copiloto com motor local que consulta clientes, carteiras e contratos direto no navegador.',
-        contactTopic: 'IA para Escritórios de Assessoria de Investimentos (inspirado na VittorAI)'
+          'Perfis por função (gestão, assessor e compliance), dados pessoais cifrados com a chave do escritório, trilha de todos os acessos e Copiloto que só vê o que cada perfil pode ver.',
+        contactTopic: 'IA para Escritórios de Assessoria de Investimentos (VittorAI)'
       },
       en: {
         axis: 'AI for Investment Advisory',
@@ -651,15 +659,15 @@
         pain:
           'Advisors waste time gathering client, portfolio and contract information spread across several tools, and management cannot see the whole office operation in one place.',
         modules: [
-          'Office Dashboard',
-          'CRM & Portfolios',
-          'Meeting Schedule',
-          'Contracts',
-          'Advisor Ranking',
+          'Portfolio Dashboard',
+          'Client Profile',
+          'Schedule & Contact Cadence',
+          'Contracts & Terms',
+          'Team Management',
           'AI Copilot'
         ],
         proof:
-          'React application with role-based profiles (management, advisor and client), demo data and a Copilot with a local engine that queries clients, portfolios and contracts right in the browser.',
+          'Role-based profiles (management, advisor and compliance), personal data encrypted with the office key, a log of every access and a Copilot that only sees what each profile may see.',
         contactTopic: 'AI for Investment Advisory Offices (VittorAI)'
       }
     }
@@ -687,7 +695,7 @@
     return 'pt';
   }
 
-  var LANDINGS_VERSION = '20261218a';
+  var LANDINGS_VERSION = '20261218b';
 
   function resolveAppUrl(fileName) {
     var prefix =

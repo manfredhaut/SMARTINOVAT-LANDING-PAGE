@@ -17,7 +17,7 @@
     produthivia: { name: 'ProduthivIA', file: 'produthivia-landing.html' },
     capacittai: { name: 'CapacittAI', file: 'capacittai-landing.html' },
     presenthia: { name: 'Presenthia', file: 'presenthia-landing.html' },
-    eckkoai: { name: 'eckko.ai', file: 'eckkoai-landing.html' },
+    eckkoai: { name: 'EckkoAI', file: 'eckkoai-landing.html' },
     strikeflow3: { name: 'StrikeFlow3', file: 'strikeflow3-landing.html' },
     edumaxia: { name: 'EduMaxia', file: 'edumaxia-entrar.html' },
     bellavitia: { name: 'Bellavitia', file: 'bellavitia-landing.html' },
