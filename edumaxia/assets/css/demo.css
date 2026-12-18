@@ -1,0 +1,195 @@
+/* EduMaxia · landing — 14 · Agende uma demonstração (27/11).
+ * Mesmo vocabulário da página: títulos serifados com um pouco mais de corpo e sombra discreta, rótulos em mono
+ * espaçado, traços finos, metal e ouro da marca. Tema claro padrão e escuro opcional. */
+
+.demo {
+  background:
+    radial-gradient(900px 520px at 88% 0%, var(--acento-suave), transparent 62%),
+    radial-gradient(700px 420px at 0% 100%, rgba(253, 183, 16, .07), transparent 60%),
+    var(--fundo2);
+}
+.demo-palco {
+  max-width: 1240px; margin: 0 auto;
+  display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.38fr); gap: clamp(32px, 5vw, 80px); align-items: start;
+}
+
+/* coluna da esquerda: chamada e passos */
+.demo-lado { position: sticky; top: 112px; display: grid; gap: 20px; }
+.demo-titulo {
+  margin: 0; font-family: var(--fs); font-weight: 600; font-size: clamp(2.7rem, 5.2vw, 4.6rem); line-height: .95;
+  letter-spacing: -.018em; color: var(--tinta);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, .75), 0 14px 32px rgba(3, 17, 87, .14);
+}
+.demo-titulo .metal-azul { font-style: normal; text-shadow: none; filter: drop-shadow(0 8px 18px rgba(3, 99, 246, .18)); }
+.demo-lead { margin: 0; max-width: 44ch; font-size: 1.1rem; color: var(--tinta2); }
+.demo-passos { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 18px; }
+.demo-passos li { display: grid; grid-template-columns: 34px 1fr; gap: 16px; align-items: start; }
+.demo-passos b {
+  display: block; margin-top: 4px; font-family: var(--fd); font-weight: 800; font-size: 1.02rem; letter-spacing: -.01em; color: var(--tinta);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, .7), 0 6px 14px rgba(3, 17, 87, .1);
+}
+.demo-passos li > div > span { display: block; margin-top: 3px; font-size: .94rem; color: var(--mudo); }
+.demo-selo {
+  margin: 8px 0 0; display: inline-flex; align-items: center; gap: 10px; width: fit-content;
+  font-family: var(--fm); font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tinta2);
+  padding: 9px 14px; border-radius: 99px; border: 1px solid var(--linha); background: var(--vidro);
+}
+.demo-selo svg { width: 15px; height: 15px; color: var(--acento); }
+
+/* cartão do formulário */
+.demo-cartao {
+  position: relative; display: grid; gap: 30px; padding: clamp(24px, 3.6vw, 48px);
+  background: var(--superficie); border: 1px solid var(--linha); border-radius: var(--raio2);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 2px 6px -2px rgba(3, 17, 87, .08), 0 46px 100px -56px rgba(3, 17, 87, .5);
+}
+.demo-cartao::before { /* fio de luz no topo, nas cores da marca */
+  content: ''; position: absolute; left: 32px; right: 32px; top: -1px; height: 2px; border-radius: 2px;
+  background: linear-gradient(90deg, transparent, var(--azul) 18%, var(--ceu) 50%, var(--ouro) 82%, transparent);
+}
+.demo-grupo { margin: 0; padding: 0; border: 0; min-width: 0; display: grid; gap: 18px; }
+.demo-grupo + .demo-grupo { padding-top: 28px; border-top: 1px solid var(--linha2); }
+.demo-grupo legend {
+  float: left; width: 100%; padding: 0; margin: 0 0 18px; display: flex; align-items: center; gap: 12px;
+  font-family: var(--fd); font-weight: 800; font-size: 1.14rem; letter-spacing: -.012em; color: var(--tinta);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, .8), 0 6px 16px rgba(3, 17, 87, .12);
+}
+.demo-grupo legend + * { clear: both; }
+.demo-num {
+  font-family: var(--fm); font-weight: 500; font-size: .66rem; letter-spacing: .16em; text-shadow: none;
+  color: var(--acento); background: var(--acento-suave); border: 1px solid rgba(3, 99, 246, .18); padding: 5px 9px; border-radius: 99px;
+}
+
+.demo-grade { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; }
+.demo-dupla { display: grid; grid-template-columns: minmax(0, 1fr) 104px; gap: 12px; }
+.campo { display: grid; gap: 8px; min-width: 0; align-content: start; }
+.campo.larga { grid-column: 1 / -1; }
+.campo > label, .campo > .rot {
+  font-family: var(--fm); font-size: .66rem; letter-spacing: .15em; text-transform: uppercase; color: var(--tinta2);
+}
+.campo > label i { font-style: normal; color: #D99100; margin-left: 2px; }
+
+.campo input, .campo select, .campo textarea {
+  width: 100%; font: 400 1rem/1.4 var(--fb); color: var(--tinta);
+  background: var(--fundo); border: 1px solid var(--linha); border-radius: 12px; padding: 13px 15px;
+  box-shadow: inset 0 1px 2px rgba(3, 17, 87, .06);
+  transition: border-color .25s var(--ease), box-shadow .25s var(--ease), background-color .25s var(--ease);
+}
+.campo textarea { resize: vertical; min-height: 116px; }
+.campo input::placeholder, .campo textarea::placeholder { color: var(--mudo); opacity: .72; }
+.campo input:hover, .campo select:hover, .campo textarea:hover { border-color: rgba(3, 99, 246, .32); }
+.campo input:focus, .campo select:focus, .campo textarea:focus {
+  outline: none; background: var(--superficie); border-color: var(--azul);
+  box-shadow: 0 0 0 4px rgba(4, 169, 251, .16), inset 0 1px 2px rgba(3, 17, 87, .04);
+}
+.campo select {
+  appearance: none; -webkit-appearance: none; cursor: pointer; padding-right: 36px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%2366739C' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 12px center; background-size: 16px;
+}
+.demo-cartao.tentou .campo :is(input, select, textarea):invalid { border-color: rgba(229, 72, 77, .7); box-shadow: 0 0 0 3px rgba(229, 72, 77, .1); }
+
+/* escolhas em pílulas */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { position: relative; cursor: pointer; }
+.chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.chip span {
+  display: inline-flex; align-items: center; padding: 10px 17px; border-radius: 99px; font-size: .96rem; color: var(--tinta2);
+  background: var(--fundo); border: 1px solid var(--linha); transition: all .25s var(--ease);
+}
+.chip:hover span { border-color: rgba(3, 99, 246, .35); color: var(--tinta); }
+.chip input:checked + span {
+  color: #fff; background: var(--marinho); border-color: var(--marinho); font-weight: 700;
+  box-shadow: 0 10px 22px -12px rgba(3, 17, 87, .75), inset 0 1px 0 rgba(255, 255, 255, .16);
+}
+.chip input:focus-visible + span { outline: 2px solid var(--ceu); outline-offset: 2px; }
+
+/* autorização (LGPD) */
+.demo-aceite {
+  display: grid; grid-template-columns: 22px 1fr; gap: 14px; align-items: start; cursor: pointer;
+  padding: 16px 18px; border-radius: 14px; background: var(--fundo); border: 1px solid var(--linha2); color: var(--tinta2); font-size: .96rem;
+}
+.demo-aceite input {
+  appearance: none; -webkit-appearance: none; margin: 2px 0 0; width: 20px; height: 20px; border-radius: 6px; cursor: pointer;
+  border: 1.5px solid var(--metal-c); background: var(--superficie); transition: all .2s var(--ease);
+}
+.demo-aceite input:checked {
+  background: var(--azul) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 15px no-repeat;
+  border-color: var(--azul);
+}
+.demo-aceite input:focus-visible { outline: 2px solid var(--ceu); outline-offset: 2px; }
+.demo-cartao.tentou .demo-aceite:has(input:invalid) { border-color: rgba(229, 72, 77, .55); }
+
+.demo-oculto { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+/* envio */
+.demo-acoes { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; }
+.demo-enviar {
+  padding: 17px 28px; gap: 14px; border-radius: 999px; font-family: var(--fd); font-weight: 700; font-size: 1rem; letter-spacing: .005em;
+  box-shadow: 0 16px 30px -16px rgba(3, 17, 87, .8), inset 0 1px 0 rgba(255, 255, 255, .14);
+}
+.demo-enviar svg { width: 18px; height: 18px; transition: transform .35s var(--ease); }
+.demo-enviar:hover svg { transform: translateX(4px); }
+.demo-enviar[disabled] { opacity: .6; cursor: progress; }
+.demo-aviso { margin: 0; flex: 1 1 260px; font-size: .95rem; color: var(--tinta2); }
+.demo-aviso:empty { display: none; }
+.demo-aviso.ok, .demo-aviso.erro { padding: 12px 16px; border-radius: 12px; font-weight: 700; }
+.demo-aviso.ok { color: #0B7A4F; background: rgba(18, 160, 106, .1); border: 1px solid rgba(18, 160, 106, .28); }
+.demo-aviso.erro { color: #B4262B; background: rgba(229, 72, 77, .08); border: 1px solid rgba(229, 72, 77, .26); }
+
+/* tema escuro */
+:root[data-tema="escuro"] .demo-titulo,
+:root[data-tema="escuro"] .demo-passos b,
+:root[data-tema="escuro"] .demo-grupo legend { text-shadow: 0 1px 0 rgba(0, 0, 0, .35), 0 10px 24px rgba(0, 0, 0, .45); }
+:root[data-tema="escuro"] .demo-cartao { box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06), 0 46px 100px -56px rgba(0, 0, 0, .8); }
+:root[data-tema="escuro"] .campo :is(input, select, textarea), :root[data-tema="escuro"] .chip span, :root[data-tema="escuro"] .demo-aceite { background: rgba(255, 255, 255, .04); }
+:root[data-tema="escuro"] .chip input:checked + span { background: #EAF0FF; color: var(--marinho); border-color: #EAF0FF; }
+:root[data-tema="escuro"] .demo-aviso.ok { color: #6FE0B0; }
+:root[data-tema="escuro"] .demo-aviso.erro { color: #FF9EA1; }
+
+@media (max-width: 1000px) {
+  .demo-palco { grid-template-columns: 1fr; }
+  .demo-lado { position: static; }
+}
+@media (max-width: 640px) {
+  .demo-grade { grid-template-columns: 1fr; }
+  .demo-acoes { flex-direction: column; align-items: stretch; }
+  .demo-enviar { justify-content: center; }
+}
+
+/* 27/11 (Manfred): números em laranja com corpo e sombra discreta; escolhidos e botão em azul degradê sólido com
+   leve sombra; caixas com o azul-claro da marca (#04A9FB) no lugar do cinza */
+.demo-num {
+  color: #3A2400; font-weight: 700; border: 0;
+  background: linear-gradient(145deg, #FFD36B 0%, #FDB710 48%, #E89400 100%);
+  box-shadow: 0 6px 14px -6px rgba(217, 125, 0, .75), inset 0 1px 0 rgba(255, 255, 255, .55), inset 0 -1px 0 rgba(150, 80, 0, .25);
+}
+.campo input, .campo select, .campo textarea, .chip span, .demo-aceite { border-color: rgba(4, 169, 251, .45); }
+.campo input:hover, .campo select:hover, .campo textarea:hover, .chip:hover span { border-color: rgba(4, 169, 251, .85); }
+.campo input:focus, .campo select:focus, .campo textarea:focus { border-color: #04A9FB; box-shadow: 0 0 0 4px rgba(4, 169, 251, .18), inset 0 1px 2px rgba(3, 17, 87, .04); }
+.demo-aceite input { border-color: #04A9FB; }
+.chip input:checked + span,
+:root[data-tema="escuro"] .chip input:checked + span {
+  color: #fff; border-color: #0256DA;
+  background: linear-gradient(180deg, #2F86FF 0%, #0363F6 55%, #0250D0 100%);
+  box-shadow: 0 10px 20px -12px rgba(3, 99, 246, .85), inset 0 1px 0 rgba(255, 255, 255, .28);
+}
+.demo-enviar, :root[data-tema="escuro"] .demo-enviar {
+  color: #fff; border-color: #0256DA;
+  background: linear-gradient(180deg, #2F86FF 0%, #0363F6 55%, #0250D0 100%);
+  box-shadow: 0 16px 28px -16px rgba(3, 99, 246, .9), inset 0 1px 0 rgba(255, 255, 255, .28);
+}
+.demo-enviar:hover, :root[data-tema="escuro"] .demo-enviar:hover {
+  color: #fff; border-color: #0363F6;
+  background: linear-gradient(180deg, #4A97FF 0%, #1270FA 55%, #0363F6 100%);
+  box-shadow: 0 20px 32px -16px rgba(3, 99, 246, .95), inset 0 1px 0 rgba(255, 255, 255, .32);
+}
+
+/* 27/11 (Manfred): o contorno dos campos é sempre azul, também quando falta preencher (nunca vermelho);
+   o campo pendente ganha só um fundo azul bem claro e o contorno mais forte */
+.campo input, .campo select, .campo textarea, .chip span, .demo-aceite { border-color: rgba(4, 169, 251, .7); }
+.demo-cartao.tentou .campo :is(input, select, textarea):invalid {
+  border-color: #04A9FB; background: #EAF6FF; box-shadow: 0 0 0 3px rgba(4, 169, 251, .16);
+}
+.demo-cartao.tentou .demo-aceite:has(input:invalid) { border-color: #04A9FB; background: #EAF6FF; }
+:root[data-tema="escuro"] .demo-cartao.tentou .campo :is(input, select, textarea):invalid,
+:root[data-tema="escuro"] .demo-cartao.tentou .demo-aceite:has(input:invalid) { background: rgba(4, 169, 251, .1); }

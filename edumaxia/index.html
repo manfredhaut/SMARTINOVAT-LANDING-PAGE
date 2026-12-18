@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="claro" class="sem-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EduMaxia · a rede municipal de ensino em uma só plataforma</title>
+<meta name="description" content="Plataforma pública de ensino para toda a rede municipal: do planejamento da aula ao boletim, da matrícula à merenda, com inteligência que apoia e nunca decide por ninguém.">
+<meta name="theme-color" content="#F5F8FE">
+<link rel="icon" type="image/png" href="assets/img/favicon-64.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/css/fontes.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;display=swap">
+<link rel="preload" as="image" href="assets/img/paisagem-hora-azul.webp" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/landing.css?v=20261127s1">
+<link rel="stylesheet" href="assets/css/demo.css?v=20261127m2">
+<link rel="stylesheet" href="assets/css/topo.css?v=20261127m8">
+<script>
+  (function () {
+    var d = document.documentElement; d.classList.remove('sem-js');
+    // o site sempre abre no portão, no início da rolagem (nunca restaura a posição anterior)
+    try { history.scrollRestoration = 'manual'; } catch (e) {}
+    var topo = function () { window.scrollTo(0, 0); };
+    topo(); window.addEventListener('DOMContentLoaded', topo); window.addEventListener('load', topo);
+    window.addEventListener('pageshow', function (e) { topo(); if (e.persisted) location.reload(); });
+    window.addEventListener('beforeunload', topo);
+    try { var t = localStorage.getItem('edumaxia-tema'); if (t === 'claro' || t === 'escuro') d.dataset.tema = t; } catch (e) {}
+  })();
+</script>
+<script type="importmap">
+  { "imports": { "three": "./assets/vendor/three/three.module.min.js",
+                 "three/addons/": "./assets/vendor/three/addons/" } }
+</script>
+</head>
+<body class="travado">
+
+<!-- Entrada: o logo plano, que vira a coruja realista ao entrar -->
+<div class="portao" id="portao" role="dialog" aria-modal="true" aria-label="EduMaxia: role para baixo para começar">
+  <canvas class="portao-ceu" id="portao-ceu" aria-hidden="true"></canvas>
+  <div class="portao-centro">
+    <div class="portao-coruja" aria-hidden="true">
+      <span class="portao-aura"></span>
+      <img src="assets/img/coruja-logo.webp" alt="">
+      <svg class="portao-estrela" viewBox="0 0 100 100"><use href="#estrela"/></svg>
+    </div>
+    <p class="portao-marca"><span class="edu">Edu</span><span class="maxia">Maxia</span></p>
+    <p class="portao-lema">educação · conhecimento · futuro</p>
+  </div>
+  <button class="portao-rolar" id="portao-rolar" aria-label="Role para baixo para começar"><span class="rato"><i></i></span><span class="setas"><i></i><i></i></span></button>
+  <button class="portao-som" id="portao-som" aria-pressed="false" aria-label="Ligar o som ambiente"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button>
+  <div class="portao-carga" aria-hidden="true"><i id="carga-barra"></i></div>
+</div>
+
+<header class="topo">
+  <a class="marca marca-topo" href="#inicio" aria-label="EduMaxia, início">
+    <img class="logo-claro" src="assets/img/logo-claro-hd.webp" alt="EduMaxia · educação • conhecimento • futuro" width="856" height="316" decoding="async">
+    <img class="logo-escuro" src="assets/img/logo-escuro-hd.webp" alt="EduMaxia · educação • conhecimento • futuro" width="856" height="316" decoding="async">
+  </a>
+  <nav class="topo-acoes" aria-label="Ações">
+    <button class="pilula" id="btn-tema" aria-label="Alternar entre tema claro e escuro" title="Tema claro ou escuro">
+      <svg class="tema-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+        <g class="sol"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g>
+        <path class="lua" d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.2 6.2 0 0 0 10.1 10.1Z"/>
+      </svg><span class="txt" id="tema-txt">Claro</span>
+    </button>
+    <button class="pilula pilula-som" id="btn-som-topo" type="button" aria-pressed="false" aria-label="Ligar o som" title="Som">
+      <span class="eq-topo" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="txt" id="som-topo-txt">Som</span>
+    </button>
+    <a class="pilula pilula-brilho" href="../edumaxia-demo.html"><span class="txt">Ver a demonstração</span><i class="ponto" aria-hidden="true"></i></a>
+    <button class="pilula" id="btn-menu" aria-expanded="false" aria-controls="menu"><span class="txt">Menu</span>
+      <svg width="16" height="10" viewBox="0 0 16 10" aria-hidden="true"><path d="M0 1h16M0 5h16M0 9h16" stroke="currentColor" stroke-width="1.2"/></svg></button>
+  </nav>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="veu" data-fechar></div>
+  <nav class="gaveta" aria-label="Seções">
+    <a href="#inicio" data-fechar>Abertura <span>00</span></a>
+    <a href="#manifesto" data-fechar>O que é <span>01</span></a>
+    <a href="#portais" data-fechar>Portais <span>02</span></a>
+    <a href="#inteligencia" data-fechar>Inteligência <span>03</span></a>
+    <a href="#recursos" data-fechar>Recursos da escola <span>04</span></a>
+    <a href="#sala-de-aula" data-fechar>Sala de aula <span>05</span></a>
+    <a href="#secretaria" data-fechar>Secretaria escolar <span>06</span></a>
+    <a href="#vagas" data-fechar>Vagas <span>07</span></a>
+    <a href="#rede" data-fechar>Rede e governança <span>08</span></a>
+    <a href="#educademy" data-fechar>Educademy <span>09</span></a>
+    <a href="#base" data-fechar>Base de conhecimento <span>10</span></a>
+    <a href="#funcionalidades" data-fechar>Funcionalidades <span>11</span></a>
+    <a href="#ineditismos" data-fechar>O que só o EduMaxia tem <span>12</span></a>
+    <a href="#contato" data-fechar>Vamos começar <span>13</span></a>
+    <a href="#demonstracao" data-fechar>Demonstração <span>14</span></a>
+    <button class="btn" id="btn-movimento" style="margin-top:22px">Reduzir movimento</button>
+  </nav>
+</div>
+
+<!-- ABERTURA: cena 3D com água que reage ao mouse; as telas sobem uma a uma -->
+<section class="abertura" id="inicio" aria-label="Abertura">
+  <div class="abertura-palco" id="palco">
+    <canvas id="cena3d" aria-hidden="true"></canvas>
+    <div class="abertura-fallback" aria-hidden="true"><img src="assets/img/coruja-real.webp" alt="" style="width:min(40vw,320px)"></div>
+    <div class="inundacao" id="inundacao" aria-hidden="true"></div>
+
+    <div class="legendas" aria-live="polite">
+    </div>
+
+    <div class="progresso" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="rolar" id="rolar" aria-hidden="true"><span class="rato"><i></i></span></div>
+    <a class="pular" href="#manifesto">Pular abertura</a>
+    <button class="pilula btn-som" id="btn-som" aria-pressed="false" aria-label="Ligar ou desligar o som ambiente">
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="som-txt">Som desligado</span>
+    </button>
+  </div>
+</section>
+
+<main id="conteudo">
+  <!-- ponte: o fim da abertura se dissolve no azul da marca enquanto o manifesto sobe por cima -->
+  <div class="ponte" aria-hidden="true"></div>
+
+  <!-- 01 · Manifesto: dividido, editorial -->
+  <section class="manifesto" id="manifesto" aria-labelledby="manifesto-titulo">
+    <div class="manifesto-texto">
+      <div>
+        <div class="manifesto-topo revela">
+          <span class="rotulo"><b>01</b> · O que é o EduMaxia</span>
+        </div>
+        <h2 id="manifesto-titulo" style="margin-top:42px">
+          <span class="linha"><span>Toda a rede de ensino</span></span>
+          <span class="linha"><span>em uma só plataforma.</span></span>
+          <span class="linha"><span>Menos papel.</span></span>
+          <span class="linha"><span>Mais tempo para ensinar.</span></span>
+          <span class="linha"><span><em>A escola inteira conectada.</em></span></span>
+        </h2>
+        <p class="lede revela">Uma plataforma pública de ensino para toda a rede municipal: do planejamento da aula ao boletim, com inteligência que apoia o professor e nunca decide por ele.</p>
+      </div>
+      <div class="manifesto-pe revela">
+        <hr>
+        <p>Um só cadastro, um só calendário e uma só fonte de dados para escolas, Secretaria e famílias. Cada escola só enxerga o seu; uma rede nunca vê a outra, e a regra está no banco de dados, não apenas na tela.</p>
+        <div class="botoes">
+          <a class="btn btn-cheio" href="#portais">Conhecer os portais</a>
+          <a class="btn" href="#inteligencia">Como a IA trabalha</a>
+          <a class="btn" href="#recursos">Recursos da escola</a>
+        </div>
+      </div>
+    </div>
+    <div class="manifesto-midia" id="manifesto-midia">
+      <img src="assets/img/retrato-professora.jpg" alt="Professora sorrindo em uma sala de aula moderna e iluminada, com um tablet na mão" id="manifesto-foto">
+      <div class="midia-luz" aria-hidden="true"></div>
+      <canvas class="poeira" id="poeira" aria-hidden="true"></canvas>
+      <div class="chip-vidro chip-a revela">
+        <span class="rotulo">Plano de aula · 7º ano · Matemática</span>
+        <b>Porcentagens no mercado da cidade</b>
+        <span class="ok">● Revisado pela professora</span>
+      </div>
+      <div class="chip-vidro chip-b revela">
+        <span class="rotulo">Correção sugerida</span>
+        <b>Devolutiva pronta para conferir</b>
+        <span class="ok" style="color:#FFE08A">● Nenhuma nota é automática</span>
+      </div>
+      <div class="midia-barra" aria-hidden="false">
+        <button id="midia-pausa" aria-label="Pausar o movimento da imagem">❚❚</button>
+        <span id="midia-tempo">0:00</span><span class="trilho"><i id="midia-trilho"></i></span><span>0:15</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- destaques: o EduMaxia em quatro números -->
+  <section class="destaques" aria-label="O EduMaxia em destaque">
+    <div class="destaque revela"><b><span class="kpi-num-claro" data-contar="4">4</span></b><span class="d-tit">portais</span><span>Estudante e Família, Professor, Gestão da rede e Administração</span></div>
+    <div class="destaque revela"><b><span class="kpi-num-claro" data-contar="100" data-sufixo="+">100+</span></b><span class="d-tit">telas</span><span>numa interface única e fácil de aprender</span></div>
+    <div class="destaque revela"><b>Sua marca</b><span class="d-tit">multi-rede</span><span>dados isolados, nome, logomarca, cores e domínio próprios</span></div>
+    <div class="destaque revela"><b>Módulos</b><span class="d-tit">que ligam e desligam</span><span>a rede usa só o que quiser</span></div>
+  </section>
+
+  <!-- 02 · Portais -->
+  <section class="secao portais" id="portais" aria-labelledby="portais-titulo">
+    <div class="cab-secao">
+      <span class="rotulo revela"><b>02</b> · Quatro portais, uma plataforma</span>
+      <h2 class="revela" id="portais-titulo">Um só acesso. <em>Cada pessoa no portal certo.</em></h2>
+      <p class="revela">O sistema reconhece o papel de quem entra e abre o portal correspondente, com o que essa pessoa pode ver, editar e decidir.</p>
+    </div>
+    <div class="portais-grade">
+      <div class="portais-lista">
+        <article class="portal ativo" data-quadro="0">
+          <span class="num">01</span><h3>Estudante</h3>
+          <p>Missão do dia sem distrações, trilha por habilidade, atividades com devolutiva e um copiloto que explica caminhos, sem entregar a resposta pronta.</p>
+          <ul><li>Missão do dia</li><li>Trilha por habilidade</li><li>Fonte para dislexia</li><li>Pausa a cada 25 min</li></ul>
+        </article>
+        <article class="portal" data-quadro="1">
+          <span class="num">02</span><h3>Professor</h3>
+          <p>Planejar pelo livro adotado ou por um pedido, aplicar, corrigir e acompanhar. Tudo o que a IA escreve passa pelo professor antes de chegar ao estudante.</p>
+          <ul><li>Plano pela BNCC</li><li>Diário de classe</li><li>Notas pelo regimento</li><li>Correção com devolutiva</li></ul>
+        </article>
+        <article class="portal" data-quadro="2">
+          <span class="num">03</span><h3>Gestão</h3>
+          <p>Escola e Secretaria: aprovação de planejamentos, fechamento de notas, conselho de classe, frequência para a busca ativa e painéis da rede, sempre em grupos de dez ou mais.</p>
+          <ul><li>Visão da rede</li><li>Conselho de classe</li><li>Frequência e alertas</li><li>Educacenso</li></ul>
+        </article>
+        <article class="portal" data-quadro="3">
+          <span class="num">04</span><h3>Família</h3>
+          <p>Boletim, frequência e avisos do próprio filho, e nada de outros estudantes. O acesso depende do consentimento e do vínculo registrado pela escola.</p>
+          <ul><li>Boletim</li><li>Frequência</li><li>Avisos da escola</li><li>Em demonstração</li></ul>
+        </article>
+      </div>
+      <div class="portais-midia contorno" aria-hidden="true">
+        <div class="quadro ativo"><img src="assets/img/retrato-estudantes.jpg" alt="" loading="lazy"><div class="vela"></div></div>
+        <div class="quadro"><img src="assets/img/retrato-professor.jpg" alt="" loading="lazy" style="object-position:50% 40%"><div class="vela"></div></div>
+        <div class="quadro"><img src="assets/img/retrato-diretora.jpg" alt="" loading="lazy"><div class="vela"></div></div>
+        <div class="quadro"><img src="assets/img/retrato-familia.jpg" alt="" loading="lazy"><div class="vela"></div></div>
+        <div class="hud" id="hud"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 · Inteligência explicada -->
+  <section class="secao inteligencia" id="inteligencia" aria-labelledby="ia-titulo">
+    <div class="cab-secao">
+      <span class="rotulo revela"><b>03</b> · Inteligência explicada</span>
+      <h2 class="revela" id="ia-titulo">Inteligência artificial <em>a serviço de quem ensina.</em></h2>
+      <p class="revela">Ela prepara rascunhos e sugestões para poupar o seu tempo. Nada chega aos alunos sem uma pessoa conferir.</p>
+    </div>
+    <div class="console revela" id="console">
+      <div class="luz-topo" aria-hidden="true"></div>
+      <div class="console-grade">
+        <div class="painel p-fluxo">
+          <span class="rotulo">Como funciona</span>
+          <h3>Como uma sugestão chega até você</h3>
+          <p>Antes de mostrar qualquer sugestão, o sistema mede quanta certeza tem dela. Muita certeza: aparece para você. Certeza média: alguém confere antes. Pouca certeza: não aparece. E a palavra final é sempre sua.</p>
+          <svg class="fluxo-svg" id="fluxo" viewBox="0 0 760 340" role="img" aria-label="Diagrama em quatro passos. 1, quem prepara: a inteligência artificial escreve rascunhos, o sistema observa e sugere, o cálculo faz as contas. 2, quanta certeza o sistema tem. 3, o que acontece: com muita certeza aparece para você; com certeza média alguém confere antes; com pouca certeza não aparece. 4, quem decide: você aceita, muda ou recusa."></svg>
+          <div class="fluxo-exemplo-cab"><span class="rotulo">Exemplo</span><span class="fluxo-pontos" id="fluxo-pontos"></span></div>
+          <ol class="fluxo-exemplo" id="fluxo-exemplo" aria-live="polite">
+            <li><span>1 · Quem prepara</span><b></b></li>
+            <li><span>2 · Quanta certeza</span><b></b></li>
+            <li><span>3 · O que acontece</span><b></b></li>
+            <li><span>4 · Quem decide</span><b></b></li>
+          </ol>
+          <p class="nota-console">Assuntos sérios, como nota, aprovação, matrícula e saúde, sempre passam por uma pessoa, não importa a certeza do sistema. Muita certeza: 85% ou mais · certeza média: de 60% a 84% · pouca certeza: menos de 60%.</p>
+        </div>
+        <div class="painel p-nunca">
+          <span class="rotulo">O que a inteligência nunca faz</span>
+          <ul class="lista-nunca">
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="#FF8A8F" stroke-width="1.4"><circle cx="10" cy="10" r="8"/><path d="M4.5 15.5l11-11"/></svg>Dar nota sozinha</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="#FF8A8F" stroke-width="1.4"><circle cx="10" cy="10" r="8"/><path d="M4.5 15.5l11-11"/></svg>Aprovar ou reprovar</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="#FF8A8F" stroke-width="1.4"><circle cx="10" cy="10" r="8"/><path d="M4.5 15.5l11-11"/></svg>Adivinhar emoções</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="#FF8A8F" stroke-width="1.4"><circle cx="10" cy="10" r="8"/><path d="M4.5 15.5l11-11"/></svg>Fazer ranking entre alunos</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="#FF8A8F" stroke-width="1.4"><circle cx="10" cy="10" r="8"/><path d="M4.5 15.5l11-11"/></svg>Receber dados pessoais dos alunos</li>
+          </ul>
+        </div>
+        <div class="painel p-kpi"><span class="rotulo">Habilidades da BNCC</span><span class="kpi-num" data-contar="1304" data-milhar="1">0</span><p>Do Ensino Fundamental: a base de cada plano de aula e de cada trilha.</p></div>
+        <div class="painel p-kpi"><span class="rotulo">Marcadores de aprendizagem</span><span class="kpi-num" data-contar="55">0</span><p>Ajudam a entender cada turma. O professor revisa todos.</p></div>
+        <div class="painel p-kpi" id="kpi-validade"><span class="rotulo">Validade de cada marcador</span><span class="kpi-num" data-contar="1" data-sufixo=" ano letivo">0</span><p>O do estudante vale até o fim do ano letivo. O do professor é revisado todo ano.</p></div>
+        <div class="painel p-dominio">
+          <span class="rotulo">O que cada aluno já aprendeu</span>
+          <h3>Para cada habilidade, o sistema estima se o aluno já aprendeu, e atualiza a estimativa a cada atividade corrigida</h3>
+          <div class="barra-dominio" id="barra-dominio">
+            <div class="seg seg-a" data-largura="34">Menos de 60%</div>
+            <div class="seg seg-d" data-largura="22">60% a 79%</div>
+            <div class="seg seg-c" data-largura="44">80% ou mais</div>
+          </div>
+          <div class="legenda-dominio">
+            <div><b><i style="background:#E5484D"></i>Precisa de apoio</b>Recebe revisão guiada, a missão do dia é ajustada e o professor é avisado.</div>
+            <div><b><i style="background:#FDB710"></i>Aprendendo</b>Continua a trilha com novas atividades da mesma habilidade.</div>
+            <div><b><i style="background:#12A06A"></i>Já aprendeu</b>Avança. A habilidade só volta se o desempenho cair.</div>
+          </div>
+          <p class="nota-console">O professor vê cada aluno · escola e Secretaria veem só grupos de dez ou mais · nunca há ranking · números ilustrativos</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 · Recursos da escola -->
+  <section class="secao recursos" id="recursos" aria-labelledby="recursos-titulo">
+    <div class="cab-secao">
+      <span class="rotulo revela"><b>04</b> · Recursos da escola · em desenvolvimento</span>
+      <h2 class="revela" id="recursos-titulo">Do almoxarifado <em>ao prato.</em></h2>
+      <p class="revela">Estoque de cada escola, merenda do recebimento à refeição, pesagem do desperdício, trocas que exigem devolução e o custo por aluno. O ERP da prefeitura continua sendo o livro oficial; o EduMaxia é o caderno da escola.</p>
+    </div>
+    <div class="bento">
+      <article class="cartao c-sete revela">
+        <span class="selo-dado">dados de exemplo</span>
+        <span class="rotulo"><b>Merenda</b> · PNAE</span>
+        <h3>Agricultura familiar no ano</h3>
+        <svg class="grafico" id="g-merenda" viewBox="0 0 720 250" role="img" aria-label="47% das compras da merenda vêm da agricultura familiar; o mínimo legal é 45%."></svg>
+        <p>Recebimento conferido com validade, temperatura e foto. Cardápio especial para estudantes com necessidades alimentares especiais: dado de saúde, com acesso restrito e fora da IA.</p>
+      </article>
+      <article class="cartao c-cinco revela">
+        <span class="selo-dado">dados de exemplo</span>
+        <span class="rotulo"><b>Descarte</b> · pesagem do mês</span>
+        <h3>Índice de desperdício e aceitabilidade</h3>
+        <svg class="grafico" id="g-aceita" viewBox="0 0 496 312" role="img" aria-label="Índice de desperdício e aceitabilidade do almoço."></svg>
+        <p id="nota-desperdicio">Pesagem por refeição e por turma, nunca por estudante.</p>
+      </article>
+      <article class="cartao revela">
+        <span class="selo-dado">dados de exemplo</span>
+        <span class="rotulo"><b>Almoxarifado</b> · estoque da escola</span>
+        <h3>Abaixo do mínimo, pedido ao central</h3>
+        <div class="estoque" id="estoque">
+          <div class="baixo"><span>Papel A4 (resma)</span><span class="trilho"><i data-v="40"></i></span><span>4/10</span></div>
+          <div><span>Detergente 5 L</span><span class="trilho"><i data-v="100"></i></span><span>12/6</span></div>
+          <div class="baixo"><span>Lâmpada LED</span><span class="trilho"><i data-v="75"></i></span><span>6/8</span></div>
+          <div><span>Kit uniforme</span><span class="trilho"><i data-v="100"></i></span><span>17/5</span></div>
+        </div>
+        <p>A lâmpada nova só sai com a usada devolvida (logística reversa).</p>
+      </article>
+      <article class="cartao c-larga revela">
+        <span class="selo-dado">dados de exemplo</span>
+        <span class="rotulo"><b>Manutenção e custos</b> · por escola</span>
+        <h3>Custo por aluno no mês</h3>
+        <svg class="grafico" id="g-custos" viewBox="0 0 832 232" role="img" aria-label="Custo por aluno: EMEF Centro R$ 37,90; EMEF Vale Verde R$ 52,80; CEI Arco-Íris R$ 36,40."></svg>
+        <p>Ordem de serviço com fotos, executor e custo; a marca MDE ou não MDE é só sugestão, quem decide é o contador.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 05 · Sala de aula: o ciclo integrado -->
+  <section class="secao modulo" id="sala-de-aula" aria-labelledby="m1-titulo">
+    <div class="modulo-grade">
+      <div class="modulo-texto">
+        <span class="rotulo revela"><b>05</b> · Sala de aula · professor e estudante</span>
+        <h2 class="revela" id="m1-titulo">Da entrega à próxima aula, <em>o ciclo se fecha.</em></h2>
+        <p class="revela">Cada atividade corrigida atualiza o domínio por habilidade, a trilha do estudante e os relatórios da turma, e já sugere o que fazer em seguida. O professor confere e decide.</p>
+        <ul class="difs revela">
+          <li><b>Plano pela BNCC e pelo livro adotado</b><span>As habilidades do Ensino Fundamental na base de cada plano, com as fontes conferidas.</span></li>
+          <li><b>Correção em dois turnos</b><span>A IA sugere a devolutiva; o professor confere e lança a nota.</span></li>
+          <li><b>Provas inéditas</b><span>Questão repetida é barrada na comparação com o histórico da turma.</span></li>
+          <li><b>Tutor que ensina a pensar</b><span>Dicas em três níveis, sem entregar a resposta; modo mediado nos anos iniciais.</span></li>
+        </ul>
+      </div>
+      <div class="modulo-visual revela">
+        <figure class="modulo-foto"><img src="assets/img/foto-criancas-notebook.jpg" alt="Crianças do ensino fundamental estudando no notebook com o EduMaxia, em sala clara e organizada" loading="lazy"></figure>
+        <div class="modulo-cartao cartao-ciclo"><span class="rotulo">Ciclo integrado</span><svg id="g-ciclo" viewBox="0 0 420 420" role="img" aria-label="Ciclo: entrega da atividade, nota, domínio por habilidade, trilha do estudante, relatórios da turma e próxima atividade sugerida."></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 · Secretaria escolar -->
+  <section class="secao modulo modulo-alt" id="secretaria" aria-labelledby="m2-titulo">
+    <div class="modulo-grade invertida">
+      <div class="modulo-texto">
+        <span class="rotulo revela"><b>06</b> · Secretaria escolar · da matrícula ao Censo</span>
+        <h2 class="revela" id="m2-titulo">A vida escolar inteira, <em>num só cadastro.</em></h2>
+        <p class="revela">Cada estudante tem um cadastro único na rede, da pré-matrícula ao histórico. Cada etapa fica registrada, com auditoria que não se apaga, e nada é digitado duas vezes.</p>
+        <ul class="difs revela">
+          <li><b>Matrícula com ciclo de vida</b><span>Pré-matrícula, matrícula, transferência, resultado final e histórico, sem retrabalho.</span></li>
+          <li><b>Documentos com QR</b><span>Declarações e históricos com código de verificação: qualquer pessoa confere se o documento é verdadeiro.</span></li>
+          <li><b>Ano letivo aberto em lote</b><span>Enturmação em lote e planilha universal para importar e exportar.</span></li>
+          <li><b>Educacenso o ano inteiro</b><span>Pendências apontadas ao longo do ano, leiaute versionado e retorno conferido.</span></li>
+        </ul>
+      </div>
+      <div class="modulo-visual revela">
+        <figure class="modulo-foto"><img src="assets/img/tela-secretaria.jpg" alt="Secretaria de Educação com o painel do EduMaxia no notebook" loading="lazy"></figure>
+        <div class="modulo-cartao cartao-vida">
+          <span class="rotulo">Ciclo de vida da matrícula</span>
+          <svg id="g-vida" viewBox="0 0 560 150" role="img" aria-label="Linha do tempo: pré-matrícula, matrícula, enturmação, frequência, resultado final, histórico."></svg>
+          <div class="doc-qr">
+            <svg id="g-qr" viewBox="0 0 84 84" aria-hidden="true"></svg>
+            <div><span class="rotulo">Declaração de matrícula</span><b>Código de verificação</b><span class="doc-codigo">EDU-7Q4K-2M9X</span><span class="doc-ok" id="doc-ok">● documento verdadeiro</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 · Vagas: pré-matrícula pública -->
+  <section class="secao modulo" id="vagas" aria-labelledby="m3-titulo">
+    <div class="modulo-grade">
+      <div class="modulo-texto">
+        <span class="rotulo revela"><b>07</b> · Vagas · pré-matrícula pública</span>
+        <h2 class="revela" id="m3-titulo">Regra clara, <em>fila à vista de todos.</em></h2>
+        <p class="revela">A família se inscreve pela internet em cinco passos e recebe um protocolo. A ordem segue os critérios publicados pela rede; quem convoca e defere é a Secretaria de Educação.</p>
+        <ul class="difs revela">
+          <li><b>Critérios e pontos publicados</b><span>Cada família vê por que está naquela posição.</span></li>
+          <li><b>Lista pública que protege a criança</b><span>Só posição, protocolo, faixa etária e data da inscrição, nunca o nome da criança (LDB, art. 5º; Lei 14.851/2024).</span></li>
+          <li><b>Vagas por escola, à vista</b><span>Disponíveis e preenchidas, por escola, série e turno (LDB, art. 14-A).</span></li>
+        </ul>
+      </div>
+      <div class="modulo-visual vagas-visual revela">
+        <div class="celular-mock" aria-hidden="true">
+          <div class="celular-tela">
+            <span class="rotulo">Pré-matrícula · 2027</span>
+            <ol class="passos-vaga" id="passos-vaga">
+              <li>Processo</li><li>Responsável</li><li>Criança</li><li>Conferência</li><li>Protocolo</li>
+            </ol>
+            <div class="protocolo" id="protocolo-vaga"><span>Protocolo</span><b>2027-0418</b><small>guarde para consultar a posição</small></div>
+          </div>
+        </div>
+        <div class="modulo-cartao lista-vagas">
+          <span class="rotulo">Lista de espera · CEI Arco-Íris · Berçário II · integral</span>
+          <table id="tabela-vagas"><thead><tr><th>Posição</th><th>Protocolo</th><th>Faixa etária</th><th>Inscrição</th></tr></thead><tbody></tbody></table>
+          <p class="nota-lista">dados de exemplo · nenhum dado que identifique a criança</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 · Rede: marca própria, módulos e proteção -->
+  <section class="secao modulo modulo-alt" id="rede" aria-labelledby="m4-titulo">
+    <div class="modulo-grade invertida">
+      <div class="modulo-texto">
+        <span class="rotulo revela"><b>08</b> · Rede · marca, módulos e proteção</span>
+        <h2 class="revela" id="m4-titulo">Uma plataforma, <em>a marca de cada rede.</em></h2>
+        <p class="revela">Cada rede municipal tem o seu espaço isolado, com nome, cores, domínio e módulos próprios. Uma rede nunca vê a outra, e cada escola só enxerga o que é seu.</p>
+        <ul class="difs revela">
+          <li><b>Marca própria</b><span>Nome, logomarca, seis cores por função com contraste corrigido, domínio e o nome do tutor.</span></li>
+          <li><b>Módulos da rede</b><span>A Secretaria liga e desliga cada funcionalidade nova, no ritmo das escolas.</span></li>
+          <li><b>Proteção de dados por padrão</b><span>Isolamento no próprio banco de dados, auditoria imutável e nenhum dado pessoal do estudante enviado à IA.</span></li>
+          <li><b>Conformidade</b><span>Diretrizes do CNE para a IA, ECA Digital, LGPD e Lei 15.100.</span></li>
+        </ul>
+      </div>
+      <div class="modulo-visual rede-visual revela">
+        <div class="marca-demo" id="marca-demo" aria-hidden="true">
+          <div class="md-topo"><span class="md-logo"></span><b id="md-nome">Rede Municipal do Litoral</b><span class="md-avatar">AS</span></div>
+          <div class="md-corpo">
+            <div class="md-card md-destaque"><span>Missão de hoje</span><b>3 de 4</b><i style="--v:.75"></i></div>
+            <div class="md-card"><span>Frequência da turma</span><b>96%</b><i style="--v:.96"></i></div>
+            <div class="md-card"><span>Tutor</span><b id="md-tutor">Max</b><i style="--v:.5"></i></div>
+          </div>
+          <div class="md-paleta" id="md-paleta"></div>
+        </div>
+        <div class="modulo-cartao modulos-rede">
+          <span class="rotulo">Administração › Módulos da rede</span>
+          <ul id="lista-modulos">
+            <li><span>Pré-matrícula pública</span><i class="chave"></i></li>
+            <li><span>Recursos da escola</span><i class="chave"></i></li>
+            <li><span>Educademy · cursos</span><i class="chave"></i></li>
+            <li><span>Pedido por voz</span><i class="chave"></i></li>
+            <li><span>Vídeo com IA</span><i class="chave"></i></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 · Educademy: cursos criados com IA pela gestão e pela administração -->
+  <section class="secao modulo" id="educademy" aria-labelledby="m5-titulo">
+    <div class="modulo-grade">
+      <div class="modulo-texto">
+        <span class="rotulo revela"><b>09</b> · Educademy · formação criada com IA</span>
+        <h2 class="revela" id="m5-titulo">Do pedido ao curso pronto, <em>em poucos minutos.</em></h2>
+        <p class="revela">A gestão e a administração contam que curso precisam, e a IA monta a primeira versão no Educademy: módulos, atividades, avaliação e certificado. A equipe revisa, ajusta e publica para quem vai fazer o curso.</p>
+        <ul class="difs revela">
+          <li><b>Peça do seu jeito</b><span>Fale (gravação de voz), escreva ou envie um texto ou arquivo dizendo como o curso deve ser.</span></li>
+          <li><b>Pensado para quem vai receber</b><span>Público e função, etapa de ensino, carga horária, objetivos, prazo e forma de avaliação.</span></li>
+          <li><b>Pronto para o Educademy</b><span>Módulos com textos e exercícios, avaliação final, tutor de IA e certificado digital.</span></li>
+          <li><b>Revisado por uma pessoa</b><span>Nenhum curso é publicado sem a aprovação da gestão.</span></li>
+        </ul>
+      </div>
+      <div class="modulo-visual revela">
+        <figure class="modulo-foto"><img src="assets/img/foto-educademy.jpg" alt="Coordenadora da Secretaria de Educação ditando ao notebook o curso que precisa, ao lado de um professor" loading="lazy"></figure>
+        <div class="modulo-cartao cartao-curso" id="cartao-curso">
+          <span class="rotulo">Educademy › Novo curso</span>
+          <div class="curso-entradas">
+            <span class="ativa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>Gravar voz</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg>Escrever</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>Enviar arquivo</span>
+          </div>
+          <div class="curso-onda" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="curso-fala">“Quero um curso de 8 horas sobre leitura e escrita para os professores dos anos iniciais, com atividades práticas e certificado.”</p>
+          <dl class="curso-campos">
+            <div><dt>Público</dt><dd>Professores dos anos iniciais</dd></div>
+            <div><dt>Carga horária</dt><dd>8 horas</dd></div>
+            <div><dt>Avaliação</dt><dd>Atividade prática + questionário</dd></div>
+          </dl>
+          <div class="curso-pronto"><b>Curso montado</b><span>4 módulos · 12 atividades · avaliação final · certificado</span><i class="curso-barra"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 · Base de conhecimento da rede -->
+  <section class="secao modulo modulo-alt" id="base" aria-labelledby="m6-titulo">
+    <div class="modulo-grade invertida">
+      <div class="modulo-texto">
+        <span class="rotulo revela"><b>10</b> · Base de conhecimento da rede</span>
+        <h2 class="revela" id="m6-titulo">A IA que conhece <em>as regras do seu município.</em></h2>
+        <p class="revela">A rede envia os próprios documentos e o EduMaxia passa a responder, planejar e orientar a partir deles, sempre mostrando de onde veio a informação. Mudou uma lei ou trocou o livro didático? Basta enviar o documento novo.</p>
+        <ul class="difs revela">
+          <li><b>Leis e normas do município</b><span>Regimento escolar, resoluções do conselho municipal, decretos e calendário letivo.</span></li>
+          <li><b>Currículo e livros didáticos</b><span>O currículo da rede e os livros adotados em cada escola guiam planos de aula e atividades.</span></li>
+          <li><b>Resposta com a fonte</b><span>Cada resposta indica o documento usado, para qualquer pessoa conferir.</span></li>
+          <li><b>Cada rede com a sua base</b><span>Os documentos de um município nunca aparecem para outro.</span></li>
+        </ul>
+      </div>
+      <div class="modulo-visual base-visual revela" id="base-visual">
+        <ul class="base-docs" aria-hidden="true">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><span>Lei municipal de educação</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><span>Regimento escolar da rede</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><span>Currículo da rede</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><span>Livro didático adotado</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg><span>Calendário letivo</span></li>
+        </ul>
+        <svg class="base-linhas" viewBox="0 0 120 300" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 30 C60 30 60 150 120 150"/><path d="M0 90 C60 90 60 150 120 150"/><path d="M0 150 L120 150"/><path d="M0 210 C60 210 60 150 120 150"/><path d="M0 270 C60 270 60 150 120 150"/>
+        </svg>
+        <div class="base-resposta">
+          <span class="rotulo">Perguntar ao EduMaxia</span>
+          <p class="base-pergunta">Quando acontece a recuperação deste trimestre?</p>
+          <p class="base-texto">Pelo calendário letivo da rede, a recuperação acontece na última semana do trimestre, com atividades definidas pelo professor de cada turma.</p>
+          <span class="base-fonte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg>Fonte: Calendário letivo da rede · exemplo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 · Funcionalidades: tudo o que o EduMaxia faz, por público -->
+  <section class="secao funcionalidades" id="funcionalidades" aria-labelledby="func-titulo">
+    <div class="cab-secao">
+      <span class="rotulo revela"><b>11</b> · Funcionalidades</span>
+      <h2 class="revela" id="func-titulo">Tudo o que a rede precisa, <em>em um só lugar.</em></h2>
+      <p class="revela">Escolha quem você é e veja o que o EduMaxia faz por você.</p>
+    </div>
+    <div class="func-grade revela">
+      <div class="func-abas" role="tablist" aria-label="Funcionalidades por público"><button class="func-aba ativa" role="tab" id="aba-professor" aria-controls="painel-professor" aria-selected="true" tabindex="0"><span>Para o professor</span><small>9</small></button><button class="func-aba" role="tab" id="aba-estudante" aria-controls="painel-estudante" aria-selected="false" tabindex="-1"><span>Para o estudante e a família</span><small>6</small></button><button class="func-aba" role="tab" id="aba-educacao-especial" aria-controls="painel-educacao-especial" aria-selected="false" tabindex="-1"><span>Educação Especial e inclusão</span><small>6</small></button><button class="func-aba" role="tab" id="aba-gestao" aria-controls="painel-gestao" aria-selected="false" tabindex="-1"><span>Para a gestão da rede</span><small>5</small></button><button class="func-aba" role="tab" id="aba-secretaria-escolar" aria-controls="painel-secretaria-escolar" aria-selected="false" tabindex="-1"><span>Secretaria escolar completa</span><small>11</small></button><button class="func-aba" role="tab" id="aba-recursos-escola" aria-controls="painel-recursos-escola" aria-selected="false" tabindex="-1"><span>Recursos da escola</span><small>5</small></button><button class="func-aba" role="tab" id="aba-administracao" aria-controls="painel-administracao" aria-selected="false" tabindex="-1"><span>Administração e integrações</span><small>5</small></button></div>
+      <div class="func-paineis"><div class="func-painel" role="tabpanel" id="painel-professor" aria-labelledby="aba-professor"><h3>Para o professor</h3><ul><li><b>Planejar aula com IA</b>: plano a partir da BNCC e do currículo da rede, com ilustrações e vídeos conferidos pelo assunto; tudo editável.</li><li><b>Criar conteúdo</b>: exercícios, jogos, gincanas e provas inéditas, com banco de questões sem repetição.</li><li><b>Chamada por toque ou por voz</b>, notas e quadro de horários.</li><li><b>Correção em dois turnos</b>: a IA sugere, o professor decide a nota.</li><li><b>Fluência leitora</b>: grava a leitura do estudante e mede palavras por minuto e precisão.</li><li><b>Mapa da turma e Programa Ponte</b>: quem precisa de quê, por habilidade, ligando os interesses do estudante ao conteúdo.</li><li><b>Perguntar ao EduMaxia</b>: respostas tiradas da base de conteúdo da própria rede, com a fonte indicada.</li><li><b>Aula ao vivo</b> integrada à plataforma.</li><li><b>Educademy Docente</b>: formação continuada com certificado digital.</li></ul></div><div class="func-painel" role="tabpanel" id="painel-estudante" aria-labelledby="aba-estudante" hidden><h3>Para o estudante e a família</h3><ul><li><b>Missão do dia</b>, salas virtuais e atividades separadas em a fazer, feitas e pendentes.</li><li><b>Trilha do conhecimento</b>: percentual por disciplina e o porquê de cada item estar na trilha.</li><li><b>Tutor socrático</b>: dicas em 3 níveis em vez de entregar a resposta; modo mediado nos anos iniciais.</li><li><b>Simulados configuráveis</b>, com correção automática e acompanhamento da evolução.</li><li><b>Acessibilidade de verdade</b>: fonte para dislexia, alto contraste, voz em todas as telas e aplicativo instalável (PWA).</li><li><b>Família</b>: o responsável acompanha o filho, pede documentos e recebe comunicados.</li></ul></div><div class="func-painel" role="tabpanel" id="painel-educacao-especial" aria-labelledby="aba-educacao-especial" hidden><h3>Educação Especial e inclusão</h3><ul><li><b>Estudantes público-alvo da Educação Especial</b>: com deficiência, com transtornos globais do desenvolvimento (inclusive autismo) e com altas habilidades ou superdotação, registrados na ficha no padrão do Educacenso.</li><li><b>Atendimento Educacional Especializado (AEE)</b>: matrícula no AEE, com o PEI e o plano de AEE de cada estudante.</li><li><b>Recursos para as provas do Inep</b>: registrados na ficha do estudante e levados ao Censo Escolar.</li><li><b>Laudo protegido</b>: fica em área restrita: abrir exige um motivo, que vai para a auditoria; o laudo nunca é enviado à IA.</li><li><b>Acessibilidade em todas as telas</b>: fonte para dislexia, alto contraste, voz e aplicativo instalável.</li><li><b>Cada um no seu ritmo</b>: trilha por habilidade e tutor com dicas em três níveis; modo mediado nos anos iniciais.</li></ul></div><div class="func-painel" role="tabpanel" id="painel-gestao" aria-labelledby="aba-gestao" hidden><h3>Para a gestão da rede</h3><ul><li><b>Painel da rede</b>, escolas e turmas, calendário letivo e quadro de horários.</li><li><b>Perguntar aos dados</b>: a gestão pergunta em português e recebe a resposta em números da rede.</li><li><b>Equidade, alfabetização e permanência</b>: indicadores por escola, turma e habilidade, com painéis que escondem grupos pequenos para proteger a privacidade.</li><li><b>Financiamento</b>: acompanhamento das condicionalidades do VAAR.</li><li><b>WhatsApp das famílias</b> e reuniões ao vivo.</li></ul></div><div class="func-painel" role="tabpanel" id="painel-secretaria-escolar" aria-labelledby="aba-secretaria-escolar" hidden><h3>Secretaria escolar completa</h3><ul><li><b>Estudantes, matrículas e movimentação</b>: transferência, remanejamento, reclassificação e rematrícula.</li><li><b>Histórico e documentos oficiais em PDF com QR Code</b>: qualquer pessoa confere a autenticidade numa página pública.</li><li><b>Pedidos das famílias</b>: declarações e documentos solicitados pela internet.</li><li><b>Pré-matrícula e fila de vagas pública</b>: protocolo, lista transparente e consulta de escolas; a secretaria também registra pela família que não tem internet.</li><li><b>Educacenso</b>: gera o arquivo no leiaute oficial do Inep e aponta os erros antes do envio.</li><li><b>Importação por planilha e &quot;Abrir ano letivo&quot;</b> com um clique.</li><li><b>Servidores</b>: ficha, afastamentos e substituição com sugestão de substituto.</li><li><b>Frequência e alertas</b>: aviso antes do limite de 30% de faltas da LDB, relatórios de frequência do Bolsa Família e dossiê para a rede de proteção.</li><li><b>Mensagens às famílias</b>: modelo com a evidência da frequência, aprovado por uma pessoa antes de sair pelo WhatsApp.</li><li><b>Previsão de evasão</b>: modelo transparente, que mostra o motivo de cada alerta e é sempre validado por uma pessoa.</li><li><b>Atendimento educacional especializado</b>: PEI e plano de AEE do estudante.</li></ul></div><div class="func-painel" role="tabpanel" id="painel-recursos-escola" aria-labelledby="aba-recursos-escola" hidden><h3>Recursos da escola</h3><ul><li><b>Almoxarifado por escola</b>: catálogo, requisições, inventário e estoque.</li><li><b>Merenda</b>: recebimento conferido (temperatura e validade), cardápio, refeições servidas, dietas especiais, controle da cota da agricultura familiar e pacote para o Conselho de Alimentação Escolar.</li><li><b>Desperdício e resíduos com pesagem</b>: sobra por refeição, índice de aceitabilidade e doações dentro da lei.</li><li><b>Trocas e cautelas</b>: a peça nova sai do almoxarifado com a devolução da usada (logística reversa).</li><li><b>Manutenção e custos por escola</b>: ordens de serviço, manutenção preventiva, rateio mensal, custo por aluno e classificação MDE.</li></ul></div><div class="func-painel" role="tabpanel" id="painel-administracao" aria-labelledby="aba-administracao" hidden><h3>Administração e integrações</h3><ul><li><b>Central de parametrização</b>: critérios, regras, taxonomias e fila de revisão.</li><li><b>Marca e logomarca</b>, usuários e acessos, pedidos de titulares da LGPD.</li><li><b>Governança de IA</b>: limites de custo, escolha do provedor, registro de cada uso e inventário dos usos de IA da rede.</li><li><b>Base de conhecimento da rede</b>: a IA responde a partir dos documentos do próprio município.</li><li><b>Integrações</b>: leitura do i-Educar, exportações para programas federais e para o transporte escolar (SETE), importação de avaliações de alfabetização e chaves de IA guardadas cifradas.</li></ul></div></div>
+    </div>
+  </section>
+
+  <!-- 12 · O que só o EduMaxia tem -->
+  <section class="secao ineditismos" id="ineditismos" aria-labelledby="ined-titulo">
+    <div class="cab-secao">
+      <span class="rotulo revela"><b>12</b> · Diferenciais</span>
+      <h2 class="revela" id="ined-titulo">O que só <em>o EduMaxia tem.</em></h2>
+    </div>
+    <ol class="lista-ineditos"><li class="revela"><span class="num-ouro">1</span><div><b>IA que ajuda, gente que decide.</b> A IA nunca dá nota, nunca aprova ou reprova e nunca aplica sanção; alertas de alto risco sempre passam por uma pessoa.</div></li><li class="revela"><span class="num-ouro">2</span><div><b>Duas inteligências separadas:</b> uma escreve, outra analisa e encaminha. Cálculos de nota e domínio são feitos por código, com resultado conferível.</div></li><li class="revela"><span class="num-ouro">3</span><div><b>Pronto para a Resolução CNE/CP 1/2026, a LGPD e o ECA Digital desde o projeto:</b> sem inferir emoções, sem reconhecimento facial, sem design viciante, sem ranking público entre estudantes, sem publicidade e sem perfilamento.</div></li><li class="revela"><span class="num-ouro">4</span><div><b>Proteção de menores na IA:</b> dados pessoais do estudante (CPF, endereço, foto, voz, laudos) não são enviados à IA; para estudantes, a geração de conteúdo usa modo protegido.</div></li><li class="revela"><span class="num-ouro">5</span><div><b>Do pedagógico ao almoxarifado numa só plataforma:</b> sala de aula, secretaria, merenda, estoque e custos com os mesmos dados, sem redigitação.</div></li><li class="revela"><span class="num-ouro">6</span><div><b>Pesagem do desperdício da merenda e devolução do usado</b>, raros em sistemas de gestão escolar.</div></li><li class="revela"><span class="num-ouro">7</span><div><b>Documento com QR Code verificável publicamente.</b></div></li><li class="revela"><span class="num-ouro">8</span><div><b>Fila de vagas pública e transparente.</b></div></li><li class="revela"><span class="num-ouro">9</span><div><b>Cada rede liga só o que quer</b> e mantém a própria marca.</div></li><li class="revela"><span class="num-ouro">10</span><div><b>Voz em todas as telas e acessibilidade como padrão.</b></div></li><li class="revela"><span class="num-ouro">11</span><div><b>Feito com quem está na escola:</b> rede de demonstração completa, com dados fictícios, avaliada por professores e gestores de redes municipais.</div></li></ol>
+  </section>
+
+  <!-- 13 · Chamada final -->
+  <section class="final" id="contato" aria-labelledby="final-titulo">
+    <div class="final-coruja revela" id="final-coruja" aria-hidden="true">
+      <img class="aberta" src="assets/img/coruja-real.webp" alt="">
+      <img class="piscando" src="assets/img/coruja-piscadela.webp" alt="" loading="lazy">
+      <img class="fechada" src="assets/img/coruja-fechada.webp" alt="" loading="lazy">
+    </div>
+    <h2 class="revela" id="final-titulo">Vamos levar a sua rede para <em class="metal-azul">uma só plataforma?</em></h2>
+    <p class="revela">Escolas-piloto, calendário e matriz oficiais, um interlocutor jurídico para a LGPD e acesso de leitura ao sistema atual. É o que a rede define para começar. Antes disso, a demonstração mostra os portais funcionando com uma rede fictícia.</p>
+    <div class="botoes revela">
+      <a class="btn btn-cheio" href="../edumaxia-demo.html">Ver a demonstração</a>
+      <a class="btn" href="#portais">Conhecer os portais</a>
+    </div>
+    <div class="final-fotos revela">
+      <figure><img src="assets/img/foto-aluno-mae.jpg" alt="Aluno mostra no celular o que estudou para a mãe, na cozinha de casa" loading="lazy"><figcaption>Em casa: o estudo do dia na palma da mão.</figcaption></figure>
+      <figure><img src="assets/img/foto-informatica.jpg" alt="Sala de informática de uma escola pública com estudantes usando o EduMaxia" loading="lazy"><figcaption>Na escola: sala de informática para estudar e fazer avaliações.</figcaption></figure>
+      <figure><img src="assets/img/retrato-familia.jpg" alt="Pai, mãe e filha acompanham no celular as notícias da escola" loading="lazy"><figcaption>Com a família: boletim, frequência e avisos.</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 14 · Demonstração simulada: roda inteira na página, com dados fictícios -->
+  <section class="secao demo" id="demonstracao" aria-labelledby="demo-titulo">
+    <div class="demo-palco">
+      <aside class="demo-lado revela">
+        <span class="rotulo"><b>14</b> · Demonstração</span>
+        <h2 class="demo-titulo" id="demo-titulo">Veja o EduMaxia <span class="metal-azul">por dentro.</span></h2>
+        <p class="demo-lead">A demonstração abre os portais do professor, do estudante e da gestão da rede com uma rede de ensino fictícia. Tudo roda nesta página: nada é enviado e nenhum dado é real.</p>
+        <ol class="demo-passos">
+          <li><span class="num-ouro">1</span><div><b>Escolha o portal</b><span>Professor, estudante ou gestão da rede, no seletor "Visualizar como".</span></div></li>
+          <li><span class="num-ouro">2</span><div><b>Use as ferramentas</b><span>Chamada por voz ou texto, plano de aula, correção, tutor, fila de vagas, documento com QR Code e merenda.</span></div></li>
+          <li><span class="num-ouro">3</span><div><b>A decisão é sempre de uma pessoa</b><span>A IA sugere; nota, aprovação e envio às famílias dependem de quem usa.</span></div></li>
+        </ol>
+        <p class="demo-selo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="4.5" y="10" width="15" height="10.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Dados fictícios · nenhuma informação sai da página</p>
+      </aside>
+
+      <div class="demo-cartao revela">
+        <fieldset class="demo-grupo">
+          <legend><span class="demo-num">01</span>Portal do professor</legend>
+          <p class="demo-lead" style="margin:0">Painel do dia, chamada por voz ou texto, plano de aula pela BNCC e correção em que a IA sugere e o professor decide a nota.</p>
+        </fieldset>
+        <fieldset class="demo-grupo">
+          <legend><span class="demo-num">02</span>Portal do estudante</legend>
+          <p class="demo-lead" style="margin:0">Missão do dia, trilha do conhecimento, tutor que dá dicas em três níveis em vez da resposta e recursos de acessibilidade.</p>
+        </fieldset>
+        <fieldset class="demo-grupo">
+          <legend><span class="demo-num">03</span>Gestão da rede e secretaria</legend>
+          <p class="demo-lead" style="margin:0">Painel da rede, perguntas aos dados, fila de vagas pública, documento com QR Code verificável, alertas de frequência e merenda.</p>
+        </fieldset>
+        <div class="demo-acoes">
+          <a class="btn btn-cheio demo-enviar" href="../edumaxia-demo.html">Abrir a demonstração<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p><b>EduMaxia</b> · educação · conhecimento · futuro</p>
+  <p class="direitos">Página de apresentação do produto. As telas e os números marcados como exemplo são ilustrativos.</p>
+  <p class="direitos">Copyright © 2026 SmartInovaT. Todos os direitos reservados.</p>
+</footer>
+
+<!-- estrela dourada metálica (símbolo reutilizado) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF4C2"/><stop offset=".35" stop-color="#FDB710"/><stop offset=".55" stop-color="#B9780A"/><stop offset=".75" stop-color="#FFD766"/><stop offset="1" stop-color="#E39A06"/>
+    </linearGradient>
+    <symbol id="estrela" viewBox="0 0 100 100"><path d="M50 2 C54 34 66 46 98 50 C66 54 54 66 50 98 C46 66 34 54 2 50 C34 46 46 34 50 2 Z" fill="url(#ouro)" stroke="rgba(255,255,255,.7)" stroke-width="1"/></symbol>
+  </defs>
+</svg>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script type="module" src="assets/js/pagina.js?v=20261127t2"></script>
+<script src="assets/js/barra.js" defer></script>
+</body>
+</html>

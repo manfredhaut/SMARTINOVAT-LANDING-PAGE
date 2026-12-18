@@ -22,7 +22,9 @@
     edumaxia: { name: 'EduMaxia', file: 'edumaxia-entrar.html' },
     bellavitia: { name: 'Bellavitia', file: 'bellavitia-landing.html' },
     solochordys: { name: 'Solochordys', file: 'solochordys-landing.html' },
-    parthituria: { name: 'Parthituria', file: 'parthituria-landing.html' }
+    parthituria: { name: 'Parthituria', file: 'parthituria-landing.html' },
+    ohmnitouria: { name: 'Ohmnitouria', file: 'ohmnitouria-landing.html' },
+    vittoriai: { name: 'VittorAI', file: 'vittoriai-landing.html' }
   };
 
   /* ---------- Bilingual Content Dictionary (PT & EN) ---------- */
@@ -148,7 +150,7 @@
         fmtEyebrow: 'JORNADA DE CONTRATAÇÃO EM 5 FORMATOS',
         fmtTitle: 'Como Contratar: Do Diagnóstico de Escopo Fechado ao Software Sob Medida',
         fmtSubtitle:
-          'As 9 aplicações próprias que operamos nasceram de necessidades que não existiam em prateleira. Se o seu desafio envolve dado, processo ou decisão, escolha o formato mais adequado ao momento da sua empresa.',
+          'As 11 aplicações próprias que operamos nasceram de necessidades que não existiam em prateleira. Se o seu desafio envolve dado, processo ou decisão, escolha o formato mais adequado ao momento da sua empresa.',
         fmtTrackCaption: 'JORNADA MODULAR DE CONTRATAÇÃO • ENTRE PELO ESCOPO EXATO QUE SUA OPERAÇÃO PRECISA',
         fmtWord: 'FORMATO ',
         fmtWhenKicker: ' • QUANDO ESCOLHER',
@@ -709,7 +711,7 @@
           whatClientGets: [
             'Arquitetura completa, interface web moderna (React / Next.js), banco de dados e motor de IA.',
             'Segurança corporativa nativa (autenticação federada, CSP restritiva, cofre e auditoria).',
-            'Implantação em servidores dedicados/containers — a mesma engenharia demonstrada nas 9 aplicações próprias integradas nesta vitrine.'
+            'Implantação em servidores dedicados/containers — a mesma engenharia demonstrada nas 11 aplicações próprias integradas nesta vitrine.'
           ],
           commitmentProfile:
             'Projeto estruturado por entregas verificáveis em ambiente real, sem terceirizar código para fábricas externas.',
@@ -881,7 +883,7 @@
         fmtEyebrow: '5-FORMAT ENGAGEMENT PROGRESSION',
         fmtTitle: 'How to Engage: From Fixed-Scope Diagnostic to Custom Production Software',
         fmtSubtitle:
-          'All 9 proprietary applications we operate were born from needs no off-the-shelf tool could solve. If your challenge involves data, process, or decision-making, choose the engagement format built for your stage.',
+          'All 11 proprietary applications we operate were born from needs no off-the-shelf tool could solve. If your challenge involves data, process, or decision-making, choose the engagement format built for your stage.',
         fmtTrackCaption: 'MODULAR ENGAGEMENT TRACK • START WITH THE EXACT SCOPE YOUR OPERATION NEEDS',
         fmtWord: 'FORMAT ',
         fmtWhenKicker: ' • WHEN TO CHOOSE',
@@ -1441,7 +1443,7 @@
           whatClientGets: [
             'Full-stack architecture, modern web UI (React / Next.js), data pipelines, and AI engine.',
             'Enterprise-grade security built in (federated SSO, strict CSP, credential vault, audit logs).',
-            'Deployment on dedicated VPS/containers—the exact engineering demonstrated across the 9 proprietary applications in this showcase.'
+            'Deployment on dedicated VPS/containers—the exact engineering demonstrated across the 11 proprietary applications in this showcase.'
           ],
           commitmentProfile:
             'Milestone-driven engineering executed 100% in-house without outsourcing code to third-party dev shops.',

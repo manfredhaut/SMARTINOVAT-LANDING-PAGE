@@ -1,0 +1,65 @@
+/* EduMaxia · landing — barra fixa (27/11).
+ * Marca: coruja em alta resolução + nome em texto (nítido em qualquer tela), dentro de uma pílula de vidro igual às
+ * outras peças da barra, para ficar legível sobre qualquer seção (clara, azul ou escura) e sem fundo branco.
+ * Som: botão na barra, ao lado dos demais, ligado ao mesmo controle da trilha. */
+
+/* 27/11 (Manfred): a logomarca oficial, vazada (sem caixa nem fundo), na mesma altura dos botões da barra (42 px).
+   Sobre seções escuras ou azuis a barra troca sozinha para a versão com "Edu" branco (contato.js mede o fundo). */
+.marca-topo { height: 42px; padding: 0; background: none; border: 0; box-shadow: none; transition: transform .3s var(--ease); }
+.marca-topo:hover { transform: translateY(-1px); }
+.marca.marca-topo img { height: 42px; width: auto; }
+.topo.sobre-escuro .marca .logo-claro { display: none; }
+.topo.sobre-escuro .marca .logo-escuro { display: block; }
+.topo.sobre-claro .marca .logo-claro { display: block; }
+.topo.sobre-claro .marca .logo-escuro { display: none; }
+
+/* botão de som na barra */
+.pilula-som { gap: 10px; }
+.eq-topo { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; }
+.eq-topo i { width: 2.5px; height: 4px; border-radius: 2px; background: currentColor; opacity: .55; transition: height .3s, opacity .3s; }
+.pilula-som[aria-pressed="true"] { border-color: rgba(4, 169, 251, .55); box-shadow: 0 0 0 1px rgba(4, 169, 251, .2), 0 0 22px -8px rgba(4, 169, 251, .8); }
+.pilula-som[aria-pressed="true"] .eq-topo i { opacity: 1; background: var(--azul); animation: eq-topo 1s ease-in-out infinite; }
+.pilula-som[aria-pressed="true"] .eq-topo i:nth-child(2) { animation-delay: -.3s; }
+.pilula-som[aria-pressed="true"] .eq-topo i:nth-child(3) { animation-delay: -.6s; }
+.pilula-som[aria-pressed="true"] .eq-topo i:nth-child(4) { animation-delay: -.15s; }
+:root[data-tema="escuro"] .pilula-som[aria-pressed="true"] .eq-topo i { background: var(--ceu); }
+@keyframes eq-topo { 0%, 100% { height: 4px; } 50% { height: 14px; } }
+.movimento-reduzido .pilula-som .eq-topo i { animation: none !important; height: 10px; }
+
+/* celular: só os ícones, para caber */
+@media (max-width: 640px) {
+  .marca.marca-topo img { height: 36px; }
+  .marca-topo { height: 36px; }
+  .pilula-som .txt { display: none; }
+  .pilula-som { padding: 0 14px; }
+}
+
+/* 27/11: botão "Entrar" na barra fixa, leva à tela de login (/entrar) */
+.pilula-entrar {
+  color: #fff; border-color: #0256DA; font-weight: 500;
+  background: linear-gradient(180deg, #2F86FF 0%, #0363F6 55%, #0250D0 100%);
+  box-shadow: 0 10px 22px -12px rgba(3, 99, 246, .85), inset 0 1px 0 rgba(255, 255, 255, .28);
+}
+.pilula-entrar:hover { color: #fff; border-color: #0363F6; background: linear-gradient(180deg, #4A97FF 0%, #1270FA 55%, #0363F6 100%); }
+.pilula-entrar svg { width: 17px; height: 17px; }
+@media (max-width: 640px) { .pilula-entrar .txt { display: none; } .pilula-entrar { padding: 0 13px; } }
+
+/* 27/11 (Manfred): botões da barra mais estreitos, no mesmo padrão */
+.topo .pilula { padding: 0 13px; gap: 7px; letter-spacing: .1em; }
+.topo .topo-acoes { gap: 8px; }
+
+/* 27/11: "Entrar" transparente e discreto no portão e na abertura; quando a barra fixa aparece, ele some */
+.entrar-discreto {
+  position: fixed; z-index: 125; top: max(18px, env(safe-area-inset-top)); right: clamp(16px, 3vw, 36px);
+  display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px; border-radius: 999px;
+  font-family: var(--fm); font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; text-decoration: none;
+  color: rgba(234, 240, 255, .82); background: rgba(255, 255, 255, .06); border: 1px solid rgba(234, 240, 255, .28);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .6s var(--ease), visibility .6s, background .3s, border-color .3s;
+}
+.entrar-discreto svg { width: 15px; height: 15px; }
+.entrar-discreto:hover { color: #fff; background: rgba(255, 255, 255, .14); border-color: rgba(234, 240, 255, .6); }
+body.na-abertura .entrar-discreto { opacity: 1; visibility: visible; pointer-events: auto; }
+
+/* 27/11: no celular (toque) a abertura é mais longa, para as telas e a coruja entrarem no ritmo do computador */
+@media (pointer: coarse) { .abertura { height: 1350vh; } }

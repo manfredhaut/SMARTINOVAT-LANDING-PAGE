@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Parthituria — Estúdio Coral SATB &amp; Gravura Musical</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=2" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./favicon-192.png?v=2" />
+  <link rel="icon" href="./favicon.ico?v=2" sizes="48x48" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=2" />
+  <link rel="manifest" href="./site.webmanifest" />
+  <meta name="theme-color" content="#0B1220" />
+  <style>
+    @font-face{font-family:'Plus Jakarta Sans';font-weight:400;font-display:swap;src:url(./fonts/plus-jakarta-sans-latin-400-normal.woff2) format('woff2')}
+    @font-face{font-family:'Plus Jakarta Sans';font-weight:500;font-display:swap;src:url(./fonts/plus-jakarta-sans-latin-500-normal.woff2) format('woff2')}
+    @font-face{font-family:'Plus Jakarta Sans';font-weight:600;font-display:swap;src:url(./fonts/plus-jakarta-sans-latin-600-normal.woff2) format('woff2')}
+    @font-face{font-family:'Plus Jakarta Sans';font-weight:700;font-display:swap;src:url(./fonts/plus-jakarta-sans-latin-700-normal.woff2) format('woff2')}
+    @font-face{font-family:'Plus Jakarta Sans';font-weight:800;font-display:swap;src:url(./fonts/plus-jakarta-sans-latin-800-normal.woff2) format('woff2')}
+    @font-face{font-family:'Cormorant Garamond';font-weight:600 700;src:local('Cormorant Garamond SemiBold'),local('Cormorant Garamond Bold'),local('Cormorant Garamond'),local('Garamond'),local('Georgia')}
+    @font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;src:local('Cormorant Garamond SemiBold Italic'),local('Garamond Italic'),local('Georgia Italic')}
+    @font-face{font-family:'JetBrains Mono';font-weight:500 700;src:local('JetBrains Mono'),local('Cascadia Mono'),local('Consolas')}
+  </style>
+  <script>
+    /* Demonstração offline: nenhuma chamada sai do navegador. Só a música de exemplo está disponível. */
+    (function () {
+      var SONG = 'yt_ia-PVF8a98w';
+      var MSG = 'Demonstração: importar ou transcrever novas músicas está desativado nesta versão.';
+      var realFetch = window.fetch.bind(window);
+      function json(obj, status) {
+        return Promise.resolve(new Response(JSON.stringify(obj), { status: status || 200, headers: { 'Content-Type': 'application/json' } }));
+      }
+      function pathOf(input) {
+        var u = typeof input === 'string' ? input : (input && input.url) || String(input);
+        try { return new URL(u, location.href).pathname; } catch (e) { return u; }
+      }
+      function scoreData() {
+        return realFetch('./scores/' + SONG + '/score_data.json').then(function (r) { return r.json(); });
+      }
+      window.fetch = function (input, init) {
+        var p = pathOf(input);
+        var i = p.indexOf('/api/');
+        if (i >= 0) {
+          var api = p.slice(i);
+          if (api.indexOf('/api/songs') === 0) return json([{ folder: SONG, url: './scores/' + SONG + '/score_data.json' }]);
+          if (api.indexOf('/api/log') === 0 || api.indexOf('/api/settings') === 0) return json({ ok: true });
+          if (api.indexOf('/api/youtube/download') === 0) {
+            var body = (init && typeof init.body === 'string') ? init.body : '';
+            if (body.indexOf('ia-PVF8a98w') >= 0) {
+              return scoreData().then(function (m) {
+                return new Response(JSON.stringify({ status: 'completed', manifest: m, files: m.files, title: m.title, durationSeconds: m.durationSeconds }), { status: 200, headers: { 'Content-Type': 'application/json' } });
+              });
+            }
+          }
+          return json({ detail: MSG }, 403);
+        }
+        if (p.indexOf('/scores/') >= 0 && p.indexOf('/scores/' + SONG + '/') < 0 && p.indexOf('/scores/parthituria_logo') < 0) {
+          return json({ detail: 'Não disponível na demonstração.' }, 404);
+        }
+        return realFetch(input, init);
+      };
+      if (navigator.sendBeacon) navigator.sendBeacon = function () { return true; };
+    })();
+  </script>
+  <script type="module" crossorigin src="./assets/index-CqaXAH8M.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dpig31RM.css">
+</head>
+
+<body class="bg-[#F6F5F0] text-slate-900 antialiased selection:bg-[#22B8CF]/20 selection:text-slate-900">
+  <div id="root"></div>
+</body>
+
+</html>

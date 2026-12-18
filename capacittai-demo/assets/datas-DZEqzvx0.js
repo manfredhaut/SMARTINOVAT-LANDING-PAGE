@@ -1,0 +1,1 @@
+import{f as e}from"./loader-circle-IqGtLzaF.js";function t(t){if(!t)return`—`;let n=/^(\d{4})-(\d{2})-(\d{2})$/.exec(t);if(n)return new Date(+n[1],n[2]-1,+n[3]).toLocaleDateString(e);let r=/^\d{4}-\d{2}-\d{2}T[\d:.]+$/.test(t)?`${t}Z`:t,i=new Date(r);return Number.isNaN(i.getTime())?`—`:i.toLocaleDateString(e)}export{t};

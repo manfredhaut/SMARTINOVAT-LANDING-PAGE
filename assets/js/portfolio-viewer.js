@@ -1,5 +1,5 @@
 /**
- * SmartInovaT — Portfólio Interativo das 9 Aplicações Web Mocadas Locais
+ * SmartInovaT — Portfólio Interativo das 11 Aplicações Web Mocadas Locais
  * Escopo exclusivo: assets/js/portfolio-viewer.js
  * Suporte completo: Bilíngue (PT-BR / EN), Light/Dark Theme SVGs, SMARTINOVAT_ROOT_PREFIX & dataLayer
  * Regra estrita: Acesso 100% local às páginas HTML mocadas (zero links/subdomínios externos)
@@ -9,25 +9,25 @@
 
   var I18N = {
     pt: {
-      livePill: 'Vitrine Interativa (9)',
-      stripNoteStrong: '9 aplicações web demonstrativas navegáveis',
+      livePill: 'Vitrine Interativa (11)',
+      stripNoteStrong: '11 aplicações web demonstrativas navegáveis',
       stripNoteRest:
         ' — arquitetura de nova geração sustentada por +30 anos de expertise industrial real. ',
       stripAnchor: 'Solicitar projeto sob medida →',
       mockupBadge: 'Demo Interativa • Aplicação Mocada',
       mockupShort: 'demo interativa',
-      counterAll: '9 de 9 aplicações demonstrativas exibidas',
+      counterAll: '11 de 11 aplicações demonstrativas exibidas',
       counterFiltered: function (n) {
-        return 'Exibindo ' + n + ' de 9 aplicações';
+        return 'Exibindo ' + n + ' de 11 aplicações';
       },
       filterToolbarAria: 'Filtrar aplicações por eixo de solução',
       searchPlaceholder: 'Buscar por dor, stack, Keycloak, IA...',
-      searchAria: 'Buscar entre as 9 aplicações do portfólio',
+      searchAria: 'Buscar entre as 11 aplicações do portfólio',
       clearSearch: 'Limpar busca',
       emptyTitle: 'Nenhuma aplicação encontrada para esse filtro',
       emptyDesc:
-        'Limpe a busca ou selecione "Todas (9)" para explorar o portfólio completo da SmartInovaT.',
-      emptyReset: 'Mostrar todas as 9 aplicações',
+        'Limpe a busca ou selecione "Todas (11)" para explorar o portfólio completo da SmartInovaT.',
+      emptyReset: 'Mostrar todas as 11 aplicações',
       liveCue: 'Preview ao vivo',
       openPreviewAria: function (name) {
         return 'Abrir preview interativo de ' + name;
@@ -37,7 +37,7 @@
       proofStrong: 'Arquitetura & Prova Técnica:',
       btnPreview: 'Abrir preview',
       btnFullPage: 'Página completa ↗',
-      navGroupAria: 'Navegar entre as 9 aplicações',
+      navGroupAria: 'Navegar entre as 11 aplicações',
       prevBtn: 'Anterior',
       prevTitle: 'Aplicação anterior (Seta Esquerda)',
       nextBtn: 'Próxima',
@@ -71,25 +71,25 @@
       }
     },
     en: {
-      livePill: 'Interactive Showcase (9)',
-      stripNoteStrong: '9 interactive web application mockups',
+      livePill: 'Interactive Showcase (11)',
+      stripNoteStrong: '11 interactive web application mockups',
       stripNoteRest:
         ' — next-generation software architecture backed by 30+ years of real industrial expertise. ',
       stripAnchor: 'Request a custom solution →',
       mockupBadge: 'Interactive Mockup • Local Demo',
       mockupShort: 'interactive demo',
-      counterAll: 'Showing all 9 interactive application demos',
+      counterAll: 'Showing all 11 interactive application demos',
       counterFiltered: function (n) {
-        return 'Showing ' + n + ' of 9 applications';
+        return 'Showing ' + n + ' of 11 applications';
       },
       filterToolbarAria: 'Filter applications by solution axis',
       searchPlaceholder: 'Search by pain point, stack, Keycloak, AI...',
-      searchAria: 'Search across the 9 portfolio applications',
+      searchAria: 'Search across the 11 portfolio applications',
       clearSearch: 'Clear search',
       emptyTitle: 'No applications match this filter',
       emptyDesc:
-        'Clear your search query or select "All (9)" to explore the full SmartInovaT portfolio.',
-      emptyReset: 'Show all 9 applications',
+        'Clear your search query or select "All (11)" to explore the full SmartInovaT portfolio.',
+      emptyReset: 'Show all 11 applications',
       liveCue: 'Live Preview',
       openPreviewAria: function (name) {
         return 'Open interactive preview of ' + name;
@@ -99,7 +99,7 @@
       proofStrong: 'Architecture & Technical Proof:',
       btnPreview: 'Open preview',
       btnFullPage: 'Full page ↗',
-      navGroupAria: 'Navigate across the 9 applications',
+      navGroupAria: 'Navigate across the 11 applications',
       prevBtn: 'Previous',
       prevTitle: 'Previous application (Left Arrow)',
       nextBtn: 'Next',
@@ -145,7 +145,7 @@
   var APPS = [
     {
       slug: 'produthivia',
-      indexLabel: '01 / 09',
+      indexLabel: '01 / 11',
       name: 'ProduthivIA',
       file: 'produthivia-landing.html',
       category: 'diagnostico-processos',
@@ -193,7 +193,7 @@
     },
     {
       slug: 'capacittai',
-      indexLabel: '02 / 09',
+      indexLabel: '02 / 11',
       name: 'CapacittAI',
       file: 'capacittai-landing.html',
       category: 'capacitacao-educacao',
@@ -241,7 +241,7 @@
     },
     {
       slug: 'presenthia',
-      indexLabel: '03 / 09',
+      indexLabel: '03 / 11',
       name: 'Presenthia',
       file: 'presenthia-landing.html',
       category: 'ia-atendimento',
@@ -289,7 +289,7 @@
     },
     {
       slug: 'eckkoai',
-      indexLabel: '04 / 09',
+      indexLabel: '04 / 11',
       name: 'eckko.ai',
       file: 'eckkoai-landing.html',
       category: 'ia-atendimento',
@@ -337,7 +337,7 @@
     },
     {
       slug: 'strikeflow3',
-      indexLabel: '05 / 09',
+      indexLabel: '05 / 11',
       name: 'StrikeFlow3',
       file: 'strikeflow3-landing.html',
       category: 'tempo-real-engenharia',
@@ -385,7 +385,7 @@
     },
     {
       slug: 'edumaxia',
-      indexLabel: '06 / 09',
+      indexLabel: '06 / 11',
       name: 'EduMaxia',
       file: 'edumaxia-entrar.html',
       category: 'capacitacao-educacao',
@@ -431,7 +431,7 @@
     },
     {
       slug: 'bellavitia',
-      indexLabel: '07 / 09',
+      indexLabel: '07 / 11',
       name: 'Bellavitia',
       file: 'bellavitia-landing.html',
       category: 'tempo-real-engenharia',
@@ -477,7 +477,7 @@
     },
     {
       slug: 'solochordys',
-      indexLabel: '08 / 09',
+      indexLabel: '08 / 11',
       name: 'Solochordys',
       file: 'solochordys-landing.html',
       category: 'capacitacao-educacao',
@@ -523,7 +523,7 @@
     },
     {
       slug: 'parthituria',
-      indexLabel: '09 / 09',
+      indexLabel: '09 / 11',
       name: 'Parthituria',
       file: 'parthituria-landing.html',
       category: 'tempo-real-engenharia',
@@ -566,6 +566,102 @@
           'High-density React frontend sustaining ~17,000 live DOM nodes, 83 synchronized SVG surfaces with 1,848 vector paths, and browser-based audio playback.',
         contactTopic: 'High-Density Vector Graphics & Web Audio Engineering (Parthituria)'
       }
+    },
+    {
+      slug: 'ohmnitouria',
+      indexLabel: '10 / 11',
+      name: 'Ohmnitouria',
+      file: 'ohmnitouria-landing.html',
+      category: 'tempo-real-engenharia',
+      accent: '#db8a50',
+      accentRgb: '219, 138, 80',
+      graphicType: 'sphere',
+      pt: {
+        axis: 'Vídeo 360° & Realidade Virtual',
+        tagline: 'Estúdio de passeios VR 360° para óculos VR e salas 4D',
+        summary:
+          'Estúdio web que cria passeios imersivos em 360°: parte de um vídeo gravado ou do mapa 3D do lugar real, monta a cabine com a marca do cliente, escreve o roteiro cena a cena com IA e entrega o passeio pronto para óculos VR e salas 4D.',
+        pain:
+          'Produzir um passeio de realidade virtual de qualidade exige filmagem, edição 3D, roteiro, áudio espacial e renderização pesada, com custo e prazo que inviabilizam a maioria dos destinos, parques e agências.',
+        modules: [
+          'Origem: Vídeo ou Mapa 3D',
+          'Cabine & Marca',
+          'Roteiro de N Cenas',
+          'Voz, Música & Áudio 3D',
+          'Renderização em GPU',
+          'Entrega em Óculos VR & Sala 4D'
+        ],
+        proof:
+          'Estúdio multi-cliente em React e TypeScript com prévia 360° no navegador, áudio espacial, roteiro gerado por IA e fila de renderização em GPU em vídeo 360° 8K a 60 fps.',
+        contactTopic: 'Passeios Imersivos em Realidade Virtual 360° (inspirado na Ohmnitouria)'
+      },
+      en: {
+        axis: '360° Video & Virtual Reality',
+        tagline: '360° VR tour studio for VR headsets and 4D rooms',
+        summary:
+          'Web studio that builds immersive 360° tours: it starts from a recorded video or the 3D map of the real place, builds the cabin with the client brand, writes the scene-by-scene script with AI and delivers the tour ready for VR headsets and 4D rooms.',
+        pain:
+          'Producing a quality virtual reality tour takes filming, 3D editing, scripting, spatial audio and heavy rendering, with costs and timelines that rule out most destinations, parks and agencies.',
+        modules: [
+          'Source: Video or 3D Map',
+          'Cabin & Brand',
+          'N-Scene Script',
+          'Voice, Music & 3D Audio',
+          'GPU Rendering',
+          'Delivery to VR Headsets & 4D Room'
+        ],
+        proof:
+          'Multi-client studio in React and TypeScript with an in-browser 360° preview, spatial audio, AI-generated scripts and a GPU render queue producing 360° 8K video at 60 fps.',
+        contactTopic: 'Immersive 360° Virtual Reality Tours (Ohmnitouria)'
+      }
+    },
+    {
+      slug: 'vittoriai',
+      indexLabel: '11 / 11',
+      name: 'VittorAI',
+      file: 'vittoriai-landing.html',
+      category: 'ia-atendimento',
+      accent: '#429a8e',
+      accentRgb: '66, 154, 142',
+      graphicType: 'advisor',
+      pt: {
+        axis: 'IA para Assessoria de Investimentos',
+        tagline: 'Agentes de IA para escritórios de assessoria de investimentos',
+        summary:
+          'Plataforma para escritórios de assessoria de investimentos que reúne painel do escritório, carteira e CRM de clientes, agenda de reuniões, contratos e ranking de assessores, com um Copiloto de IA que responde sobre clientes, carteiras e contratos.',
+        pain:
+          'Assessores perdem tempo juntando informações de clientes, carteiras e contratos espalhadas em várias ferramentas, e a gestão não enxerga a operação do escritório em um só lugar.',
+        modules: [
+          'Painel do Escritório',
+          'CRM & Carteiras',
+          'Agenda de Reuniões',
+          'Contratos',
+          'Ranking de Assessores',
+          'Copiloto de IA'
+        ],
+        proof:
+          'Aplicação React com perfis por função (gestão, assessor e cliente), dados de demonstração e Copiloto com motor local que consulta clientes, carteiras e contratos direto no navegador.',
+        contactTopic: 'IA para Escritórios de Assessoria de Investimentos (inspirado na VittorAI)'
+      },
+      en: {
+        axis: 'AI for Investment Advisory',
+        tagline: 'AI agents for investment advisory offices',
+        summary:
+          'Platform for investment advisory offices bringing together the office dashboard, client portfolios and CRM, meeting schedule, contracts and advisor ranking, with an AI Copilot that answers questions about clients, portfolios and contracts.',
+        pain:
+          'Advisors waste time gathering client, portfolio and contract information spread across several tools, and management cannot see the whole office operation in one place.',
+        modules: [
+          'Office Dashboard',
+          'CRM & Portfolios',
+          'Meeting Schedule',
+          'Contracts',
+          'Advisor Ranking',
+          'AI Copilot'
+        ],
+        proof:
+          'React application with role-based profiles (management, advisor and client), demo data and a Copilot with a local engine that queries clients, portfolios and contracts right in the browser.',
+        contactTopic: 'AI for Investment Advisory Offices (VittorAI)'
+      }
     }
   ];
 
@@ -591,6 +687,8 @@
     return 'pt';
   }
 
+  var LANDINGS_VERSION = '20261218a';
+
   function resolveAppUrl(fileName) {
     var prefix =
       typeof window !== 'undefined' && window.SMARTINOVAT_ROOT_PREFIX
@@ -600,7 +698,8 @@
       prefix += '/';
     }
     var cleanFile = String(fileName || '').replace(/^\.\//, '');
-    return prefix + cleanFile;
+    // versão no endereço: o navegador busca a landing revisada em vez da cópia antiga em cache
+    return prefix + cleanFile + (cleanFile.indexOf('?') === -1 ? '?v=' + LANDINGS_VERSION : '');
   }
 
   var state = {
@@ -769,6 +868,31 @@
           '<circle cx="58" cy="45" r="5" fill="' + accent + '"/>' +
           '<circle cx="106" cy="60" r="5" fill="#1db7c4"/>' +
           '<circle cx="142" cy="30" r="5" fill="#c63368"/>' +
+          '</svg>'
+        );
+      case 'sphere':
+        return (
+          '<svg class="sp-card__graphic" viewBox="0 0 180 110" fill="none" aria-hidden="true">' +
+          '<circle cx="90" cy="55" r="36" fill="var(--sp-svg-panel)" stroke="var(--sp-svg-stroke)"/>' +
+          '<ellipse cx="90" cy="55" rx="36" ry="12" stroke="var(--sp-svg-stroke)" stroke-dasharray="3 3"/>' +
+          '<ellipse cx="90" cy="55" rx="14" ry="36" stroke="var(--sp-svg-stroke)" stroke-dasharray="3 3"/>' +
+          '<path d="M44 62 C70 30, 116 30, 138 50" stroke="' + accent + '" stroke-width="1.4" stroke-linecap="round"/>' +
+          '<path d="M46 70 C74 86, 118 80, 140 58" stroke="#c63368" stroke-width="1.2" stroke-linecap="round"/>' +
+          '<path d="M52 46 C78 66, 110 70, 136 40" stroke="#1db7c4" stroke-width="1.1" stroke-linecap="round"/>' +
+          '<circle cx="138" cy="50" r="4.5" fill="' + accent + '"/>' +
+          '</svg>'
+        );
+      case 'advisor':
+        return (
+          '<svg class="sp-card__graphic" viewBox="0 0 180 110" fill="none" aria-hidden="true">' +
+          '<circle cx="56" cy="56" r="30" stroke="var(--sp-svg-stroke)" stroke-width="10"/>' +
+          '<circle cx="56" cy="56" r="30" stroke="' + accent + '" stroke-width="10" stroke-dasharray="88 101" transform="rotate(-90 56 56)"/>' +
+          '<circle cx="56" cy="56" r="30" stroke="#eca94c" stroke-width="10" stroke-dasharray="42 147" stroke-dashoffset="-90" transform="rotate(-90 56 56)"/>' +
+          '<rect x="104" y="22" width="58" height="14" rx="5" fill="var(--sp-svg-fill-soft)" stroke="var(--sp-svg-stroke)"/>' +
+          '<rect x="104" y="44" width="58" height="14" rx="5" fill="var(--sp-svg-fill-soft)" stroke="' + accent + '"/>' +
+          '<rect x="104" y="66" width="58" height="14" rx="5" fill="var(--sp-svg-fill-soft)" stroke="var(--sp-svg-stroke)"/>' +
+          '<circle cx="112" cy="51" r="3.5" fill="' + accent + '"/>' +
+          '<rect x="120" y="49" width="34" height="4" rx="2" fill="var(--sp-svg-ink)"/>' +
           '</svg>'
         );
       case 'score':
@@ -1202,7 +1326,7 @@
       '<div class="sp-modal__title-wrap">' +
       '<div class="sp-modal__title-row">' +
       '<h2 class="sp-modal__title" id="sp-modal-title">SmartInovaT</h2>' +
-      '<span class="sp-modal__step" data-role="modal-step">01 / 09</span>' +
+      '<span class="sp-modal__step" data-role="modal-step">01 / 11</span>' +
       '</div>' +
       '<span class="sp-modal__domain" data-role="modal-domain">' +
       escapeHtml(dict.mockupBadge) +
@@ -1519,7 +1643,7 @@
       '<a class="sp-frame-shell__domain-ext" href="' +
       escapeHtml(resolvedHref) +
       '" target="_blank" rel="noopener">' +
-      escapeHtml(app.name + ' — ' + dict.localPreviewLabel + ' (' + resolvedHref + ') ↗') +
+      escapeHtml(app.name + ' — ' + dict.localPreviewLabel + ' (./' + app.file + ') ↗') +
       '</a>';
     dom.iframe.setAttribute('title', dict.iframeTitle(app.name));
 

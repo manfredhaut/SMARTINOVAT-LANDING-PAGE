@@ -1,12 +1,12 @@
+# SmartInovaT — Global Search, Ads & AI Crawler Directives
+# Official Canonical Domain: https://www.smartinovat.com/
+
 User-agent: *
 Allow: /
-Disallow: /*-landing.html
-Disallow: /edumaxia-entrar.html
 
+# Google Search, Google Images, Google Ads & Google AdSense Crawlers
 User-agent: Googlebot
 Allow: /
-Disallow: /*-landing.html
-Disallow: /edumaxia-entrar.html
 
 User-agent: Googlebot-Image
 Allow: /
@@ -20,14 +20,14 @@ Allow: /
 User-agent: AdsBot-Google-Mobile
 Allow: /
 
+# Microsoft Bing & Global Search Engines
 User-agent: Bingbot
 Allow: /
-Disallow: /*-landing.html
-Disallow: /edumaxia-entrar.html
 
 User-agent: Applebot
 Allow: /
 
+# AI Search & Answer Engines
 User-agent: OAI-SearchBot
 Allow: /
 

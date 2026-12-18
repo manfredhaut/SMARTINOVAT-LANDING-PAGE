@@ -36,9 +36,9 @@
 
 ---
 
-## 3. Integrated Portfolio of 9 Proprietary Web & AI Applications
+## 3. Integrated Portfolio of 11 Proprietary Web & AI Applications
 
-All 9 applications were designed and coded in-house by SmartInovaT and are available as integrated interactive demonstrations within https://www.smartinovat.com/#portfolio:
+All 11 applications were designed and coded in-house by SmartInovaT and are available as integrated interactive demonstrations within https://www.smartinovat.com/#portfolio:
 
 1. **ProduthivIA:** AI-assisted enterprise productivity, process digital twin, and ROI prioritization matrix.
 2. **CapacittAI:** Gamified corporate AI learning platform transforming internal company documentation into career tracks, virtual tutors, and certificates.
@@ -49,6 +49,8 @@ All 9 applications were designed and coded in-house by SmartInovaT and are avail
 7. **Bellavitia:** Digital health and wellness platform featuring guided sessions and structured exam storage.
 8. **Solochordys:** Server-side rendered Next.js multi-instrument music and studio education platform.
 9. **Parthituria:** High-density vector SVG SATB choral score engraving studio synchronized with browser audio playback.
+10. **Ohmnitouria:** Immersive 360° virtual reality tour studio for VR headsets and 4D rooms, with AI scene-by-scene scripting, spatial audio and GPU rendering.
+11. **VittorAI:** AI agents for investment advisory offices: client portfolios and CRM, meetings, contracts, advisor ranking and an AI Copilot.
 
 ---
 

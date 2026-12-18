@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="./brand/favicon.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <title>CapacittAI · Demonstração</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <script>
+      // Demonstração somente leitura: nenhuma chamada de rede; o app usa os dados de exemplo
+      // e as alternativas offline (voz do navegador e respostas prontas no chat).
+      var _fetch = window.fetch.bind(window);
+      window.fetch = function (u) {
+        var url = typeof u === "string" ? u : (u && u.url) || "";
+        if (/^\.\/brand\/[\w.-]+$/.test(url)) return _fetch(u); // ícones locais da marca
+        return Promise.resolve(new Response(JSON.stringify({ detail: "Disponível na versão completa do produto." }),
+          { status: 503, headers: { "content-type": "application/json" } }));
+      };
+      (function () {
+        var ok = function () { return /^#\/demo(\/|$|\?)/.test(location.hash); };
+        if (!ok()) history.replaceState(null, "", "#/demo");
+        window.addEventListener("hashchange", function () { if (!ok()) location.replace("#/demo"); });
+        window.addEventListener("click", function (e) {
+          var a = e.target && e.target.closest && e.target.closest("a[href]");
+          if (!a) return;
+          var h = a.getAttribute("href") || "";
+          if (!/^#\/demo/.test(h)) { e.preventDefault(); e.stopPropagation(); }
+        }, true);
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-C0LlZKu-.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/loader-circle-IqGtLzaF.js">
+    <link rel="modulepreload" crossorigin href="./assets/x-CE8hrXHe.js">
+    <link rel="modulepreload" crossorigin href="./assets/data-DUbkQiIR.js">
+    <link rel="modulepreload" crossorigin href="./assets/ui-D09WJeLZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/CategoricalChart-DPII05O1.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DW6xlvUs.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
