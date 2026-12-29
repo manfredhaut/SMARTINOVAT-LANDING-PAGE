@@ -1087,7 +1087,7 @@
       '</button>' +
       '<a class="sp-btn sp-btn--secondary" href="' +
       escapeHtml(resolvedHref) +
-      '" target="_blank" rel="noopener">' +
+      '" target="_blank" rel="noopener nofollow">' +
       '<span>' +
       escapeHtml(dict.btnFullPage) +
       '</span>' +
@@ -1403,7 +1403,7 @@
       '<div class="sp-modal__right-controls">' +
       '<a class="sp-modal__ext-link" data-role="modal-ext-link" href="' +
       escapeHtml(resolveAppUrl('produthivia-landing.html')) +
-      '" target="_blank" rel="noopener">' +
+      '" target="_blank" rel="noopener nofollow">' +
       '<span>' +
       escapeHtml(dict.openNewTab) +
       '</span>' +
@@ -1676,7 +1676,7 @@
     dom.frameUrl.innerHTML =
       '<a class="sp-frame-shell__domain-ext" href="' +
       escapeHtml(resolvedHref) +
-      '" target="_blank" rel="noopener">' +
+      '" target="_blank" rel="noopener nofollow">' +
       escapeHtml(app.name + ' — ' + dict.localPreviewLabel + ' (./' + app.file + ') ↗') +
       '</a>';
     dom.iframe.setAttribute('title', dict.iframeTitle(app.name));
