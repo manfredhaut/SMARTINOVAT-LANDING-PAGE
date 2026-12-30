@@ -3,13 +3,31 @@
 
 User-agent: *
 Allow: /
+Disallow: /cdn-cgi/
+Disallow: /api/
+Disallow: /*-landing.html
+Disallow: /*-demo.html
+Disallow: /capacittai-demo/
+Disallow: /parthituria-demo/
+Disallow: /edumaxia/
+Disallow: /edumaxia-entrar.html
 
 # Google Search, Google Images, Google Ads & Google AdSense Crawlers
 User-agent: Googlebot
 Allow: /
+Disallow: /cdn-cgi/
+Disallow: /api/
+Disallow: /*-landing.html
+Disallow: /*-demo.html
+Disallow: /capacittai-demo/
+Disallow: /parthituria-demo/
+Disallow: /edumaxia/
+Disallow: /edumaxia-entrar.html
 
 User-agent: Googlebot-Image
 Allow: /
+Disallow: /cdn-cgi/
+Disallow: /api/
 
 User-agent: Mediapartners-Google
 Allow: /
@@ -23,24 +41,74 @@ Allow: /
 # Microsoft Bing & Global Search Engines
 User-agent: Bingbot
 Allow: /
+Disallow: /cdn-cgi/
+Disallow: /api/
+Disallow: /*-landing.html
+Disallow: /*-demo.html
+Disallow: /capacittai-demo/
+Disallow: /parthituria-demo/
+Disallow: /edumaxia/
+Disallow: /edumaxia-entrar.html
 
 User-agent: Applebot
 Allow: /
+Disallow: /cdn-cgi/
+Disallow: /api/
+Disallow: /*-landing.html
+Disallow: /*-demo.html
+Disallow: /capacittai-demo/
+Disallow: /parthituria-demo/
+Disallow: /edumaxia/
+Disallow: /edumaxia-entrar.html
 
 # AI Search & Answer Engines
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /cdn-cgi/
+Disallow: /api/
+Disallow: /*-landing.html
+Disallow: /*-demo.html
+Disallow: /capacittai-demo/
+Disallow: /parthituria-demo/
+Disallow: /edumaxia/
+Disallow: /edumaxia-entrar.html
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /cdn-cgi/
+Disallow: /api/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /cdn-cgi/
+Disallow: /api/
+Disallow: /*-landing.html
+Disallow: /*-demo.html
+Disallow: /capacittai-demo/
+Disallow: /parthituria-demo/
+Disallow: /edumaxia/
+Disallow: /edumaxia-entrar.html
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /cdn-cgi/
+Disallow: /api/
+Disallow: /*-landing.html
+Disallow: /*-demo.html
+Disallow: /capacittai-demo/
+Disallow: /parthituria-demo/
+Disallow: /edumaxia/
+Disallow: /edumaxia-entrar.html
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /cdn-cgi/
+Disallow: /api/
+Disallow: /*-landing.html
+Disallow: /*-demo.html
+Disallow: /capacittai-demo/
+Disallow: /parthituria-demo/
+Disallow: /edumaxia/
+Disallow: /edumaxia-entrar.html
 
 Sitemap: https://www.smartinovat.com/sitemap.xml
