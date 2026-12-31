@@ -1,5 +1,6 @@
 # SmartInovaT — Global Search, Ads & AI Crawler Directives
 # Official Canonical Domain: https://www.smartinovat.com/
+# Updated: 2026-12-31
 
 User-agent: *
 Allow: /
