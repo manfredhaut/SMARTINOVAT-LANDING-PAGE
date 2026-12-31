@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en" data-theme="dark">
+<html lang="en" data-theme="light" data-lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SmartInovaT | Industry 4.0, Industrial IoT &amp; Applied AI</title>
-  <meta name="description" content="Industry 4.0 consulting, IoT/ERP connectivity, ACATECH assessments, ISO 42001 &amp; production AI (30+ yrs expertise). Request an assessment today!" />
+  <title>SmartInovaT | Applied AI Engineering, Bespoke Systems &amp; Optimization Simulators</title>
+  <meta name="description" content="Applied AI Engineering, Bespoke Web &amp; SaaS Systems, and Mathematical Optimization Simulators backed by 30+ years of industrial expertise, 11+ live proprietary platforms, ACATECH, and ISO 42001/56002." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta name="theme-color" content="#06080d" />
+  <meta name="theme-color" content="#E8EEF7" />
 
-  <!-- Preload LCP Hero Image (Ultrafast WebP) -->
+  <!-- Preload LCP Hero Image -->
   <link rel="preload" as="image" href="../assets/images/foto-hero-fabrica-decisao.webp" type="image/webp" fetchpriority="high" />
 
   <!-- Geo & Global Indexing Metadata -->
@@ -19,9 +19,9 @@
 
   <!-- Canonical & Bidirectional Hreflang -->
   <link rel="canonical" href="https://www.smartinovat.com/en/" />
-  <link rel="alternate" hreflang="en" href="https://www.smartinovat.com/en/" />
   <link rel="alternate" hreflang="pt-BR" href="https://www.smartinovat.com/" />
   <link rel="alternate" hreflang="pt" href="https://www.smartinovat.com/" />
+  <link rel="alternate" hreflang="en" href="https://www.smartinovat.com/en/" />
   <link rel="alternate" hreflang="x-default" href="https://www.smartinovat.com/" />
 
   <!-- Open Graph / Social -->
@@ -29,30 +29,34 @@
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="pt_BR" />
   <meta property="og:site_name" content="SmartInovaT" />
-  <meta property="og:title" content="SmartInovaT | From Physical Shop-Floor Data to Logical AI Decisions" />
-  <meta property="og:description" content="Next-generation engineering built on 30+ years of real industrial leadership: connecting what generates shop-floor data and building the AI software that turns it into governed decisions." />
+  <meta property="og:title" content="SmartInovaT | Applied AI Engineering, Bespoke Systems &amp; Simulators" />
+  <meta property="og:description" content="Applied AI Engineering, Bespoke Systems Development, and Optimization Simulators built on 30+ years of real industrial expertise, 11+ live apps, ACATECH, and ISO 42001/56002." />
   <meta property="og:url" content="https://www.smartinovat.com/en/" />
   <meta property="og:image" content="https://www.smartinovat.com/assets/images/og-smartinovat-banner.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="SmartInovaT - Soluções Empresariais Multifacetadas" />
+  <meta property="og:image:alt" content="SmartInovaT - Soluções Empresariais, IA Aplicada e Sistemas Sob Medida" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="SmartInovaT | Industry 4.0 Engineering &amp; Production AI" />
-  <meta name="twitter:description" content="Shop-floor data from the physical world to the logical world. 30+ years of industrial expertise applied to IoT/ERP connectivity, 9 live AI apps, and ISO governance." />
+  <meta name="twitter:title" content="SmartInovaT | Applied AI, Bespoke Systems &amp; Production Simulators" />
+  <meta name="twitter:description" content="30+ years of industrial engineering applied to IoT/ERP telemetry, mathematical optimization simulators, custom AI software, and ISO 42001/56002 governance." />
   <meta name="twitter:image" content="https://www.smartinovat.com/assets/images/og-smartinovat-banner.jpg" />
 
-  <!-- Pre-Paint Theme, Root Prefix & Google Consent Mode v2 Bootstrap -->
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-simbolo-32.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon-simbolo-64.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/images/favicon-simbolo-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/images/favicon-simbolo-192.png" />
+
+  <!-- Pre-Paint Theme, Language & Google Consent Mode v2 Bootstrap -->
   <script>
-    window.SMARTINOVAT_ROOT_PREFIX = '../';
     (function () {
+      window.SMARTINOVAT_ROOT_PREFIX = '../';
       try {
-        var savedTheme = localStorage.getItem('smartinovat_theme');
-        if (savedTheme === 'light' || savedTheme === 'dark') {
-          document.documentElement.setAttribute('data-theme', savedTheme);
-        }
+        var t = localStorage.getItem('smartinovat_theme') || localStorage.getItem('si_preview_theme');
+        if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t;
+        document.documentElement.dataset.lang = 'en'; document.documentElement.lang = 'en';
       } catch (_e) {}
 
       window.dataLayer = window.dataLayer || [];
@@ -75,24 +79,7 @@
     })();
   </script>
 
-  <!-- SVG Favicon -->
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-simbolo-16.png" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-simbolo-32.png" />
-  <link rel="icon" type="image/png" sizes="64x64" href="/assets/images/favicon-simbolo-64.png" />
-  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/favicon-simbolo-192.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon-simbolo-180.png" />
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@300;400;500&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet" />
-
-  <!-- Modular Stylesheets -->
-  <link rel="stylesheet" href="../assets/css/main.css?v=202611262" />
-  <link rel="stylesheet" href="../assets/css/portfolio.css?v=20261218d" />
-  <link rel="stylesheet" href="../assets/css/infographics.css?v=202611262" />
-
-  <!-- Schema.org Advanced English @graph -->
+  <!-- Schema.org Production @graph (Organization, ProfessionalService, WebSite, ItemList 11 Apps, OfferCatalog) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -101,12 +88,12 @@
         "@type": ["Organization", "ProfessionalService"],
         "@id": "https://www.smartinovat.com/#organization",
         "name": "SmartInovaT",
-        "alternateName": "SmartInovaT Enterprise Solutions",
+        "alternateName": "SmartInovaT Soluções Empresariais",
         "foundingDate": "2025",
-        "url": "https://www.smartinovat.com/en/",
-        "logo": "https://www.smartinovat.com/assets/images/logo-smartinovat-convergencia.jpg",
-        "image": "https://www.smartinovat.com/assets/images/og-smartinovat.jpg",
-        "description": "Shop-floor data from the physical world to the logical world. Next-generation engineering firm built on over 30 years of real industrial leadership, IoT/M2M/LPWAN-to-ERP connectivity, 11 proprietary AI applications in production, and executive governance via ACATECH Maturity Index, ISO 56002, and ISO 42001.",
+        "url": "https://www.smartinovat.com/",
+        "logo": "https://www.smartinovat.com/assets/images/logo-smartinovat.jpg",
+        "image": "https://www.smartinovat.com/assets/images/og-smartinovat-banner.jpg",
+        "description": "Engenharia de IA Aplicada, Desenvolvimento de Sistemas Sob Medida e Simuladores de Otimização construídos sobre +30 anos de expertise industrial real, conectividade IoT/M2M/LPWAN ao ERP, 11 aplicações próprias com IA em produção e governança ACATECH, ISO 56002 e ISO 42001.",
         "telephone": "+55-85-98787-5886",
         "priceRange": "$$$",
         "address": {
@@ -122,1181 +109,1073 @@
           "longitude": -49.1764
         },
         "areaServed": [
-          { "@type": "Place", "name": "Worldwide" },
-          { "@type": "Country", "name": "Brazil" }
+          { "@type": "Country", "name": "Brazil" },
+          { "@type": "Place", "name": "Worldwide" }
         ],
         "contactPoint": [
           {
             "@type": "ContactPoint",
-            "contactType": "Executive Engineering Advisory",
+            "contactType": "Atendimento Executivo e Engenharia",
             "telephone": "+55-85-98787-5886",
-            "url": "https://www.smartinovat.com/en/#contato",
-            "availableLanguage": ["English", "Portuguese", "German"]
+            "url": "https://www.smartinovat.com/#contato",
+            "availableLanguage": ["Portuguese", "English", "German"]
           }
         ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
-          "name": "Industry 4.0, Connectivity, Production AI & Governance Services",
+          "name": "Soluções de IA Aplicada, Sistemas Sob Medida, Simuladores e Indústria 4.0",
           "itemListElement": [
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Industry 4.0 Digital Maturity Assessment (ACATECH Maturity Index)" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Shop-Floor Connectivity, IoT, M2M, LPWAN, CNC Retrofitting & ERP Integration" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Applied Artificial Intelligence, Computer Vision & Predictive Maintenance" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Executive Governance: ISO 56002 (Innovation) & ISO 42001 (Responsible AI)" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Full-Stack Web & AI Software Engineering" } }
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Engenharia de Inteligência Artificial, Agentes Cognitivos e Visão Computacional" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Simuladores Digitais, Gêmeos Digitais e Motores de Otimização Matemática" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Desenvolvimento de Sistemas Web e SaaS Sob Medida" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Conectividade Chão de Fábrica, IoT, M2M, LPWAN, Retrofitting CNC e Integração ERP" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diagnóstico ACATECH e Governança Executiva ISO 56002 e ISO 42001" } }
           ]
         }
       },
       {
         "@type": "WebSite",
-        "@id": "https://www.smartinovat.com/en/#website",
-        "url": "https://www.smartinovat.com/en/",
+        "@id": "https://www.smartinovat.com/#website",
+        "url": "https://www.smartinovat.com/",
         "name": "SmartInovaT",
-        "inLanguage": ["en", "pt-BR"],
+        "inLanguage": ["pt-BR", "en"],
         "publisher": { "@id": "https://www.smartinovat.com/#organization" }
       },
       {
         "@type": "ItemList",
-        "@id": "https://www.smartinovat.com/en/#portfolio-list",
-        "name": "Portfolio of 11 Proprietary Production Web Applications — SmartInovaT",
+        "@id": "https://www.smartinovat.com/#portfolio-list",
+        "name": "Portfólio de 11 Aplicações Web Próprias em Produção — SmartInovaT",
         "numberOfItems": 11,
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareApplication", "name": "ProduthivIA", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "AI-assisted process diagnostics, digital process twin, and ROI prioritization matrix." } },
-          { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "CapacittAI", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "description": "Corporate AI training platform turning internal company documentation into gamified career tracks." } },
-          { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareApplication", "name": "Presenthia", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "WhatsApp AI concierge for scheduling, lead qualification, kanban funnel, and human handoff." } },
-          { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareApplication", "name": "EckkoAI", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "description": "Multi-tenant AI digital avatar video studio with scene editing and stage-by-stage approval." } },
-          { "@type": "ListItem", "position": 5, "item": { "@type": "SoftwareApplication", "name": "StrikeFlow3", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "description": "Real-time quantitative financial market AI platform on live pricing in simulated accounts." } },
-          { "@type": "ListItem", "position": 6, "item": { "@type": "SoftwareApplication", "name": "EduMaxia", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "description": "Multi-role educational network platform with Keycloak federated identity." } },
-          { "@type": "ListItem", "position": 7, "item": { "@type": "SoftwareApplication", "name": "Bellavitia", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "description": "Digital health and wellness platform featuring guided sessions and structured exam vault." } },
-          { "@type": "ListItem", "position": 8, "item": { "@type": "SoftwareApplication", "name": "Solochordys", "applicationCategory": "EducationalApplication", "operatingSystem": "Web", "description": "Server-side rendered Next.js multi-instrument music and studio learning platform." } },
-          { "@type": "ListItem", "position": 9, "item": { "@type": "SoftwareApplication", "name": "Parthituria", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "description": "High-density SVG SATB choral score engraving studio synchronized with browser audio." } },
-          { "@type": "ListItem", "position": 10, "item": { "@type": "SoftwareApplication", "name": "Ohmnitouria", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web", "description": "Immersive 360° tour studio for VR headsets and 4D rooms, with AI scripting and spatial audio." } },
-          { "@type": "ListItem", "position": 11, "item": { "@type": "SoftwareApplication", "name": "VittorAI", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "description": "AI agents for investment advisory offices: portfolios, CRM, meetings, contracts and Copilot." } }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.smartinovat.com/en/#faq-schema",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Where should a manufacturer start when machines are not connected and operational KPIs are unreliable?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Start with our fixed-scope ACATECH Digital Maturity Assessment. Rather than buying isolated sensors or AI licenses in the dark, we audit all 6 Industry 4.0 maturity stages on the ground, pinpoint where operational data dies today, and deliver an ROI-prioritized roadmap paired with a low-risk pilot blueprint."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can legacy CNC machining centers and industrial equipment be connected to our ERP without replacing heavy machinery?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Combining hands-on machine-tool retrofitting expertise, non-invasive industrial sensors, M2M telemetry, and long-range wireless networks (LPWAN/IoT), we capture real-time signals from legacy equipment and bridge them directly into cloud storage and your corporate ERP."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does SmartInovaT differ from traditional management consultancies and pure software agencies?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "SmartInovaT is a next-generation firm built on over 30 years of verified industrial leadership — including 850 t/month and 1,500 t/month plants, German molding lines, and 100% of Mercedes-Benz Trucks brake-drum machining — combined with in-house engineering operating 11 proprietary web and AI applications in production."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What concrete business deliverables do ISO 56002 and ISO 42001 governance provide?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "ISO 56002 turns innovation from isolated events into a repeatable management system with clear funnels and metrics. ISO 42001 establishes corporate policies, risk controls, data protection, and auditable traceability for responsible Artificial Intelligence deployment."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does SmartInovaT build custom web software and AI agents beyond manufacturing?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Our 9 live proprietary applications span process diagnostics, gamified corporate learning, WhatsApp AI sales concierges, multi-tenant avatar video studios, real-time quantitative analytics, Keycloak federated portals, wellness, and complex vector audio rendering. If your challenge involves data, process, or decisions, we build it end-to-end."
-            }
-          }
+          { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareApplication", "name": "ProduthivIA", "applicationCategory": "BusinessApplication", "operatingSystem": "Web" } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "CapacittAI", "applicationCategory": "EducationalApplication", "operatingSystem": "Web" } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareApplication", "name": "Presenthia", "applicationCategory": "BusinessApplication", "operatingSystem": "Web" } },
+          { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareApplication", "name": "EckkoAI", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web" } },
+          { "@type": "ListItem", "position": 5, "item": { "@type": "SoftwareApplication", "name": "StrikeFlow3", "applicationCategory": "FinanceApplication", "operatingSystem": "Web" } },
+          { "@type": "ListItem", "position": 6, "item": { "@type": "SoftwareApplication", "name": "EduMaxia", "applicationCategory": "EducationalApplication", "operatingSystem": "Web" } },
+          { "@type": "ListItem", "position": 7, "item": { "@type": "SoftwareApplication", "name": "Bellavitia", "applicationCategory": "HealthApplication", "operatingSystem": "Web" } },
+          { "@type": "ListItem", "position": 8, "item": { "@type": "SoftwareApplication", "name": "Solochordys", "applicationCategory": "EducationalApplication", "operatingSystem": "Web" } },
+          { "@type": "ListItem", "position": 9, "item": { "@type": "SoftwareApplication", "name": "Parthituria", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web" } },
+          { "@type": "ListItem", "position": 10, "item": { "@type": "SoftwareApplication", "name": "Ohmnitouria", "applicationCategory": "MultimediaApplication", "operatingSystem": "Web" } },
+          { "@type": "ListItem", "position": 11, "item": { "@type": "SoftwareApplication", "name": "VittorAI", "applicationCategory": "FinanceApplication", "operatingSystem": "Web" } }
         ]
       }
     ]
   }
   </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet" />
+
+  <!-- Unified Stylesheets, Theme/i18n Controller & Next-Gen Animated Infographics Engine -->
+  <link rel="stylesheet" href="../assets/css/infographics-nextgen.css" />
+  <link rel="stylesheet" href="../assets/css/unified-v2.css" />
+  <script src="../assets/js/theme-i18n.js" defer></script>
+  <script src="../assets/js/infographics-nextgen.js" defer></script>
 </head>
 <body id="topo">
-  <a href="#conteudo-principal" class="skip-link" data-i18n="skip_link">Skip to main content</a>
-  <div id="live-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <a href="#conteudo-principal" class="skip-link" data-i18n="skip_link">Ir para o conteúdo principal</a>
 
-  <!-- 1. TOP RIBBON + FIXED GLASSMORPHIC HEADER -->
-  <div class="spectrum-bar" aria-hidden="true"></div>
-  <div class="top-ribbon">
-    <div class="container top-ribbon__inner">
-      <div class="top-ribbon__location">
-        <span class="top-ribbon__pulse" aria-hidden="true"></span>
-        <span data-i18n="ribbon_location">POMERODE — SANTA CATARINA, BRAZIL • EUROPEAN VALLEY INDUSTRIAL HUB • GLOBAL DELIVERY</span>
-      </div>
-      <div class="top-ribbon__contacts">
-        <a class="ribbon-chip" href="#portfolio">
-          <span data-i18n="ribbon_apps">9 Live Production Apps</span>
-        </a>
-        <a class="ribbon-chip" href="#contato">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          <span data-i18n="ribbon_contact">Executive Contact Desk</span>
-        </a>
-      </div>
-    </div>
-  </div>
+  <!-- Top Spectral Bar -->
+  <div class="si-spectrum-bar" aria-hidden="true"></div>
 
-  <header class="site-header" id="site-header">
-    <div class="container site-header__inner">
-      <a href="#topo" class="brand-logo" aria-label="SmartInovaT">
-        <img class="brand-logo__mark-img" src="../assets/images/logo-header-marca.webp?v=3" alt="" width="52" height="50" decoding="async" />
-        <div class="brand-logo__text">
-          <img class="brand-logo__name-img" src="../assets/images/logo-header-nome.webp?v=2" alt="SmartInovaT" width="176" height="30" decoding="async" />
-          <span class="brand-logo__sub" data-i18n="brand_sub">Enterprise Solutions</span>
-        </div>
+  <!-- =======================================================================
+       HEADER — Floating Single-Line Tactile Navigation + PT/EN & Light/Dark
+       ======================================================================= -->
+  <header class="si-header">
+    <div class="si-container si-header__inner">
+      <a href="#topo" class="si-brand" aria-label="SmartInovaT">
+        <img src="../assets/images/favicon-simbolo-192.png" srcset="../assets/images/favicon-simbolo-192.png 1x, ../assets/images/favicon-simbolo-512.png 2x" alt="Símbolo oficial SmartInovaT" class="si-brand__mark" width="38" height="38" />
+        <span class="si-brand__text">
+          <span class="si-brand__name">SmartInovaT</span>
+          <span class="si-brand__sub" data-i18n="brand_sub">IA · Sistemas · Simuladores</span>
+        </span>
       </a>
 
-      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation" data-i18n-aria="nav_aria">
-        <a href="#qualificacoes" class="nav-link" data-i18n="nav_qualifications">Credentials</a>
-        <a href="#portfolio" class="nav-link"><span data-i18n="nav_portfolio">Live Portfolio</span> <span class="nav-badge">11</span></a>
-        <a href="#eixos-acatech" class="nav-link" data-i18n="nav_axes">Axes &amp; ACATECH</a>
-        <a href="#catalogo-dores" class="nav-link" data-i18n="nav_pains">Solutions by Pain</a>
-        <a href="#arquitetura" class="nav-link" data-i18n="nav_arch">Architecture &amp; ISO</a>
-        <a href="#contato" class="nav-link" data-i18n="nav_contact">Contact</a>
+      <nav class="si-nav" id="si-nav" aria-label="Navegação principal">
+        <a href="#pilares" class="si-nav__link" data-i18n="nav_1">01. Pilares</a>
+        <a href="#simulador" class="si-nav__link" data-i18n="nav_2">02. Simulador</a>
+        <a href="#solucoes" class="si-nav__link" data-i18n="nav_3">03. Soluções</a>
+        <a href="#engenharia" class="si-nav__link" data-i18n="nav_4">04. Engenharia</a>
+        <a href="#arquitetura" class="si-nav__link" data-i18n="nav_5">05. Arquitetura</a>
+        <a href="#governanca" class="si-nav__link" data-i18n="nav_6">06. Governança</a>
+        <a href="#contato" class="si-nav__link" data-i18n="nav_7">07. Contato</a>
+        <a href="#contato" class="si-btn si-btn--primary si-btn--sm si-nav__mobile-cta" data-i18n="mobile_cta">Agendar Diagnóstico</a>
       </nav>
 
-      <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Select language / Selecionar idioma">
-          <button type="button" class="lang-switch__btn" data-set-lang="pt" aria-pressed="false" title="Português (Brasil)">PT</button>
-          <button type="button" class="lang-switch__btn is-active" data-set-lang="en" aria-pressed="true" title="English (Global)">EN</button>
-        </div>
-
-        <button type="button" class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle light or dark mode" data-i18n-aria="theme_toggle_aria" title="Light / Dark Theme">
-          <svg class="theme-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
-          <svg class="theme-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      <div class="si-header__actions">
+        <button type="button" class="si-switch-btn" id="si-lang-toggle" aria-label="Alternar idioma entre Português e Inglês" aria-pressed="false">
+          <span class="si-lang-code" data-lang-code="pt">PT</span>
+          <span class="si-lang-sep" aria-hidden="true">·</span>
+          <span class="si-lang-code is-current" data-lang-code="en">EN</span>
         </button>
 
-        <button type="button" class="btn btn--primary btn--sm" data-prefill-topic="Diagnóstico ACATECH" data-i18n="header_cta">
-          Book Assessment
+        <button type="button" class="si-switch-btn si-switch-btn--theme" id="si-theme-toggle" aria-label="Ativar modo escuro" aria-pressed="false">
+          <svg class="si-icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <svg class="si-icon-sun" style="display:none;" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+          <span class="si-theme-toggle__label">Dark</span>
         </button>
 
-        <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
-          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <a href="#contato" class="si-btn si-btn--primary si-header__cta" data-i18n="header_cta">Diagnóstico Executivo</a>
+
+        <button type="button" class="si-mobile-toggle" id="si-mobile-toggle" aria-expanded="false" aria-controls="si-nav" aria-label="Menu">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
         </button>
       </div>
     </div>
   </header>
 
   <main id="conteudo-principal">
-    <!-- 2. CINEMATIC HERO -->
-    <section class="hero" aria-labelledby="hero-heading">
-      <svg class="hero__ambient-wave" viewBox="0 0 1440 380" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!-- =====================================================================
+         HERO EXECUTIVO + CARD VISUAL EVOLUÍDO (foto-hero-fabrica-decisao.webp)
+         ===================================================================== -->
+    <section class="si-hero" aria-labelledby="hero-title">
+      <svg class="si-hero__ambient" viewBox="0 0 680 440" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <defs>
-          <linearGradient id="heroWaveGrad" x1="0" y1="190" x2="1440" y2="190" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#429a8e" stop-opacity="0" />
-            <stop offset="18%" stop-color="#429a8e" />
-            <stop offset="38%" stop-color="#1db7c4" />
-            <stop offset="62%" stop-color="#c63368" />
-            <stop offset="82%" stop-color="#eca94c" />
-            <stop offset="100%" stop-color="#eca94c" stop-opacity="0" />
+          <linearGradient id="siHeroRib" x1="40" y1="60" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#00C8F0" stop-opacity="0.34" />
+            <stop offset="50%" stop-color="#EC4899" stop-opacity="0.26" />
+            <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.32" />
           </linearGradient>
         </defs>
-        <path d="M0 195 C260 60, 460 75, 720 195 C980 315, 1180 295, 1440 165" stroke="url(#heroWaveGrad)" stroke-width="1" />
-        <path d="M0 205 C290 105, 500 95, 750 205 C1010 320, 1210 260, 1440 185" stroke="url(#heroWaveGrad)" stroke-width="0.7" opacity="0.65" />
-        <path d="M0 185 C260 295, 490 290, 740 175 C990 60, 1190 100, 1440 205" stroke="url(#heroWaveGrad)" stroke-width="0.7" opacity="0.5" />
-        <line x1="80" y1="192" x2="1360" y2="192" stroke="#dce3ec" stroke-opacity="0.22" stroke-width="0.7" />
+        <path d="M40 330 C180 120, 320 110, 440 220 C540 310, 610 240, 660 110" stroke="url(#siHeroRib)" stroke-width="1.8" class="si-hero-wave-flow" />
+        <path d="M20 360 C190 170, 330 155, 455 255 C555 335, 625 270, 675 150" stroke="url(#siHeroRib)" stroke-width="1.1" opacity="0.68" />
       </svg>
 
-      <div class="container">
-        <div class="hero__grid">
-          <div class="hero__content reveal-item">
-            <div class="hero__badge">
-              <span class="eyebrow__dot" aria-hidden="true"></span>
-              <span data-i18n="hero_badge">INDUSTRY 4.0 ENGINEERING • PRODUCTION AI • ISO 56002 &amp; 42001 GOVERNANCE</span>
+      <div class="si-container si-hero__grid">
+        <div>
+          <div class="si-hero__eyebrow">
+            <span class="si-hero__eyebrow-pill" data-i18n="hero_pill">ENGENHARIA SÊNIOR</span>
+            <span data-i18n="hero_eyebrow_txt">POMERODE, SC · IA, SISTEMAS &amp; SIMULAÇÃO</span>
+          </div>
+
+          <h1 class="si-hero__title" id="hero-title" data-i18n-html="hero_title_html">
+            Engenharia de IA, sistemas sob medida e simuladores que decidem <span class="si-text-spectral">no mundo real.</span>
+          </h1>
+
+          <p class="si-hero__lead" data-i18n-html="hero_lead_html">
+            Construída sobre <strong>+30 anos de engenharia industrial real</strong>, a SmartInovaT une as duas pontas que raramente coexistem na mesma equipe: <strong>conecta a operação que gera o dado</strong> e <strong>desenvolve os agentes de IA, simuladores matemáticos e plataformas web em produção</strong> que o transformam em margem e previsibilidade.
+          </p>
+
+          <div class="si-hero__actions">
+            <a href="#simulador" class="si-btn si-btn--cyan">
+              <span data-i18n="hero_cta_1">Testar Simulador ao Vivo</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#solucoes" class="si-btn si-btn--tactile">
+              <span class="si-dot si-dot--magenta" aria-hidden="true"></span>
+              <span data-i18n="hero_cta_2">Explorar 11+ Soluções Próprias</span>
+            </a>
+            <a href="#contato" class="si-btn si-btn--primary">
+              <span data-i18n="hero_cta_3">Diagnóstico Executivo</span>
+            </a>
+          </div>
+
+          <div class="si-hero__kpis">
+            <div class="si-kpi-pill">
+              <span class="si-kpi-pill__val" data-i18n="kpi1_val">+30 anos</span>
+              <span class="si-kpi-pill__lbl" data-i18n="kpi1_lbl">Engenharia Real</span>
             </div>
+            <div class="si-kpi-pill">
+              <span class="si-kpi-pill__val" data-i18n="kpi2_val">11+ apps</span>
+              <span class="si-kpi-pill__lbl" data-i18n="kpi2_lbl">Em Produção</span>
+            </div>
+            <div class="si-kpi-pill">
+              <span class="si-kpi-pill__val" data-i18n="kpi3_val">ISO 42001</span>
+              <span class="si-kpi-pill__lbl" data-i18n="kpi3_lbl">&amp; ISO 56002</span>
+            </div>
+            <div class="si-kpi-pill">
+              <span class="si-kpi-pill__val" data-i18n="kpi4_val">ACATECH</span>
+              <span class="si-kpi-pill__lbl" data-i18n="kpi4_lbl">Maturidade 4.0</span>
+            </div>
+          </div>
+        </div>
 
-            <h1 class="hero__title" id="hero-heading" data-i18n-html="hero_title_html">
-              From the physical shop floor to <span class="text-spectrum">logical decisions</span> in production.
-            </h1>
-
-            <blockquote class="hero__positioning-box">
-              <p class="hero__positioning-quote" data-i18n-html="hero_quote_html">
-                “<strong>Shop-floor data from the physical world to the logical world.</strong> Without reliable data, broad Artificial Intelligence deployment cannot succeed. SmartInovaT solves both ends: <strong>we connect what generates the data</strong> and <strong>build what transforms it into decisions</strong>.”
-              </p>
-            </blockquote>
-
-            <p class="hero__subcopy" data-i18n-html="hero_subcopy_html">
-              A next-generation engineering firm built upon <strong>over 30 years of real-world industrial expertise</strong>: the executive track record of assembling German machinery, retrofitting CNC machining centers, and building manufacturing plants from civil foundations to ERP — now applied to architecting, coding, and operating modern Artificial Intelligence platforms in production. Neither a consultancy that outsources execution, nor a software shop detached from heavy machinery.
-            </p>
-
-            <div class="hero__cta-row">
-              <button type="button" class="btn btn--primary" data-prefill-topic="Diagnóstico ACATECH">
-                <span data-i18n="hero_cta_1">Request Digital Maturity Assessment</span>
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-              </button>
-              <a href="#portfolio" class="btn btn--spectrum">
-                <span data-i18n="hero_cta_2">Explore 9 Live Applications</span>
-              </a>
-              <a href="#catalogo-dores" class="btn btn--ghost">
-                <span data-i18n="hero_cta_3">Start from Your Operational Pain</span>
-              </a>
+        <!-- Right: Evolved Hero Thematic Card -->
+        <aside class="si-hero-visual" aria-label="Ponte física para lógica SmartInovaT">
+          <div class="si-hero-visual__media">
+            <picture>
+              <source srcset="../assets/images/foto-hero-fabrica-decisao.webp" type="image/webp" />
+              <img
+                src="../assets/images/foto-hero-fabrica-decisao.jpg"
+                alt="Gestor e engenheira analisam em painel digital os dados transmitidos em tempo real de centros de usinagem CNC para motores de IA e simulação"
+                width="1600"
+                height="1000"
+              />
+            </picture>
+            <div class="si-hero-visual__hud">
+              <span class="si-hud-pill si-hud-pill--cyan" data-i18n="hud_1">PONTA 01 • OPERAÇÃO, SENSORES, CNC &amp; DADOS</span>
+              <span class="si-hud-pill si-hud-pill--amber" data-i18n="hud_2">PONTA 02 • IA, SIMULADORES &amp; SISTEMAS WEB</span>
             </div>
           </div>
 
-          <div class="hero-visual reveal-item">
-            <div class="hero-visual__frame">
-              <div class="hero-visual__viewport">
-                <picture>
-                  <source srcset="../assets/images/foto-hero-fabrica-decisao.webp" type="image/webp" />
-                  <img
-                    src="../assets/images/foto-hero-fabrica-decisao.jpg"
-                    alt="A plant manager and an engineer follow, on a dashboard, the data flowing from a CNC machining center running on the shop floor"
-                    data-i18n-alt="hero_img_alt"
-                    class="hero-visual__img"
-                    width="1600"
-                    height="1000"
-                    fetchpriority="high"
-                    decoding="async"
-                  />
-                </picture>
-                <div class="hero-visual__hud-top">
-                  <span class="hud-pill hud-pill--cyan" data-i18n="hero_hud_1">END 01 • MACHINE, CNC &amp; TELEMETRY</span>
-                  <span class="hud-pill hud-pill--amber" data-i18n="hero_hud_2">END 02 • ERP, AI &amp; DECISION</span>
+          <div class="si-hero-bridge">
+            <div class="si-hero-bridge__step" data-i18n-html="bridge1_html">
+              Captura Física &amp; ERPs
+              <span>IoT, CNC, M2M &amp; APIs</span>
+            </div>
+            <div class="si-hero-bridge__line" aria-hidden="true"></div>
+            <div class="si-hero-bridge__step" data-i18n-html="bridge2_html">
+              Simuladores &amp; Solvers IA
+              <span>Gêmeo digital &amp; previsão</span>
+            </div>
+            <div class="si-hero-bridge__line" aria-hidden="true"></div>
+            <div class="si-hero-bridge__step" data-i18n-html="bridge3_html">
+              Sistemas &amp; ISO 42001
+              <span>Software sob medida no ar</span>
+            </div>
+          </div>
+
+          <p class="si-hero-visual__note" data-i18n-html="hero_note_html">
+            <strong>Do mundo físico ao motor lógico:</strong> sem dado estruturado na origem, modelos de IA não entregam retorno. Projetamos a telemetria, o simulador de cenários e a aplicação final na mesma arquitetura.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 01 — BENTO GRID INTERATIVO DOS 4 PILARES
+         ===================================================================== -->
+    <section class="si-band si-band--porcelain" id="pilares" aria-labelledby="pilares-heading">
+      <div class="si-container">
+        <header class="si-sec-head">
+          <div class="si-sec-head__main">
+            <div class="si-index-tag">
+              <span class="si-index-tag__num">01</span>
+              <span class="si-dot si-dot--cyan" aria-hidden="true"></span>
+              <span data-i18n="s1_kicker">PILARES DE ENGENHARIA · BENTO INTERATIVO</span>
+            </div>
+            <h2 class="si-sec-title" id="pilares-heading" data-i18n="s1_title">
+              Quatro frentes integradas na mesma arquitetura de execução.
+            </h2>
+            <p class="si-sec-lead" data-i18n="s1_lead">
+              Sem fragmentação entre consultoria estratégica e entrega em código: arquitetamos o modelo cognitivo, o solver matemático e o sistema em produção sobre dados confiáveis.
+            </p>
+          </div>
+          <div class="si-sec-meta" data-i18n="s1_meta">GRID 12-COL · MICRO-INFOGRÁFICOS VIVOS</div>
+        </header>
+
+        <div class="sw-bento">
+          <!-- CELL 1 (LARGE): IA Cognitiva & Agentes em Produção -->
+          <article class="sw-bento-card sw-bento-card--c1 sw-bento-card--cyan" id="bento-agents-card" data-agent-mode="orchestrate">
+            <div>
+              <div class="sw-bento-card__top">
+                <span class="sw-bento-idx" data-i18n="b1_idx">01.A · AGENTES &amp; IA COGNITIVA</span>
+                <span class="sw-badge sw-badge--cyan" data-i18n="b1_badge">ISO 42001 Governança</span>
+              </div>
+              <h3 class="sw-bento-card__title" data-i18n="b1_title">IA Cognitiva &amp; Agentes em Produção</h3>
+              <p class="sw-bento-card__desc" data-i18n="b1_desc">
+                Orquestração multi-agente com roteamento semântico, memória operacional e trilhas auditáveis de decisão para operações críticas.
+              </p>
+
+              <div class="sw-mini-tabs" role="tablist">
+                <button type="button" class="sw-mini-tab is-active" data-set-agent-mode="orchestrate" role="tab" aria-selected="true" data-i18n="b1_tab1">Roteamento Multi-Agente</button>
+                <button type="button" class="sw-mini-tab" data-set-agent-mode="audit" role="tab" aria-selected="false" data-i18n="b1_tab2">Auditoria ISO 42001</button>
+              </div>
+            </div>
+
+            <div class="sw-svg-stage">
+              <svg viewBox="0 0 560 198" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Multi-agent routing graph">
+                <defs>
+                  <linearGradient id="agEdgeCyan" x1="80" y1="98" x2="480" y2="42" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#00C8F0" />
+                    <stop offset="100%" stop-color="#0284C7" />
+                  </linearGradient>
+                  <linearGradient id="agEdgeMag" x1="80" y1="98" x2="480" y2="154" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#EC4899" />
+                    <stop offset="100%" stop-color="#F59E0B" />
+                  </linearGradient>
+                </defs>
+
+                <line x1="20" y1="98" x2="540" y2="98" stroke="#E2E8F0" stroke-dasharray="3 5" class="sw-svg-grid" />
+                <line x1="265" y1="16" x2="265" y2="182" stroke="#E2E8F0" stroke-dasharray="3 5" class="sw-svg-grid" />
+
+                <path id="agPath1" d="M124 98 C172 98, 190 44, 245 44 C315 44, 345 44, 412 68" stroke="url(#agEdgeCyan)" stroke-width="1.6" stroke-opacity="0.55" />
+                <path id="agPath2" d="M124 98 C180 98, 202 98, 245 98 C315 98, 350 98, 412 98" stroke="#00C8F0" stroke-width="1.6" stroke-opacity="0.65" class="sw-dash-flow" />
+                <path id="agPath3" d="M124 98 C172 98, 190 154, 245 154 C315 154, 345 154, 412 128" stroke="url(#agEdgeMag)" stroke-width="1.6" stroke-opacity="0.6" class="agent-audit-glow" />
+
+                <circle r="4.2" fill="#00C8F0"><animateMotion dur="3.1s" repeatCount="indefinite"><mpath href="#agPath1" /></animateMotion></circle>
+                <circle r="3.8" fill="#0284C7"><animateMotion dur="2.5s" repeatCount="indefinite" begin="0.7s"><mpath href="#agPath2" /></animateMotion></circle>
+                <circle r="4.2" fill="#EC4899"><animateMotion dur="3.4s" repeatCount="indefinite" begin="0.3s"><mpath href="#agPath3" /></animateMotion></circle>
+                <circle r="3.2" fill="#F59E0B"><animateMotion dur="3.4s" repeatCount="indefinite" begin="1.9s"><mpath href="#agPath3" /></animateMotion></circle>
+
+                <g transform="translate(12, 68)">
+                  <rect width="112" height="60" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" class="sw-svg-node-box" />
+                  <circle cx="16" cy="18" r="4" fill="#00C8F0" />
+                  <text x="26" y="21" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="600" class="sw-svg-sub">ROUTER</text>
+                  <text x="14" y="42" fill="#0F172A" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" class="sw-svg-title" data-i18n="b1_svg_router">Orquestrador</text>
+                </g>
+
+                <g transform="translate(224, 22)">
+                  <rect width="122" height="44" rx="11" fill="#FFFFFF" stroke="#BAE6FD" stroke-width="1.2" class="sw-svg-node-box" />
+                  <circle cx="16" cy="22" r="4.5" fill="#00C8F0" />
+                  <text x="28" y="19" fill="#0F172A" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" class="sw-svg-title" data-i18n="b1_svg_rag">Agente RAG</text>
+                  <text x="28" y="33" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="8.5" class="sw-svg-sub" data-i18n="b1_svg_rag_sub">Base &amp; ERP</text>
+                </g>
+
+                <g transform="translate(224, 76)">
+                  <rect width="122" height="44" rx="11" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" class="sw-svg-node-box" />
+                  <circle cx="16" cy="22" r="4.5" fill="#0284C7" />
+                  <text x="28" y="19" fill="#0F172A" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" class="sw-svg-title" data-i18n="b1_svg_vis">Agente Visão</text>
+                  <text x="28" y="33" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="8.5" class="sw-svg-sub" data-i18n="b1_svg_vis_sub">Inspeção &amp; QA</text>
+                </g>
+
+                <g transform="translate(224, 132)">
+                  <rect width="122" height="44" rx="11" fill="#FFFFFF" stroke="#FBCFE8" stroke-width="1.2" class="sw-svg-node-box agent-policy-ring" />
+                  <circle cx="16" cy="22" r="4.5" fill="#EC4899" />
+                  <text x="28" y="19" fill="#0F172A" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" class="sw-svg-title" data-i18n="b1_svg_guard">Policy Guard</text>
+                  <text x="28" y="33" fill="#EC4899" font-family="JetBrains Mono, monospace" font-size="8.5">ISO 42001 Log</text>
+                </g>
+
+                <g transform="translate(410, 56)">
+                  <circle cx="64" cy="42" r="36" stroke="#00C8F0" stroke-opacity="0.3" stroke-width="1.5" class="sw-node-ring" />
+                  <rect width="128" height="84" rx="14" fill="#0F172A" class="sw-svg-darkbox" />
+                  <rect x="12" y="12" width="54" height="16" rx="8" fill="rgba(0,200,240,0.20)" />
+                  <text x="20" y="23" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="600">VERIFIED</text>
+                  <text x="12" y="49" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700" data-i18n="b1_svg_dec">Decisão &amp; Ação</text>
+                  <text x="12" y="67" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="8.5" data-i18n="b1_svg_trace">100% rastreável</text>
+                </g>
+              </svg>
+              <div class="sw-svg-caption">
+                <span id="agent-mode-label">Fluxo ativo: <strong>Roteamento semântico multi-agente</strong></span>
+                <span data-i18n-html="b1_cap_trail_html">Trilha: <strong>ISO/IEC 42001</strong></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CELL 2: Simuladores & Otimização Matemática -->
+          <article class="sw-bento-card sw-bento-card--c2 sw-bento-card--amber" id="bento-solver-card">
+            <div>
+              <div class="sw-bento-card__top">
+                <span class="sw-bento-idx" data-i18n="b2_idx">01.B · SOLVERS &amp; MONTE CARLO</span>
+                <span class="sw-badge sw-badge--amber" data-i18n="b2_badge">Pareto Ótimo</span>
+              </div>
+              <h3 class="sw-bento-card__title" data-i18n="b2_title">Simuladores &amp; Otimização Matemática</h3>
+              <p class="sw-bento-card__desc" data-i18n="b2_desc">
+                Simulação estocástica e solvers de restrições que testam milhares de cenários antes de comprometer capital ou turno.
+              </p>
+
+              <div class="sw-mini-tabs" role="tablist">
+                <button type="button" class="sw-mini-tab is-active" data-set-solver-mode="throughput" role="tab" aria-selected="true" data-i18n="b2_tab1">Throughput</button>
+                <button type="button" class="sw-mini-tab" data-set-solver-mode="cost" role="tab" aria-selected="false" data-i18n="b2_tab2">Custo Operacional</button>
+              </div>
+            </div>
+
+            <div class="sw-svg-stage">
+              <svg viewBox="0 0 380 198" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Monte Carlo confidence band">
+                <defs>
+                  <linearGradient id="mcBand" x1="20" y1="30" x2="360" y2="170" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.26" />
+                    <stop offset="55%" stop-color="#00C8F0" stop-opacity="0.20" />
+                    <stop offset="100%" stop-color="#00C8F0" stop-opacity="0.08" />
+                  </linearGradient>
+                  <linearGradient id="mcLine" x1="24" y1="150" x2="356" y2="42" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#F59E0B" />
+                    <stop offset="55%" stop-color="#EC4899" />
+                    <stop offset="100%" stop-color="#00C8F0" />
+                  </linearGradient>
+                </defs>
+
+                <line x1="24" y1="40" x2="356" y2="40" stroke="#E2E8F0" stroke-dasharray="3 4" class="sw-svg-grid" />
+                <line x1="24" y1="95" x2="356" y2="95" stroke="#E2E8F0" stroke-dasharray="3 4" class="sw-svg-grid" />
+                <line x1="24" y1="150" x2="356" y2="150" stroke="#CBD5E1" class="sw-svg-grid" />
+                <line x1="24" y1="24" x2="24" y2="158" stroke="#CBD5E1" class="sw-svg-grid" />
+
+                <path d="M24 142 C85 118, 150 76, 225 56 C285 40, 322 36, 356 32 L356 76 C318 82, 275 88, 225 102 C152 122, 90 144, 24 156 Z" fill="url(#mcBand)" />
+                <path d="M24 148 C95 142, 165 130, 235 122 C290 116, 325 112, 356 108" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 5" />
+                <path id="solverOptPath" d="M24 148 C88 128, 148 92, 225 74 C282 60, 320 54, 356 48" stroke="url(#mcLine)" stroke-width="2.6" stroke-linecap="round" />
+
+                <g class="sw-scan-beam">
+                  <line x1="56" y1="24" x2="56" y2="156" stroke="#00C8F0" stroke-width="1.2" stroke-dasharray="2 3" />
+                  <circle cx="56" cy="94" r="3.5" fill="#F59E0B" />
+                </g>
+
+                <circle r="5" fill="#00C8F0" stroke="#FFFFFF" stroke-width="2">
+                  <animateMotion dur="4.2s" repeatCount="indefinite"><mpath href="#solverOptPath" /></animateMotion>
+                </circle>
+
+                <circle cx="356" cy="48" r="5" fill="#00C8F0" />
+                <circle cx="356" cy="48" r="11" stroke="#00C8F0" stroke-opacity="0.45" class="sw-node-ring" />
+                <rect x="242" y="16" width="106" height="22" rx="6" fill="#0F172A" class="sw-svg-darkbox" />
+                <text x="251" y="30" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600" id="solver-svg-kpi">+28.4% GANHO</text>
+
+                <text x="28" y="176" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9" class="sw-svg-sub">t=0</text>
+                <text x="148" y="176" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9" class="sw-svg-sub" data-i18n="b2_svg_iter">10.000 iterações</text>
+                <text x="312" y="176" fill="#00B4E5" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600" data-i18n="b2_svg_ci">IC 95%</text>
+              </svg>
+              <div class="sw-svg-caption">
+                <span id="solver-mode-label">Objetivo: <strong>Maximizar throughput fabril</strong></span>
+                <span data-i18n-html="b2_cap_conv_html">Convergência: <strong>σ = 0.014</strong></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CELL 3: Desenvolvimento de Sistemas Sob Medida -->
+          <article class="sw-bento-card sw-bento-card--c3 sw-bento-card--magenta">
+            <div>
+              <div class="sw-bento-card__top">
+                <span class="sw-bento-idx" data-i18n="b3_idx">01.C · FULL-STACK &amp; SAAS CRÍTICO</span>
+                <span class="sw-badge sw-badge--emerald">
+                  <span class="si-dot si-dot--emerald"></span>
+                  <span data-i18n="b3_badge">11+ Sistemas Live</span>
+                </span>
+              </div>
+              <h3 class="sw-bento-card__title" data-i18n="b3_title">Desenvolvimento de Sistemas Sob Medida</h3>
+              <p class="sw-bento-card__desc" data-i18n="b3_desc">
+                Plataformas web, APIs de alta disponibilidade e painéis executivos desenhados com arquitetura modular, segurança federada e UX sem fricção.
+              </p>
+            </div>
+
+            <div class="sw-svg-stage">
+              <svg viewBox="0 0 460 156" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Full-stack API latency telemetry">
+                <defs>
+                  <linearGradient id="latBar1" x1="120" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#00C8F0" />
+                    <stop offset="100%" stop-color="#0284C7" />
+                  </linearGradient>
+                  <linearGradient id="latBar2" x1="120" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#EC4899" />
+                    <stop offset="100%" stop-color="#F59E0B" />
+                  </linearGradient>
+                </defs>
+
+                <rect x="8" y="8" width="444" height="28" rx="8" fill="#FFFFFF" stroke="#E2E8F0" class="sw-svg-node-box" />
+                <circle cx="24" cy="22" r="4" fill="#10B981" />
+                <text x="36" y="25" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" class="sw-svg-title">GATEWAY · API TELEMETRY</text>
+                <rect x="352" y="13" width="90" height="18" rx="9" fill="rgba(0,200,240,0.16)" />
+                <text x="364" y="25" fill="#00B4E5" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="700">p95 &lt; 40ms</text>
+
+                <text x="12" y="61" fill="#475569" font-family="JetBrains Mono, monospace" font-size="9.5" class="sw-svg-sub">Auth / SSO</text>
+                <rect x="112" y="50" width="278" height="14" rx="7" fill="#EEF2F7" class="sw-svg-track" />
+                <rect x="112" y="50" width="92" height="14" rx="7" fill="url(#latBar1)" class="sw-bar-anim" />
+                <text x="404" y="61" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" class="sw-svg-title">11 ms</text>
+
+                <text x="12" y="91" fill="#475569" font-family="JetBrains Mono, monospace" font-size="9.5" class="sw-svg-sub">ERP / API Core</text>
+                <rect x="112" y="80" width="278" height="14" rx="7" fill="#EEF2F7" class="sw-svg-track" />
+                <rect x="112" y="80" width="164" height="14" rx="7" fill="url(#latBar2)" class="sw-bar-anim sw-bar-anim--d1" />
+                <text x="404" y="91" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" class="sw-svg-title">23 ms</text>
+
+                <text x="12" y="121" fill="#475569" font-family="JetBrains Mono, monospace" font-size="9.5" class="sw-svg-sub">AI Stream UI</text>
+                <rect x="112" y="110" width="278" height="14" rx="7" fill="#EEF2F7" class="sw-svg-track" />
+                <rect x="112" y="110" width="218" height="14" rx="7" fill="#0F172A" class="sw-bar-anim sw-bar-anim--d2 sw-svg-bar-ink" />
+                <text x="404" y="121" fill="#0F172A" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" class="sw-svg-title">36 ms</text>
+
+                <line x1="362" y1="42" x2="362" y2="144" stroke="#10B981" stroke-width="1.2" stroke-dasharray="3 3" />
+                <text x="308" y="146" fill="#047857" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="600" class="sw-svg-sla">SLA 40ms</text>
+              </svg>
+              <div class="sw-svg-caption">
+                <span data-i18n-html="b3_cap_stack_html">Stack: <strong>Modular Cloud · Multi-Tenant · Keycloak</strong></span>
+                <span data-i18n-html="b3_cap_up_html">Uptime alvo: <strong>99.95%</strong></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- CELL 4: +30 Anos de Engenharia & Chão de Fábrica ao Cloud -->
+          <article class="sw-bento-card sw-bento-card--c4 sw-bento-card--spectral">
+            <div>
+              <div class="sw-bento-card__top">
+                <span class="sw-bento-idx" data-i18n="b4_idx">01.D · FUNDAÇÃO INDUSTRIAL REAL</span>
+                <span class="sw-badge sw-badge--magenta" data-i18n="b4_badge">ACATECH · IoT → ERP</span>
+              </div>
+              <h3 class="sw-bento-card__title" data-i18n="b4_title">+30 Anos de Engenharia &amp; Chão de Fábrica ao Cloud</h3>
+              <p class="sw-bento-card__desc" data-i18n="b4_desc">
+                Da telemetria CNC, redes LPWAN e retrofitting de máquinas legadas até a camada lógica de ERP e decisão executiva.
+              </p>
+            </div>
+
+            <div class="sw-svg-stage">
+              <svg viewBox="0 0 460 78" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IoT to ERP bridge">
+                <defs>
+                  <linearGradient id="bridgeGrad" x1="65" y1="38" x2="395" y2="38" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#00C8F0" />
+                    <stop offset="50%" stop-color="#EC4899" />
+                    <stop offset="100%" stop-color="#F59E0B" />
+                  </linearGradient>
+                </defs>
+
+                <path id="iotBridgePath" d="M88 38 C165 18, 295 58, 372 38" stroke="url(#bridgeGrad)" stroke-width="2" />
+                <path d="M88 38 C165 58, 295 18, 372 38" stroke="#CBD5E1" stroke-width="1.2" class="sw-dash-flow--reverse sw-svg-grid" />
+
+                <circle r="4.5" fill="#00C8F0"><animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#iotBridgePath" /></animateMotion></circle>
+                <circle r="3.8" fill="#F59E0B"><animateMotion dur="2.8s" repeatCount="indefinite" begin="1.4s"><mpath href="#iotBridgePath" /></animateMotion></circle>
+
+                <rect x="6" y="15" width="96" height="46" rx="11" fill="#FFFFFF" stroke="#CBD5E1" class="sw-svg-node-box" />
+                <text x="18" y="34" fill="#0F172A" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" class="sw-svg-title">CNC &amp; IoT</text>
+                <text x="18" y="49" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="8.5" class="sw-svg-sub">M2M · LPWAN</text>
+
+                <rect x="176" y="17" width="108" height="42" rx="21" fill="#0F172A" class="sw-svg-darkbox" />
+                <text x="196" y="35" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="600">ACATECH 6-STG</text>
+                <text x="198" y="48" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="600" data-i18n="b4_svg_mid">Dado → Lógica</text>
+
+                <rect x="358" y="15" width="96" height="46" rx="11" fill="#FFFFFF" stroke="#CBD5E1" class="sw-svg-node-box" />
+                <text x="370" y="34" fill="#0F172A" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700" class="sw-svg-title">Cloud &amp; ERP</text>
+                <text x="370" y="49" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="8.5" data-i18n="b4_svg_right_sub">IA &amp; Decisão</text>
+              </svg>
+
+              <div class="sw-bridge-metrics">
+                <div class="sw-bridge-stat">
+                  <span class="sw-bridge-stat__val" data-i18n="b4_stat1_val">+30 anos</span>
+                  <span class="sw-bridge-stat__lbl" data-i18n="b4_stat1_lbl">Expertise fabril &amp; retrofitting CNC</span>
+                </div>
+                <div class="sw-bridge-stat">
+                  <span class="sw-bridge-stat__val" data-i18n="b4_stat2_val">850–1.500t</span>
+                  <span class="sw-bridge-stat__lbl" data-i18n="b4_stat2_lbl">Plantas erguidas do alicerce ao ERP</span>
+                </div>
+                <div class="sw-bridge-stat">
+                  <span class="sw-bridge-stat__val" data-i18n="b4_stat3_val">Vale Europeu</span>
+                  <span class="sw-bridge-stat__lbl" data-i18n="b4_stat3_lbl">Pomerode — SC · Atuação global</span>
                 </div>
               </div>
-              <div class="hero-visual__bridge-bar">
-                <span class="bridge-node" data-i18n="hero_bridge_1">Shop Floor &amp; Sensors</span>
-                <span class="bridge-line" aria-hidden="true"></span>
-                <span class="bridge-node" data-i18n="hero_bridge_2">Cloud Ingestion &amp; ERP</span>
-                <span class="bridge-line" aria-hidden="true"></span>
-                <span class="bridge-node" data-i18n="hero_bridge_3">AI &amp; ISO Governance</span>
-              </div>
             </div>
-          </div>
-        </div>
-
-        <div class="metrics-strip">
-          <article class="metric-card reveal-item">
-            <div class="metric-card__value">
-              <span data-counter="30" data-prefix="+">+30</span> <span class="metric-card__unit" data-i18n="m1_unit">yrs</span>
-            </div>
-            <p class="metric-card__label" data-i18n="m1_label">of accumulated industrial &amp; executive expertise from shop floor to boardroom</p>
-          </article>
-
-          <article class="metric-card reveal-item">
-            <div class="metric-card__value">
-              <span data-counter="100" data-suffix="%">100%</span>
-            </div>
-            <p class="metric-card__label" data-i18n="m2_label">of Mercedes-Benz Trucks brake-drum machining line commissioned</p>
-          </article>
-
-          <article class="metric-card reveal-item">
-            <div class="metric-card__value">
-              <span data-counter="850">850</span> <span class="metric-card__unit" data-i18n="m3_unit">t/mo</span>
-            </div>
-            <p class="metric-card__label" data-i18n="m3_label">textile manufacturing plant built end-to-end from foundation to ERP &amp; ISO</p>
-          </article>
-
-          <article class="metric-card reveal-item">
-            <div class="metric-card__value">
-              <span data-counter="1500">1,500</span> <span class="metric-card__unit" data-i18n="m4_unit">t/mo</span>
-            </div>
-            <p class="metric-card__label" data-i18n="m4_label">spinning mill plant modernization and enterprise asset maintenance</p>
-          </article>
-
-          <article class="metric-card reveal-item">
-            <div class="metric-card__value">
-              <span data-counter="11" data-prefix="~">~11</span> <span class="metric-card__unit" data-i18n="m5_unit">yrs</span>
-            </div>
-            <p class="metric-card__label" data-i18n="m5_label">continuously dedicated to field IoT, M2M, LPWAN &amp; Industry 4.0</p>
-          </article>
-
-          <article class="metric-card reveal-item">
-            <div class="metric-card__value">
-              <span data-counter="11">11</span> <span class="metric-card__unit" data-i18n="m6_unit">apps</span>
-            </div>
-            <p class="metric-card__label" data-i18n="m6_label">proprietary web applications in production across distinct industries</p>
           </article>
         </div>
       </div>
     </section>
 
-    <div class="section-divider" aria-hidden="true"></div>
-
-    <!-- 3. CREDENTIALS & 30+ YEARS OF INDUSTRIAL EXPERTISE -->
-    <section class="section section--alt" id="qualificacoes" aria-labelledby="qualificacoes-heading">
-      <div class="container">
-        <header class="section-header reveal-item">
-          <div class="eyebrow">
-            <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span data-i18n="qual_eyebrow">VERIFIED TRACK RECORD • HEAVY MACHINERY AND PRODUCTION CODE UNDER ONE ROOF</span>
-          </div>
-          <h2 class="section-title" id="qualificacoes-heading" data-i18n-html="qual_title_html">
-            Next-Generation Firm Backed by <span class="text-metallic">30+ Years of Industrial Expertise</span>
-          </h2>
-          <p class="section-lead" data-i18n="qual_lead">
-            Established in 2025 to bridge physical operations with AI-driven decisions, SmartInovaT carries over three decades of verified field engineering leadership (1994–present) — spanning industrial pneumatics, German molding lines, and CNC retrofitting, an online factory built as early as 2000 at the ACATECH “Visibility” maturity stage, corporate innovation hubs, and full-stack AI software in production.
-          </p>
-        </header>
-
-        <div class="diff-grid">
-          <article class="diff-card reveal-item">
-            <div class="diff-card__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+    <!-- =====================================================================
+         SEÇÃO 02 — SIMULADOR INTERATIVO DE IA & OTIMIZAÇÃO + iso-ai-simulator.png
+         ===================================================================== -->
+    <section class="si-band si-band--alabaster" id="simulador" aria-labelledby="simulador-heading">
+      <div class="si-container si-stack">
+        <header class="si-sec-head" style="margin-bottom: 4px;">
+          <div class="si-sec-head__main">
+            <div class="si-index-tag">
+              <span class="si-index-tag__num">02</span>
+              <span class="si-dot si-dot--amber" aria-hidden="true"></span>
+              <span data-i18n="s2_kicker">SIMULADORES &amp; OTIMIZAÇÃO MATEMÁTICA EM TEMPO REAL</span>
             </div>
-            <span class="diff-card__tag" data-i18n="diff1_tag">Recognized Methodology</span>
-            <h3 class="diff-card__title" data-i18n="diff1_title">Field-Applied ACATECH Index</h3>
-            <p class="diff-card__desc" data-i18n-html="diff1_desc_html">
-              Industry 4.0 maturity diagnostics via the German <strong>ACATECH Maturity Index</strong> applied in live operations — translated into ROI-sequenced investment roadmaps rather than theoretical slide decks.
-            </p>
-          </article>
-
-          <article class="diff-card reveal-item">
-            <div class="diff-card__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-            </div>
-            <span class="diff-card__tag" data-i18n="diff2_tag">Executive Traceability</span>
-            <h3 class="diff-card__title" data-i18n="diff2_title">ISO 56002 + ISO 42001 Governance</h3>
-            <p class="diff-card__desc" data-i18n-html="diff2_desc_html">
-              A rare capability in AI advisory: continuous innovation structured under <strong>ISO 56002</strong> paired with auditable, responsible AI governance under <strong>ISO 42001</strong>.
-            </p>
-          </article>
-
-          <article class="diff-card reveal-item">
-            <div class="diff-card__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-            </div>
-            <span class="diff-card__tag" data-i18n="diff3_tag">In-House Software Engineering</span>
-            <h3 class="diff-card__title" data-i18n="diff3_title">11 Proprietary Production Apps</h3>
-            <p class="diff-card__desc" data-i18n="diff3_desc">
-              Eleven live web applications designed, coded, and operated in-house across unrelated domains — proving end-to-end mastery of cloud architecture, federated security, data, and generative AI.
-            </p>
-          </article>
-
-          <article class="diff-card reveal-item">
-            <div class="diff-card__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-            </div>
-            <span class="diff-card__tag" data-i18n="diff4_tag">Verified Shop-Floor Numbers</span>
-            <h3 class="diff-card__title" data-i18n="diff4_title">30+ Years of Real Manufacturing</h3>
-            <p class="diff-card__desc" data-i18n-html="diff4_desc_html">
-              Proven leadership across <strong>850 t/month</strong> and <strong>1,500 t/month</strong> plants, ERP rollouts, ISO 9001/14000, foreign trade with Germany, and <strong>100% of machining</strong> for a Mercedes-Benz Trucks line.
-            </p>
-          </article>
-        </div>
-
-        <!-- Executive Timeline -->
-        <div class="timeline-block reveal-item">
-          <div class="timeline-header">
-            <div>
-              <span class="diff-card__tag" data-i18n="tl_tag">FOUNDING EXPERTISE &amp; ACCUMULATED TECHNICAL LEADERSHIP (1994 — PRESENT)</span>
-              <h3 class="timeline-header__title" data-i18n="tl_title">Engineering Timeline: 30+ Years of Field Mastery Powering SmartInovaT</h3>
-            </div>
-            <div class="timeline-filters" role="tablist">
-              <button type="button" class="timeline-filter-btn is-active" data-era-filter="all" role="tab" aria-selected="true" data-i18n="tl_filter_all">
-                Full Track Record (9)
-              </button>
-              <button type="button" class="timeline-filter-btn" data-era-filter="industrial" role="tab" aria-selected="false" data-i18n="tl_filter_ind">
-                Plants, CNC &amp; Germany (1994–2012)
-              </button>
-              <button type="button" class="timeline-filter-btn" data-era-filter="digital-ai" role="tab" aria-selected="false" data-i18n="tl_filter_ai">
-                IoT, ACATECH &amp; AI (2013–Present)
-              </button>
-            </div>
-          </div>
-
-          <div class="timeline-track" id="timeline-track">
-            <article class="timeline-item" data-era="industrial">
-              <div class="timeline-item__top">
-                <span class="timeline-item__period">1994 – 1997</span>
-                <span class="timeline-item__org">Schuermann Equip. Industriais</span>
-              </div>
-              <h4 class="timeline-item__title" data-i18n="tl1_title">Industrial Automation &amp; Field Engineering</h4>
-              <p class="timeline-item__desc" data-i18n-html="tl1_desc_html">
-                Development of industrial automation solutions integrating <strong>Spirax Sarco</strong>, <strong>Rexroth (Pneumatics Division)</strong>, ASCOVAL, Ashcroft, Compair, and Domnick Hunter, alongside technical plant training.
-              </p>
-            </article>
-
-            <article class="timeline-item" data-era="industrial">
-              <div class="timeline-item__top">
-                <span class="timeline-item__period">1997 – 2002</span>
-                <span class="timeline-item__org">COTEFOR S.A.</span>
-              </div>
-              <h4 class="timeline-item__title" data-i18n="tl2_title">850 t/month Textile Plant: Foundation to ERP</h4>
-              <p class="timeline-item__desc" data-i18n-html="tl2_desc_html">
-                Greenfield construction of an <strong>850 t/month</strong> knitting and finishing facility: civil, mechanical, electrical, and IT works, machinery selection, full-chain production integration, <strong>ERP rollout</strong>, and <strong>ISO 9001 &amp; 14000</strong> certifications.
-              </p>
-            </article>
-
-            <article class="timeline-item" data-era="industrial">
-              <div class="timeline-item__top">
-                <span class="timeline-item__period">1997 – 2002</span>
-                <span class="timeline-item__org">COTECE S.A.</span>
-              </div>
-              <h4 class="timeline-item__title" data-i18n="tl3_title">1,500 t/month Spinning Plant &amp; Asset Management</h4>
-              <p class="timeline-item__desc" data-i18n-html="tl3_desc_html">
-                Plant modernization and industrial upgrades across a <strong>1,500 t/month</strong> spinning operation, ISO 9002 and 14000 quality compliance, and enterprise asset &amp; maintenance governance.
-              </p>
-            </article>
-
-            <article class="timeline-item" data-era="industrial">
-              <div class="timeline-item__top">
-                <span class="timeline-item__period">2002 – 2010</span>
-                <span class="timeline-item__org">INTERTRADEX &amp; SOGESA</span>
-              </div>
-              <h4 class="timeline-item__title" data-i18n="tl4_title">Executive Leadership &amp; Foreign Trade with Germany</h4>
-              <p class="timeline-item__desc" data-i18n-html="tl4_desc_html">
-                International engineering trade, import/export operations, industrial business plans, and direct bilateral commerce with <strong>Germany</strong>, plus executive leadership of industrial export programs with SEBRAE.
-              </p>
-            </article>
-
-            <article class="timeline-item" data-era="industrial">
-              <div class="timeline-item__top">
-                <span class="timeline-item__period">2010 – 2011</span>
-                <span class="timeline-item__org">DURAMETAL S.A.</span>
-              </div>
-              <h4 class="timeline-item__title" data-i18n="tl5_title">German Künkel Wagner Molding Line Assembly</h4>
-              <p class="timeline-item__desc" data-i18n-html="tl5_desc_html">
-                Cross-functional coordination across heavy assembly, production, and maintenance for a German <strong>KÜNKEL WAGNER</strong> molding line, including technical translation of manuals, alarms, HMIs, and crew training.
-              </p>
-            </article>
-
-            <article class="timeline-item timeline-item--featured" data-era="industrial">
-              <div class="timeline-item__top">
-                <span class="timeline-item__period">2010 – 2012</span>
-                <span class="timeline-item__org">DURAMENTAL S.A.</span>
-              </div>
-              <h4 class="timeline-item__title" data-i18n="tl6_title">100% Mercedes-Benz Trucks Machining &amp; CNC Retrofitting</h4>
-              <p class="timeline-item__desc" data-i18n-html="tl6_desc_html">
-                Commissioning of <strong>100% of the brake-drum machining line for Mercedes-Benz Brazil / Trucks</strong>, brake disc/drum machining, and comprehensive <strong>retrofitting</strong> of CNC machining centers and lathes.
-              </p>
-            </article>
-
-            <article class="timeline-item timeline-item--featured" data-era="digital-ai">
-              <div class="timeline-item__top">
-                <span class="timeline-item__period">2013 – 2024</span>
-                <span class="timeline-item__org">MRG Tecnologia (~11 yrs)</span>
-              </div>
-              <h4 class="timeline-item__title" data-i18n="tl7_title">~11 Years in Wireless Telemetry, M2M, IoT &amp; Vision</h4>
-              <p class="timeline-item__desc" data-i18n-html="tl7_desc_html">
-                Nearly eleven years dedicated to <strong>real-time wireless machine monitoring</strong>, remote-assistance <strong>M2M</strong>, industrial <strong>IoT</strong>, <strong>LPWAN</strong> networks, vision systems, renewable energy, lean manufacturing, and digital maturity diagnostics.
-              </p>
-            </article>
-
-            <article class="timeline-item" data-era="digital-ai">
-              <div class="timeline-item__top">
-                <span class="timeline-item__period">2019 – 2023</span>
-                <span class="timeline-item__org">XPER Global — CTO</span>
-              </div>
-              <h4 class="timeline-item__title" data-i18n="tl8_title">Innovation Direction, i-hub, ACATECH &amp; ISO 56002</h4>
-              <p class="timeline-item__desc" data-i18n-html="tl8_desc_html">
-                Executive CTO and Head of Innovation leading <strong>ISO 56002</strong> governance, corporate innovation hubs (<strong>i-hub</strong>), field deployment of the <strong>ACATECH Maturity Index</strong>, and applied systems R&amp;D at UNIFOR.
-              </p>
-            </article>
-
-            <article class="timeline-item timeline-item--featured timeline-item--current" data-era="digital-ai">
-              <div class="timeline-item__top">
-                <span class="timeline-item__period" data-i18n="tl9_period">2025 – Present</span>
-                <span class="timeline-item__org">SmartInovaT</span>
-              </div>
-              <h4 class="timeline-item__title" data-i18n="tl9_title">Real-Time Physical-to-Logical Data &amp; Production AI</h4>
-              <p class="timeline-item__desc" data-i18n-html="tl9_desc_html">
-                Real-time physical-to-digital data acquisition, engineering and operation of <strong>11 proprietary AI web applications</strong>, Industry 4.0 transformation, business modeling, and <strong>ISO 56002 &amp; ISO 42001</strong> governance.
-              </p>
-            </article>
-          </div>
-        </div>
-
-        <!-- Structured Competency Matrix -->
-        <div class="competency-matrix">
-          <div class="competency-pillar reveal-item">
-            <div class="competency-pillar__head">
-              <h3 class="competency-pillar__title" data-i18n="comp1_title">Industrial &amp; Automation</h3>
-              <span class="competency-pillar__count" data-i18n="comp1_count">13 Competencies</span>
-            </div>
-            <div class="tag-cloud">
-              <span class="comp-tag comp-tag--key" data-i18n="c_i40">Industry 4.0</span>
-              <span class="comp-tag comp-tag--key" data-i18n="c_iot">Industrial IoT</span>
-              <span class="comp-tag comp-tag--key" data-i18n="c_m2m">M2M Telemetry</span>
-              <span class="comp-tag comp-tag--key" data-i18n="c_lpwan">LPWAN Networks</span>
-              <span class="comp-tag comp-tag--key" data-i18n="c_retro">CNC Machine Retrofitting</span>
-              <span class="comp-tag" data-i18n="c_mon">Real-Time Machine &amp; Sensor Monitoring</span>
-              <span class="comp-tag" data-i18n="c_cloud">Cloud Data Acquisition &amp; Logging</span>
-              <span class="comp-tag" data-i18n="c_auto">Industrial Automation</span>
-              <span class="comp-tag" data-i18n="c_eng">Industrial Engineering</span>
-              <span class="comp-tag" data-i18n="c_prod">Production Management</span>
-              <span class="comp-tag" data-i18n="c_log">Real-Time Industrial Logistics</span>
-              <span class="comp-tag">Lean Manufacturing</span>
-              <span class="comp-tag" data-i18n="c_ren">Renewable Energy</span>
-            </div>
-          </div>
-
-          <div class="competency-pillar reveal-item">
-            <div class="competency-pillar__head">
-              <h3 class="competency-pillar__title" data-i18n="comp2_title">Innovation &amp; Governance</h3>
-              <span class="competency-pillar__count" data-i18n="comp2_count">9 Competencies</span>
-            </div>
-            <div class="tag-cloud">
-              <span class="comp-tag comp-tag--key">ACATECH Maturity Index</span>
-              <span class="comp-tag comp-tag--key" data-i18n="c_iso56">ISO 56002 (Innovation Management)</span>
-              <span class="comp-tag comp-tag--key" data-i18n="c_iso42">ISO 42001 (Responsible AI)</span>
-              <span class="comp-tag comp-tag--key" data-i18n="c_ihub">Innovation Hubs (i-hub)</span>
-              <span class="comp-tag">ISO 9001 &amp; ISO 14000</span>
-              <span class="comp-tag" data-i18n="c_inn_mgmt">Continuous Innovation Systems</span>
-              <span class="comp-tag" data-i18n="c_inn_dig">Digital Innovation</span>
-              <span class="comp-tag" data-i18n="c_inn_ent">Enterprise Innovation</span>
-              <span class="comp-tag" data-i18n="c_roi_dt">ROI-Driven Digital Transformation</span>
-            </div>
-          </div>
-
-          <div class="competency-pillar reveal-item">
-            <div class="competency-pillar__head">
-              <h3 class="competency-pillar__title" data-i18n="comp3_title">Management, Data &amp; AI</h3>
-              <span class="competency-pillar__count" data-i18n="comp3_count">14 Competencies</span>
-            </div>
-            <div class="tag-cloud">
-              <span class="comp-tag comp-tag--key" data-i18n="c_ai_prod">Production Artificial Intelligence</span>
-              <span class="comp-tag comp-tag--key" data-i18n="c_cv">Computer Vision</span>
-              <span class="comp-tag comp-tag--key" data-i18n="c_pred">Predictive Maintenance</span>
-              <span class="comp-tag comp-tag--key" data-i18n="c_erp">Systems &amp; ERP Integration</span>
-              <span class="comp-tag" data-i18n="c_ba">Data &amp; Business Analytics</span>
-              <span class="comp-tag" data-i18n="c_mt">Multi-Tenant Web Architecture</span>
-              <span class="comp-tag" data-i18n="c_kc">Federated Identity (Keycloak)</span>
-              <span class="comp-tag" data-i18n="c_bizdev">Business Modeling &amp; Ventures</span>
-              <span class="comp-tag" data-i18n="c_pm">Project Planning &amp; Governance</span>
-              <span class="comp-tag" data-i18n="c_deliv">End-to-End Project Delivery</span>
-              <span class="comp-tag" data-i18n="c_proc">Enterprise Process Engineering</span>
-              <span class="comp-tag" data-i18n="c_genai">Generative AI (Video, Voice &amp; Agents)</span>
-              <span class="comp-tag" data-i18n="c_smart_cs">Conversational AI Operations</span>
-              <span class="comp-tag" data-i18n="c_team">Corporate Team Enablement</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="section-divider" aria-hidden="true"></div>
-
-    <!-- 4. LIVE PORTFOLIO — 11 PROPRIETARY PRODUCTION WEB APPLICATIONS -->
-    <section class="section" id="portfolio" aria-labelledby="portfolio-heading">
-      <div class="container">
-        <header class="section-header reveal-item">
-          <div class="eyebrow">
-            <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span data-i18n="port_eyebrow">CONCRETE EXECUTION PROOF • ELEVEN INTEGRATED INTERACTIVE APPLICATIONS</span>
-          </div>
-          <h2 class="section-title" id="portfolio-heading" data-i18n-html="port_title_html">
-            Live Showcase: <span class="text-spectrum">11 Proprietary Applications</span> in Interactive Demo
-          </h2>
-          <p class="section-lead" data-i18n="port_lead">
-            None of the eleven platforms below is resold or white-labeled third-party software. Every system was architected and coded in-house by SmartInovaT across vastly different sectors — from AI process twins and gamified corporate training to digital-avatar video studios, real-time quantitative engines, Keycloak federated portals, and high-density vector score rendering. Launch interactive demos directly here or open local mockups in a new tab.
-          </p>
-        </header>
-
-        <div id="portfolio-showcase-root" class="peer-module-slot"></div>
-      </div>
-    </section>
-
-    <div class="section-divider" aria-hidden="true"></div>
-
-    <!-- 5A. BLOCK A — ACATECH ASSESSMENT & 4 SOLUTION AXES -->
-    <section class="section section--alt" id="eixos-acatech" aria-labelledby="eixos-heading">
-      <div class="container">
-        <div class="acatech-editorial">
-          <div class="reveal-item">
-            <div class="eyebrow">
-              <span class="eyebrow__dot" aria-hidden="true"></span>
-              <span data-i18n="aca_eyebrow">STRATEGIC ENTRY POINT • GERMAN METHODOLOGY TRANSLATED INTO ROI</span>
-            </div>
-            <h2 class="section-title" id="eixos-heading" data-i18n-html="aca_title_html">
-              The 4 Solution Axes &amp; <span class="text-metallic">ACATECH Assessment</span>
+            <h2 class="si-sec-title" id="simulador-heading" data-i18n="s2_title">
+              Simule gargalos, custos e autonomia de IA antes de investir em escala.
             </h2>
-            <p class="section-lead" data-i18n-html="aca_lead_html">
-              The costliest mistake in manufacturing is buying isolated sensors, dashboards, or AI licenses without knowing where operational data dies today. We apply the <strong>ACATECH Industrie 4.0 Maturity Index</strong> on the ground to turn technical maturity into an ROI-sequenced investment plan.
+            <p class="si-sec-lead" data-i18n="s2_lead">
+              Combinamos modelagem estocástica, gêmeos digitais e solvers de restrições para provar o ganho financeiro de cada mudança operacional ainda na fase de cenário.
             </p>
+          </div>
+          <div class="si-sec-meta" data-i18n="s2_meta">GÊMEO DIGITAL · SOLVER LIVE</div>
+        </header>
 
-            <ul class="deliverables-list">
-              <li>
-                <span class="deliverables-check" aria-hidden="true">✓</span>
-                <div data-i18n-html="aca_li1_html"><strong>True Operational Baseline:</strong> structured audit across all 6 Industry 4.0 stages (from computerization to autonomous adaptability) spanning machines, IT systems, processes, and teams.</div>
-              </li>
-              <li>
-                <span class="deliverables-check" aria-hidden="true">✓</span>
-                <div data-i18n-html="aca_li2_html"><strong>ROI-Prioritized Roadmap:</strong> clear sequencing of which bottleneck unlocks cash flow first — eliminating premature capital expenditure.</div>
-              </li>
-              <li>
-                <span class="deliverables-check" aria-hidden="true">✓</span>
-                <div data-i18n-html="aca_li3_html"><strong>Fixed-Scope Pilot Blueprint:</strong> low-risk, high-impact technical architecture with zero lock-in obligation.</div>
-              </li>
-            </ul>
-
-            <button type="button" class="btn btn--primary" data-prefill-topic="Diagnóstico ACATECH" data-i18n="aca_cta">
-              Request ACATECH Assessment Scope
-            </button>
+        <article class="si-feature-sheet">
+          <div class="si-feature-sheet__media si-feature-sheet__media--4x3">
+            <img
+              src="../assets/images/iso-ai-simulator.png"
+              alt="Escultura minimalista em vidro fosco e curva espectral de otimização matemática representando camadas de simulação digital e IA"
+              loading="lazy"
+            />
+            <span class="si-media-tag" data-i18n="s2_tag">MOTOR ESTOCÁSTICO · CENÁRIOS WHAT-IF</span>
           </div>
 
-          <figure class="editorial-figure reveal-item">
+          <div class="si-feature-sheet__body">
+            <span class="si-feature-sheet__kicker si-feature-sheet__kicker--amber" data-i18n="s2_ck">Otimização Baseada em Dados Reais</span>
+            <h3 class="si-feature-sheet__title" data-i18n="s2_ct">Decisões testadas em milhares de iterações antes de ir ao chão de fábrica ou ao mercado.</h3>
+            <p class="si-feature-sheet__desc" data-i18n-html="s2_cd_html">
+              Em vez de depender de planilhas estáticas ou tentativa e erro dispendiosa, estruturamos <strong>simuladores digitais conectados às restrições reais</strong> de capacidade, estoque, turnos, preços e demanda — permitindo que a diretoria compare cenários com margem de confiança clara.
+            </p>
+            <ul class="si-bullet-list">
+              <li data-i18n-html="s2_b1_html"><strong>Fronteira de Pareto em tempo real:</strong> equilíbrio simultâneo entre throughput, prazo de entrega, energia e custo unitário.</li>
+              <li data-i18n-html="s2_b2_html"><strong>Gêmeo digital conectado ao ERP e IoT:</strong> o simulador aprende continuamente com telemetria real e histórico de operação.</li>
+              <li data-i18n-html="s2_b3_html"><strong>Interface limpa para executivos e engenheiros:</strong> ajuste premissas em segundos e exporte planos prontos para execução.</li>
+            </ul>
+            <div class="si-callout-row">
+              <span class="si-chip" data-i18n="s2_chip1">Monte Carlo</span>
+              <span class="si-chip" data-i18n="s2_chip2">Solvers de Restrições</span>
+              <span class="si-chip" data-i18n="s2_chip3">Previsão de Demanda</span>
+              <span class="si-chip" data-i18n="s2_chip4">Alocação de Recursos</span>
+            </div>
+          </div>
+        </article>
+
+        <div data-si-widget="optimization-simulator" data-surface="porcelain"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 03 — PORTFÓLIO & ECOSSISTEMA DE 11+ SOLUÇÕES COM LOGOMARCAS OFICIAIS
+         ===================================================================== -->
+    <section class="si-band si-band--porcelain" id="solucoes" aria-labelledby="solucoes-heading">
+      <div class="si-container">
+        <header class="si-sec-head">
+          <div class="si-sec-head__main">
+            <div class="si-index-tag">
+              <span class="si-index-tag__num">03</span>
+              <span class="si-dot si-dot--magenta" aria-hidden="true"></span>
+              <span data-i18n="s3_kicker">PORTFÓLIO VIVO · 11+ SOLUÇÕES PRÓPRIAS EM PRODUÇÃO</span>
+            </div>
+            <h2 class="si-sec-title" id="solucoes-heading" data-i18n="s3_title">
+              Prova concreta em código: 11 plataformas próprias com marca e operação ativa.
+            </h2>
+            <p class="si-sec-lead" data-i18n="s3_lead">
+              Nenhuma solução abaixo é revenda ou adaptação de prateleira. Cada plataforma foi projetada, codificada e colocada no ar pela SmartInovaT — demonstrando domínio real em IA generativa, simulação quantitativa, agentes autônomos, educação federada e sistemas web críticos.
+            </p>
+          </div>
+          <div class="si-sec-meta" data-i18n="s3_meta">11 LOGOMARCAS OFICIAIS · MULTIDOMÍNIO</div>
+        </header>
+
+        <div data-si-widget="systems-matrix" data-surface="porcelain"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 04 — PIPELINE ESPECTRAL + IMAGENS TEMÁTICAS COM COMENTÁRIOS ATUALIZADOS
+         ===================================================================== -->
+    <section class="si-band si-band--alabaster" id="engenharia" aria-labelledby="engenharia-heading">
+      <div class="si-container si-stack">
+        <header class="si-sec-head" style="margin-bottom: 4px;">
+          <div class="si-sec-head__main">
+            <div class="si-index-tag">
+              <span class="si-index-tag__num">04</span>
+              <span class="si-dot si-dot--cyan" aria-hidden="true"></span>
+              <span data-i18n="s4_kicker">ENGENHARIA APLICADA · DO DADO FÍSICO AO SISTEMA EM PRODUÇÃO</span>
+            </div>
+            <h2 class="si-sec-title" id="engenharia-heading" data-i18n="s4_title">
+              Fluxo contínuo entre captura industrial, IA cognitiva e plataformas sob medida.
+            </h2>
+            <p class="si-sec-lead" data-i18n="s4_lead">
+              Da câmera de inspeção na bancada ao retrofitting de centros CNC e softwares SaaS multi-tenant: cada entrega fecha o ciclo completo de valor operacional.
+            </p>
+          </div>
+          <div class="si-sec-meta" data-i18n="s4_meta">4 ESTÁGIOS · PROVA DE CAMPO</div>
+        </header>
+
+        <div data-si-widget="spectral-pipeline" data-surface="porcelain"></div>
+
+        <div class="si-pedestal-sheet">
+          <div class="si-pedestal-visual">
+            <img
+              src="../assets/images/pedestal-flow-4stages.png"
+              alt="Quatro pedestais brancos minimalistas conectados por fita luminosa espectral representando dados, IA, simulação digital e software em produção"
+              loading="lazy"
+            />
+          </div>
+          <div class="si-pedestal-steps">
+            <div class="si-pedestal-step">
+              <span class="si-pedestal-step__num"><span class="si-dot si-dot--cyan"></span><span data-i18n="p1_num">01 · DADOS &amp; CAPTURA</span></span>
+              <h3 class="si-pedestal-step__title" data-i18n="p1_t">Diagnóstico &amp; Telemetria</h3>
+              <p class="si-pedestal-step__desc" data-i18n="p1_d">Mapeamento ACATECH, captura confiável em máquinas/ERPs e eliminação de pontos cegos operacionais.</p>
+            </div>
+            <div class="si-pedestal-step">
+              <span class="si-pedestal-step__num"><span class="si-dot si-dot--magenta"></span><span data-i18n="p2_num">02 · MODELOS DE IA</span></span>
+              <h3 class="si-pedestal-step__title" data-i18n="p2_t">Agentes &amp; Visão IA</h3>
+              <p class="si-pedestal-step__desc" data-i18n="p2_d">Modelos preditivos, inspeção computacional e agentes LLM com guardrails auditáveis ISO 42001.</p>
+            </div>
+            <div class="si-pedestal-step">
+              <span class="si-pedestal-step__num"><span class="si-dot si-dot--amber"></span><span data-i18n="p3_num">03 · SIMULADOR</span></span>
+              <h3 class="si-pedestal-step__title" data-i18n="p3_t">Otimização &amp; Piloto</h3>
+              <p class="si-pedestal-step__desc" data-i18n="p3_d">Simulação what-if e piloto controlado com KPIs verificáveis antes de expandir investimento.</p>
+            </div>
+            <div class="si-pedestal-step">
+              <span class="si-pedestal-step__num"><span class="si-dot si-dot--emerald"></span><span data-i18n="p4_num">04 · SISTEMA LIVE</span></span>
+              <h3 class="si-pedestal-step__title" data-i18n="p4_t">Software em Produção</h3>
+              <p class="si-pedestal-step__desc" data-i18n="p4_d">Plataforma web sob medida, painéis executivos e governança contínua pela ISO 56002.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial Card 1: Visão Computacional & Agentes Autônomos -->
+        <article class="si-feature-sheet">
+          <div class="si-feature-sheet__media si-feature-sheet__media--16x10">
+            <picture>
+              <source srcset="../assets/images/foto-inspecao-visao-computacional.webp" type="image/webp" />
+              <img
+                src="../assets/images/foto-inspecao-visao-computacional.jpg"
+                alt="Inspetora analisa no monitor imagem de peça usinada capturada por câmera industrial assistida por visão computacional e IA"
+                loading="lazy"
+              />
+            </picture>
+            <span class="si-media-tag" data-i18n="e1_tag">IA EM CAMPO · VISÃO &amp; AGENTES</span>
+          </div>
+          <div class="si-feature-sheet__body">
+            <span class="si-feature-sheet__kicker si-feature-sheet__kicker--magenta" data-i18n="e1_k">Inteligência Artificial Aplicada</span>
+            <h3 class="si-feature-sheet__title" data-i18n="e1_t">Visão Computacional, Manutenção Preditiva &amp; Agentes Autônomos em Campo</h3>
+            <p class="si-feature-sheet__desc" data-i18n-html="e1_d_html">
+              Quando a qualidade depende apenas de conferência visual sob fadiga ou de análise manual de relatórios dispersos, a perda passa despercebida. Implantamos <strong>modelos de visão computacional na linha</strong> e <strong>agentes cognitivos sobre a base corporativa</strong> para detectar desvios em segundos e acionar a correção certa.
+            </p>
+            <ul class="si-bullet-list">
+              <li data-i18n-html="e1_b1_html"><strong>Inspeção óptica automatizada:</strong> classificação em tempo real de peças, superfícies e desvios geométricos com rastreabilidade por lote.</li>
+              <li data-i18n-html="e1_b2_html"><strong>Antecipação de falhas e paradas:</strong> modelos preditivos sobre vibração, corrente, temperatura e histórico de ciclos CNC.</li>
+              <li data-i18n-html="e1_b3_html"><strong>Copilotos e agentes LLM/RAG corporativos:</strong> automação de triagem técnica, atendimento, documentação e apoio à decisão executiva.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Editorial Card 2: Sistemas Sob Medida & Gêmeo Digital -->
+        <article class="si-feature-sheet si-feature-sheet--reverse">
+          <div class="si-feature-sheet__media" style="background: transparent; border: none; box-shadow: none; overflow: visible;">
+            <div class="si-dual-media">
+              <div class="si-dual-media__card">
+                <img
+                  src="../assets/images/iso-custom-systems.png"
+                  alt="Módulos arquitetônicos flutuantes representando sistemas web sob medida e SaaS corporativos desenvolvidos pela SmartInovaT"
+                  loading="lazy"
+                />
+                <span class="si-dual-media__caption" data-i18n="e2_cap1">SISTEMAS WEB &amp; SAAS SOB MEDIDA</span>
+              </div>
+              <div class="si-dual-media__card si-dual-media__card--wide">
+                <img
+                  src="../assets/images/tema-gemeo-digital-ia-light.png"
+                  alt="Representação em estúdio claro de gêmeo digital e inteligência artificial conectando processo real a painéis de simulação"
+                  loading="lazy"
+                />
+                <span class="si-dual-media__caption" data-i18n="e2_cap2">GÊMEO DIGITAL &amp; SIMULAÇÃO</span>
+              </div>
+            </div>
+          </div>
+          <div class="si-feature-sheet__body">
+            <span class="si-feature-sheet__kicker" data-i18n="e2_k">Engenharia de Software Própria</span>
+            <h3 class="si-feature-sheet__title" data-i18n="e2_t">Sistemas Sob Medida, SaaS Críticos &amp; Simuladores Gêmeo Digital</h3>
+            <p class="si-feature-sheet__desc" data-i18n-html="e2_d_html">
+              Softwares genéricos de prateleira obrigam a empresa a moldar seu diferencial competitivo à ferramenta. Projetamos <strong>plataformas web sob medida</strong> que refletem a regra exata do seu negócio, integrando motores de simulação, painéis de baixa latência e segurança corporativa desde o dia um.
+            </p>
+            <ul class="si-bullet-list">
+              <li data-i18n-html="e2_b1_html"><strong>Arquitetura modular full-stack:</strong> aplicações rápidas, responsivas e escaláveis em nuvem ou ambiente dedicado com SLA &lt; 40ms.</li>
+              <li data-i18n-html="e2_b2_html"><strong>Autenticação federada &amp; multi-tenant:</strong> controle granular de perfis (Keycloak / SSO), trilhas de auditoria e isolamento seguro de dados.</li>
+              <li data-i18n-html="e2_b3_html"><strong>Propriedade e evolução contínua:</strong> código limpo e documentado pronto para incorporar novos agentes de IA e módulos de otimização.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Editorial Card 3: Conectividade Chão de Fábrica & Retrofitting CNC -->
+        <article class="si-feature-sheet">
+          <div class="si-feature-sheet__media si-feature-sheet__media--16x10">
+            <picture>
+              <source srcset="../assets/images/foto-fabrica-conectada-iot.webp" type="image/webp" />
+              <img
+                src="../assets/images/foto-fabrica-conectada-iot.jpg"
+                alt="Engenheira e operador conferem em tablet a telemetria em tempo real de centro de usinagem CNC conectado à rede IoT e ERP"
+                loading="lazy"
+              />
+            </picture>
+            <span class="si-media-tag" data-i18n="e3_tag">PONTE FÍSICO → CLOUD &amp; ERP</span>
+          </div>
+          <div class="si-feature-sheet__body">
+            <span class="si-feature-sheet__kicker si-feature-sheet__kicker--amber" data-i18n="e3_k">Base Industrial · ~11 Anos em IoT &amp; Retrofitting</span>
+            <h3 class="si-feature-sheet__title" data-i18n="e3_t">Conectividade Chão de Fábrica, Retrofitting CNC &amp; Integração Direta ao ERP</h3>
+            <p class="si-feature-sheet__desc" data-i18n-html="e3_d_html">
+              Não é necessário substituir um parque fabril produtivo para ter dados em tempo real. Com experiência prática em <strong>retrofitting de centros de usinagem CNC, redes LPWAN e comunicação M2M</strong>, extraímos sinais de máquinas novas ou legadas e alimentamos diretamente ERPs, simuladores e painéis de IA.
+            </p>
+            <ul class="si-bullet-list">
+              <li data-i18n-html="e3_b1_html"><strong>Sensores não invasivos &amp; telemetria wireless:</strong> captura contínua de disponibilidade, paradas, ciclos e consumo sem paralisar a linha.</li>
+              <li data-i18n-html="e3_b2_html"><strong>Eliminação do apontamento em papel:</strong> o dado nasce estruturado na máquina e sincroniza automaticamente com ordens do ERP.</li>
+              <li data-i18n-html="e3_b3_html"><strong>Combustível real para IA e otimização:</strong> séries históricas confiáveis que habilitam manutenção preditiva e gêmeos digitais de precisão.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 05 — DIAGNÓSTICO DE DORES & ARQUITETURA PONTA A PONTA
+         ===================================================================== -->
+    <section class="si-band si-band--porcelain" id="arquitetura" aria-labelledby="arquitetura-heading">
+      <div class="si-container si-stack">
+        <header class="si-sec-head" style="margin-bottom: 4px;">
+          <div class="si-sec-head__main">
+            <div class="si-index-tag">
+              <span class="si-index-tag__num">05</span>
+              <span class="si-dot si-dot--magenta" aria-hidden="true"></span>
+              <span data-i18n="s5_kicker">DIAGNÓSTICO POR DESAFIO &amp; ARQUITETURA DE CAMADAS</span>
+            </div>
+            <h2 class="si-sec-title" id="arquitetura-heading" data-i18n="s5_title">
+              Comece pela dor operacional e inspecione a arquitetura completa.
+            </h2>
+            <p class="si-sec-lead" data-i18n="s5_lead">
+              Mapeie o sintoma atual da operação diretamente ao motor de IA, simulador ou sistema recomendado e visualize como cada camada tecnológica se integra ponta a ponta.
+            </p>
+          </div>
+          <div class="si-sec-meta" data-i18n="s5_meta">INFOGRÁFICOS INTERATIVOS · 6 CENÁRIOS</div>
+        </header>
+
+        <div data-si-widget="pain-diagnostic" data-surface="porcelain"></div>
+        <div data-si-widget="architecture-stack" data-surface="porcelain"></div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 06 — MATURIDADE ACATECH & GOVERNANÇA ISO 42001 / 56002
+         ===================================================================== -->
+    <section class="si-band si-band--alabaster" id="governanca" aria-labelledby="governanca-heading">
+      <div class="si-container si-stack">
+        <header class="si-sec-head" style="margin-bottom: 4px;">
+          <div class="si-sec-head__main">
+            <div class="si-index-tag">
+              <span class="si-index-tag__num">06</span>
+              <span class="si-dot si-dot--amber" aria-hidden="true"></span>
+              <span data-i18n="s6_kicker">MATURIDADE ACATECH &amp; GOVERNANÇA EXECUTIVA ISO</span>
+            </div>
+            <h2 class="si-sec-title" id="governanca-heading" data-i18n="s6_title">
+              Roadmap alemão ACATECH + governança auditável ISO 42001 &amp; ISO 56002.
+            </h2>
+            <p class="si-sec-lead" data-i18n="s6_lead">
+              Inovação e Inteligência Artificial sem método viram experimentos isolados ou risco corporativo. Estruturamos maturidade, priorização por ROI e uso responsável de IA para a alta gestão.
+            </p>
+          </div>
+          <div class="si-sec-meta" data-i18n="s6_meta">ISO 42001 · ISO 56002 · ACATECH</div>
+        </header>
+
+        <article class="si-feature-sheet">
+          <div class="si-feature-sheet__media si-feature-sheet__media--16x10">
             <picture>
               <source srcset="../assets/images/foto-gestao-maturidade-digital.webp" type="image/webp" />
               <img
                 src="../assets/images/foto-gestao-maturidade-digital.jpg"
-                alt="A director, an engineer and a manager review the digital maturity staircase of the operation on a wall dashboard next to the shop floor"
-                data-i18n-alt="aca_img_alt"
-                class="editorial-figure__img"
+                alt="Diretora, engenheiro e gestor revisam painel digital de maturidade ACATECH ao lado do chão de fábrica"
                 loading="lazy"
-                decoding="async"
-                width="1376"
-                height="768"
               />
             </picture>
-            <figcaption class="editorial-figure__caption">
-              <span data-i18n-html="aca_fig_html"><strong>SmartInovaT Backbone:</strong> 1. Assessment → 2. Connectivity → 3. Intelligence → 4. Governance</span>
-              <span class="norm-chip">ACATECH Index</span>
-            </figcaption>
-          </figure>
-        </div>
-
-        <div id="infographic-axes-acatech" class="peer-module-slot"></div>
-      </div>
-    </section>
-
-    <div class="section-divider" aria-hidden="true"></div>
-
-    <!-- 5B. BLOCK B — SHOP-FLOOR CONNECTIVITY + COMPUTER VISION & PREDICTIVE AI -->
-    <section class="section" id="conectividade-ia" aria-labelledby="conectividade-heading">
-      <div class="container">
-        <header class="section-header reveal-item">
-          <div class="eyebrow">
-            <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span data-i18n="conn_eyebrow">BOTH ENDS ENGINEERED BY THE SAME TEAM</span>
+            <span class="si-media-tag" data-i18n="s6_tag">DIAGNÓSTICO DE PRONTIDÃO PARA IA</span>
           </div>
-          <h2 class="section-title" id="conectividade-heading" data-i18n-html="conn_title_html">
-            Shop-Floor Connectivity &amp; <span class="text-spectrum">Applied Intelligence</span>
-          </h2>
-          <p class="section-lead" data-i18n="conn_lead">
-            While traditional integrators stop at electrical PLC signals and digital consultancies wait for clean spreadsheets, SmartInovaT engineers both the physical machine bridge and the AI layer that turns telemetry into operational predictability.
-          </p>
-        </header>
-
-        <div class="dual-solutions-grid">
-          <article class="solution-showcase-card reveal-item">
-            <div class="solution-showcase-card__media">
-              <picture>
-                <source srcset="../assets/images/foto-fabrica-conectada-iot.webp" type="image/webp" />
-                <img
-                  src="../assets/images/foto-fabrica-conectada-iot.jpg"
-                  alt="An engineer and a machine operator check on a tablet the live data from a connected CNC machining center on the shop floor"
-                  data-i18n-alt="conn_img1_alt"
-                  loading="lazy"
-                  decoding="async"
-                  width="1376"
-                  height="768"
-                />
-              </picture>
-              <span class="solution-showcase-card__badge" data-i18n="conn_card1_badge">AXIS 02 • PHYSICAL → DIGITAL</span>
-            </div>
-            <div class="solution-showcase-card__body">
-              <h3 class="solution-showcase-card__title" data-i18n="conn_card1_title">
-                IoT, M2M, LPWAN, CNC Retrofitting &amp; Direct ERP Integration
-              </h3>
-              <p class="solution-showcase-card__desc" data-i18n="conn_card1_desc">
-                Production data must never die inside machine controllers or rely on end-of-shift paper logs. Backed by nearly 11 years of wireless machine monitoring and hands-on CNC machining center retrofitting, we connect new and legacy shop floors directly to cloud pipelines and your ERP.
-              </p>
-              <ul class="solution-specs">
-                <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="conn_s1">Machine-tool &amp; CNC retrofitting</span></li>
-                <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="conn_s2">Real-time wireless machine telemetry</span></li>
-                <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="conn_s3">Long-range industrial LPWAN networks</span></li>
-                <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="conn_s4">M2M remote diagnostics &amp; assistance</span></li>
-                <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="conn_s5">Direct Machine–Sensor–ERP bridge</span></li>
-                <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="conn_s6">Real-time logistics &amp; cloud historians</span></li>
-              </ul>
-              <div class="solution-showcase-card__footer">
-                <span class="diff-card__tag" data-i18n="conn_card1_foot">Foundation: ~11 yrs IoT/M2M + Industrial ERP Rollouts</span>
-                <button type="button" class="btn btn--ghost btn--sm" data-prefill-topic="Conexão Máquina/ERP/IoT" data-i18n="conn_card1_cta">
-                  Evaluate Connectivity →
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <article class="solution-showcase-card solution-showcase-card--vision reveal-item">
-            <div class="solution-showcase-card__media">
-              <picture>
-                <source srcset="../assets/images/foto-inspecao-visao-computacional.webp" type="image/webp" />
-                <img
-                  src="../assets/images/foto-inspecao-visao-computacional.jpg"
-                  alt="A quality inspector reviews on a monitor the image of a machined part captured by an industrial camera at the bench"
-                  data-i18n-alt="conn_img2_alt"
-                  loading="lazy"
-                  decoding="async"
-                  width="1376"
-                  height="768"
-                />
-              </picture>
-              <span class="solution-showcase-card__badge" data-i18n="conn_card2_badge">AXIS 03 • DATA → DECISION &amp; ACTION</span>
-            </div>
-            <div class="solution-showcase-card__body">
-              <h3 class="solution-showcase-card__title" data-i18n="conn_card2_title">
-                Computer Vision, Predictive Maintenance &amp; AI Automation
-              </h3>
-              <p class="solution-showcase-card__desc" data-i18n="conn_card2_desc">
-                Once reliable data flows, we deploy AI engineering capabilities targeting measurable losses: automated optical quality inspection where human visual fatigue drives scrap, predictive models over historical telemetry to anticipate unplanned stops, and intelligent agents for repetitive workflows.
-              </p>
-              <ul class="solution-specs">
-                <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="vis_s1">Optical inspection &amp; line quality control</span></li>
-                <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="vis_s2">Predictive maintenance on telemetry series</span></li>
-                <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="vis_s3">Production forecasting &amp; executive KPIs</span></li>
-                <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="vis_s4">Shop-floor &amp; back-office AI automation</span></li>
-                <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="vis_s5">24/7 conversational AI sales &amp; support</span></li>
-                <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="vis_s6">Generative video, voice &amp; training studios</span></li>
-              </ul>
-              <div class="solution-showcase-card__footer">
-                <span class="diff-card__tag" data-i18n="conn_card2_foot">Engineering Capability + Proprietary Software</span>
-                <button type="button" class="btn btn--ghost btn--sm" data-prefill-topic="IA Aplicada/Automação" data-i18n="conn_card2_cta">
-                  Discuss AI Deployment →
-                </button>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <div class="section-divider" aria-hidden="true"></div>
-
-    <!-- 5C. BLOCK C — INTERACTIVE PAIN-TO-SOLUTION CATALOG -->
-    <section class="section section--alt" id="catalogo-dores" aria-labelledby="dores-heading">
-      <div class="container">
-        <header class="section-header reveal-item">
-          <div class="eyebrow">
-            <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span data-i18n="pain_eyebrow">PROBLEM-FIRST NAVIGATION • START FROM YOUR OPERATIONAL REALITY</span>
-          </div>
-          <h2 class="section-title" id="dores-heading" data-i18n-html="pain_title_html">
-            Solutions by Need: <span class="text-metallic">From Operational Pain to Architecture</span>
-          </h2>
-          <p class="section-lead" data-i18n="pain_lead">
-            You don’t need to pick a protocol or AI acronym upfront — simply identify where your operation loses uptime, margin, or control today. Select the scenario closest to yours to inspect the technical route and live portfolio proof.
-          </p>
-        </header>
-
-        <div id="infographic-pain-diagnostic" class="peer-module-slot"></div>
-      </div>
-    </section>
-
-    <div class="section-divider" aria-hidden="true"></div>
-
-    <!-- 5D. BLOCK D — END-TO-END 6-LAYER TECHNOLOGY STACK -->
-    <section class="section" id="arquitetura" aria-labelledby="arquitetura-heading">
-      <div class="container">
-        <header class="section-header reveal-item">
-          <div class="eyebrow">
-            <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span data-i18n="arch_eyebrow">TECHNOLOGY STACK VERIFIED IN THE FIELD AND IN PRODUCTION CODE</span>
-          </div>
-          <h2 class="section-title" id="arquitetura-heading" data-i18n-html="arch_title_html">
-            End-to-End <span class="text-spectrum">Technology Architecture</span>
-          </h2>
-          <p class="section-lead" data-i18n="arch_lead">
-            Transparent blueprint across all 6 technology layers operated by SmartInovaT — bridging shop-floor sensors and CNC retrofitting with React/Next.js, Keycloak federated identity, isolated containers, and international ISO standards.
-          </p>
-        </header>
-
-        <div id="infographic-architecture-stack" class="peer-module-slot"></div>
-      </div>
-    </section>
-
-    <div class="section-divider" aria-hidden="true"></div>
-
-    <!-- 5E. BLOCK E — ISO 56002 & ISO 42001 GOVERNANCE + BESPOKE SOLUTIONS -->
-    <section class="section section--alt" id="governanca" aria-labelledby="governanca-heading">
-      <div class="container">
-        <header class="section-header reveal-item">
-          <div class="eyebrow">
-            <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span data-i18n="gov_eyebrow">EXECUTIVE ASSURANCE • CONTINUOUS INNOVATION &amp; RESPONSIBLE AI</span>
-          </div>
-          <h2 class="section-title" id="governanca-heading" data-i18n-html="gov_title_html">
-            <span class="text-metallic">ISO 56002 &amp; ISO 42001</span> Governance &amp; Engagement Models
-          </h2>
-          <p class="section-lead" data-i18n="gov_lead">
-            Technology without governance creates reliance on isolated “hero” individuals or exposes the company to shadow-AI risk. ISO 56002 provides the guidance for an innovation management system; ISO/IEC 42001 sets the requirements for an Artificial Intelligence management system — the basis for governing and using AI responsibly. With both as reference, we institutionalize innovation and AI traceability while offering 5 clear engagement formats — from standalone assessments to custom software.
-          </p>
-        </header>
-
-        <div id="infographic-governance-formats" class="peer-module-slot"></div>
-
-        <div class="bespoke-banner reveal-item">
-          <div class="bespoke-banner__content">
-            <div class="eyebrow">
-              <span class="eyebrow__dot" aria-hidden="true"></span>
-              <span data-i18n="bespoke_eyebrow">BESPOKE ENGINEERING &amp; CUSTOM SOFTWARE</span>
-            </div>
-            <h3 class="bespoke-banner__title" data-i18n-html="bespoke_title_html">
-              Don’t see your exact case listed? <span class="text-spectrum">Bring the problem — you don’t need to bring the solution.</span>
-            </h3>
-            <p class="bespoke-banner__text" data-i18n-html="bespoke_text_html">
-              Every single one of the eleven applications we operate was born from a real-world need that off-the-shelf software could not solve. None is a third-party adaptation: all were architected, coded, and deployed into production by SmartInovaT across unrelated industries — manufacturing, productivity, healthcare, education, music, financial markets, and customer operations. If your challenge involves <strong>data, process, or decisions</strong>, it belongs in this conversation.
+          <div class="si-feature-sheet__body">
+            <span class="si-feature-sheet__kicker" data-i18n="s6_ck">Método Alemão Aplicado em Campo</span>
+            <h3 class="si-feature-sheet__title" data-i18n="s6_ct">Antes de comprar licenças ou sensores: clareza exata de onde o retorno está.</h3>
+            <p class="si-feature-sheet__desc" data-i18n-html="s6_cd_html">
+              Aplicamos o <strong>ACATECH Industrie 4.0 Maturity Index</strong> adaptado à era de agentes de IA e simuladores digitais — auditando dados, sistemas, cultura e processos em um escopo fechado que entrega um roadmap sequenciado por retorno financeiro.
             </p>
+            <ul class="si-bullet-list">
+              <li data-i18n-html="s6_b1_html"><strong>Fotografia objetiva dos 6 estágios:</strong> da computadorização básica até capacidade preditiva e simulação autônoma.</li>
+              <li data-i18n-html="s6_b2_html"><strong>Priorização orientada a ROI:</strong> identifica qual gargalo destrava caixa primeiro com piloto de baixo risco.</li>
+              <li data-i18n-html="s6_b3_html"><strong>Base pronta para governança ISO:</strong> conecta diretrizes de inovação contínua (ISO 56002) à gestão responsável de IA (ISO 42001).</li>
+            </ul>
+          </div>
+        </article>
+
+        <div data-si-widget="acatech-maturity" data-surface="porcelain"></div>
+        <div data-si-widget="governance-formats" data-surface="porcelain"></div>
+
+        <div class="si-bespoke-grid">
+          <article class="si-feature-sheet si-feature-sheet--compact">
+            <div class="si-feature-sheet__body">
+              <span class="si-feature-sheet__kicker si-feature-sheet__kicker--magenta" data-i18n="cons_k">Imersão Sênior Antes do Código</span>
+              <h3 class="si-feature-sheet__title" data-i18n="cons_t">Traga o problema — não precisa trazer a solução pronta.</h3>
+              <p class="si-feature-sheet__desc" data-i18n="cons_d">
+                Todas as nossas 11 plataformas nasceram de desafios concretos sem resposta adequada em prateleira. Antes de escrever a primeira linha de código, mergulhamos na sua operação para desenhar o simulador, o fluxo de IA ou o sistema exato que resolve o gargalo.
+              </p>
+              <div style="margin-top: 6px;">
+                <a href="#contato" class="si-btn si-btn--primary si-btn--sm" data-i18n="cons_cta">Conversar Sobre Seu Desafio →</a>
+              </div>
+            </div>
+            <div class="si-feature-sheet__media si-feature-sheet__media--4x3">
+              <picture>
+                <source srcset="../assets/images/foto-conversa-problema.webp" type="image/webp" />
+                <img
+                  src="../assets/images/foto-conversa-problema.jpg"
+                  alt="Gestor apresenta desafio operacional em quadro de vidro enquanto engenheira consultora escuta e estrutura a solução com a fábrica ao fundo"
+                  loading="lazy"
+                />
+              </picture>
+              <span class="si-media-tag" data-i18n="cons_tag">ENGENHARIA SOB CONSULTA</span>
+            </div>
+          </article>
+
+          <aside class="si-emblem-card" aria-label="SmartInovaT">
+            <div class="si-emblem-card__logo-wrap">
+              <img src="../assets/images/logo-smartinovat.jpg" alt="Logotipo oficial SmartInovaT com fitas espectrais em ciano, âmbar e magenta" loading="lazy" />
+            </div>
             <div>
-              <button type="button" class="btn btn--primary" data-prefill-topic="Desenvolvimento Sob Medida" data-i18n="bespoke_cta">
-                Discuss a Custom Engineering Challenge
-              </button>
+              <h3 class="si-emblem-card__title" data-i18n="emb_t">Engenharia de Nova Geração</h3>
+              <p class="si-emblem-card__text" data-i18n="emb_d">
+                +30 anos de chão de fábrica, plantas de 850–1.500 t/mês e projetos alemães agora traduzidos em IA aplicada, simuladores e sistemas próprios em produção.
+              </p>
             </div>
-          </div>
-          <div class="bespoke-banner__art">
-            <picture>
-              <source srcset="../assets/images/foto-conversa-problema.webp" type="image/webp" />
-              <img
-                src="../assets/images/foto-conversa-problema.jpg"
-                alt="A plant manager explains an operational problem on a glass board while a consulting engineer listens and takes notes, with the shop floor in the background"
-                data-i18n-alt="bespoke_img_alt"
-                loading="lazy"
-                decoding="async"
-                width="1200"
-                height="1200"
-              />
-            </picture>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="section-divider" aria-hidden="true"></div>
-
-    <!-- 6. EXECUTIVE CONTACT DESK + POMERODE - SC INDUSTRIAL HUB MAP -->
-    <section class="section" id="contato" aria-labelledby="contato-heading">
-      <div class="container">
-        <header class="section-header reveal-item">
-          <div class="eyebrow">
-            <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span data-i18n="contact_eyebrow">DIRECT EXECUTIVE CHANNEL • ZERO SALES GATEKEEPING</span>
-          </div>
-          <h2 class="section-title" id="contato-heading" data-i18n-html="contact_title_html">
-            Start a Conversation Around <span class="text-spectrum">Your Challenge</span>
-          </h2>
-          <p class="section-lead" data-i18n="contact_lead">
-            Select your primary priority and briefly describe your operational context below for direct routing to SmartInovaT’s engineering leadership.
-          </p>
-        </header>
-
-        <div class="contact-grid">
-          <div class="contact-card reveal-item" id="contact-card">
-            <h3 class="contact-card__title" data-i18n="contact_card_title">Executive Contact Desk</h3>
-            <p class="contact-card__subtitle" data-i18n="contact_card_sub">
-              Send your operational or strategic challenge directly to SmartInovaT’s technical leadership.
-            </p>
-
-            <div class="corporate-email-box">
-              <div class="corporate-email-box__info">
-                <span class="corporate-email-box__label" data-i18n="contact_channel_label">Verified Direct Routing</span>
-                <span class="corporate-email-box__status" data-i18n="contact_channel_status">Confidential delivery to Engineering Leadership • Priority response</span>
-              </div>
-              <span class="norm-chip" data-i18n="contact_channel_chip">Direct Dispatch</span>
-            </div>
-
-            <form class="contact-form" id="smart-contact-form" novalidate>
-              <input type="text" name="_honey" id="contact-honey" class="sr-only" tabindex="-1" autocomplete="off" />
-
-              <div class="form-row-2">
-                <div class="form-field">
-                  <label class="form-label" for="contact-company"><span data-i18n="form_name_label">Name &amp; Company / Sector</span> <span>*</span></label>
-                  <input type="text" class="form-control" id="contact-company" name="company" required placeholder="Your name &amp; company (e.g., Automotive, Textile, SaaS...)" data-i18n-placeholder="form_name_ph" autocomplete="organization" />
-                </div>
-                <div class="form-field">
-                  <label class="form-label" for="contact-return"><span data-i18n="form_return_label">Business Email or Phone</span> <span>*</span></label>
-                  <input type="text" class="form-control" id="contact-return" name="returnContact" required placeholder="you@company.com or +1 / +49 / +55..." data-i18n-placeholder="form_return_ph" />
-                </div>
-              </div>
-
-              <div class="form-field">
-                <label class="form-label" for="contact-topic" data-i18n="form_topic_label">Primary Challenge / Axis</label>
-                <select class="form-control" id="contact-topic" name="topic">
-                  <option value="Diagnóstico ACATECH" data-i18n="opt_acatech">ACATECH Assessment (Industry 4.0 Maturity &amp; ROI Roadmap)</option>
-                  <option value="Conexão Máquina/ERP/IoT" data-i18n="opt_conn">Machine / ERP / IoT, M2M Connectivity &amp; Retrofitting</option>
-                  <option value="IA Aplicada/Automação" data-i18n="opt_ai">Applied AI, Computer Vision &amp; Process Automation</option>
-                  <option value="Governança ISO 56002/42001" data-i18n="opt_gov">Executive Governance (ISO 56002 / ISO 42001) &amp; Training</option>
-                  <option value="Desenvolvimento Sob Medida" data-i18n="opt_custom">Custom Web / AI Application Engineering</option>
-                </select>
-                <div class="topic-quick-pills">
-                  <button type="button" class="topic-pill is-active" data-topic-select="Diagnóstico ACATECH" data-i18n="pill_acatech">ACATECH Assessment</button>
-                  <button type="button" class="topic-pill" data-topic-select="Conexão Máquina/ERP/IoT" data-i18n="pill_conn">Machine + ERP / IoT</button>
-                  <button type="button" class="topic-pill" data-topic-select="IA Aplicada/Automação" data-i18n="pill_ai">Applied AI &amp; Vision</button>
-                  <button type="button" class="topic-pill" data-topic-select="Governança ISO 56002/42001" data-i18n="pill_gov">ISO 56002 / 42001</button>
-                  <button type="button" class="topic-pill" data-topic-select="Desenvolvimento Sob Medida" data-i18n="pill_custom">Custom Build</button>
-                </div>
-              </div>
-
-              <div class="form-field">
-                <label class="form-label" for="contact-message"><span data-i18n="form_msg_label">What problem do you want to solve?</span> <span>*</span></label>
-                <textarea
-                  class="form-control"
-                  id="contact-message"
-                  name="message"
-                  required
-                  placeholder="Briefly describe your operational context (e.g., untracked machine downtime, ERP disconnected from shop floor, ACATECH roadmap, or custom AI software)..."
-                  data-i18n-placeholder="form_msg_ph"
-                ></textarea>
-              </div>
-
-              <div class="contact-actions">
-                <button type="submit" class="btn btn--primary btn--full" id="send-email-btn">
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
-                  <span id="send-email-btn-label" data-i18n="form_submit_btn">Send Message to Engineering</span>
-                </button>
-              </div>
-
-              <div class="contact-feedback" id="contact-feedback" role="status" aria-live="polite">
-                <span id="contact-feedback-text"></span>
-              </div>
-            </form>
-          </div>
-
-          <!-- Location Card — Pomerode - Santa Catarina -->
-          <aside class="location-card reveal-item" aria-labelledby="pomerode-heading">
-            <div class="location-badge">
-              <span class="map-pin-dot" aria-hidden="true"></span>
-              <span data-i18n="loc_badge">Base &amp; Presence in Southern Brazil’s Industrial Belt</span>
-            </div>
-
-            <h3 class="location-card__title" id="pomerode-heading" data-i18n="loc_title">Pomerode — Santa Catarina, Brazil</h3>
-            <p class="location-card__region" data-i18n="loc_region">Industrial Heart of the European Valley (SC) • Nationwide &amp; Global Delivery</p>
-            <p class="location-card__desc" data-i18n-html="loc_desc_html">
-              Strategically based in <strong>Pomerode — Santa Catarina</strong>, renowned across Brazil for German-rooted precision metalworking, machinery, textiles, polymers, and industrial automation in the European Valley. We support industrial plants and enterprise teams both on-site and remotely across Brazil, the Americas, and Europe.
-            </p>
-
-            <div class="map-frame-wrap" id="pomerode-map-wrap">
-              <iframe
-                class="map-iframe"
-                title="Interactive map showing SmartInovaT base in Pomerode — Santa Catarina, Brazil"
-                src="https://www.openstreetmap.org/export/embed.html?bbox=-49.2220%2C-26.7740%2C-49.1310%2C-26.7070&amp;layer=mapnik&amp;marker=-26.7406%2C-49.1764"
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-              ></iframe>
-              <div class="map-overlay-bar">
-                <span class="map-coords">
-                  <span class="map-pin-dot" aria-hidden="true"></span>
-                  <span>Pomerode, SC • 26°44'S 49°10'W</span>
-                </span>
-                <div class="map-actions">
-                  <button type="button" class="map-btn-mini" id="map-theme-toggle" data-i18n="map_contrast_btn">
-                    Map Contrast
-                  </button>
-                  <a
-                    href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Presidente+Costa+e+Silva%2C+203%2C+Testo+Rega%2C+Pomerode+-+SC%2C+Brasil"
-                    target="_blank"
-                    rel="noopener"
-                    class="map-btn-mini"
-                    data-i18n="map_open_gmaps"
-                  >
-                    Open in Google Maps ↗
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <div class="location-meta-grid">
-              <div class="location-meta-item">
-                <span class="location-meta-item__k" data-i18n="loc_m1_k">Address</span>
-                <span class="location-meta-item__v" data-i18n="loc_m1_v">R. Presidente Costa e Silva, 203 — Testo Rega</span>
-              </div>
-              <div class="location-meta-item">
-                <span class="location-meta-item__k" data-i18n="loc_m2_k">Direct Messaging</span>
-                <a href="https://wa.me/5585987875886" target="_blank" rel="noopener" class="location-meta-item__v">+55 85 98787 5886 ↗</a>
-              </div>
-              <div class="location-meta-item">
-                <span class="location-meta-item__k" data-i18n="loc_m3_k">Corporate Desk</span>
-                <a href="#smart-contact-form" class="location-meta-item__v" data-i18n="loc_m3_v">Executive Contact Form ↑</a>
-              </div>
-              <div class="location-meta-item">
-                <span class="location-meta-item__k" data-i18n="loc_m4_k">Operating Reach</span>
-                <span class="location-meta-item__v" data-i18n="loc_m4_v">Brazil, Americas &amp; Europe</span>
-              </div>
+            <div class="si-emblem-pills">
+              <span class="si-emblem-pill">ACATECH</span>
+              <span class="si-emblem-pill">ISO 42001</span>
+              <span class="si-emblem-pill">ISO 56002</span>
+              <span class="si-emblem-pill">Pomerode · SC</span>
             </div>
           </aside>
         </div>
       </div>
     </section>
 
-    <div class="section-divider" aria-hidden="true"></div>
+    <!-- =====================================================================
+         SEÇÃO 07 — DIAGNÓSTICO EXECUTIVO & SEDE POMERODE — SC
+         ===================================================================== -->
+    <section class="si-band si-band--porcelain" id="contato" aria-labelledby="contato-heading">
+      <div class="si-container">
+        <div class="si-cta-sheet">
+          <div>
+            <div class="si-index-tag">
+              <span class="si-index-tag__num">07</span>
+              <span class="si-dot si-dot--cyan" aria-hidden="true"></span>
+              <span data-i18n="s7_kicker">DIAGNÓSTICO EXECUTIVO DIRETO</span>
+            </div>
+            <h2 class="si-cta-title" id="contato-heading" data-i18n="s7_title">
+              Converse diretamente com quem arquiteta e coloca em produção.
+            </h2>
+            <p class="si-cta-lead" data-i18n="s7_lead">
+              Compartilhe o gargalo operacional que deseja simular, a aplicação de IA que precisa sair do papel ou o sistema sob medida que sua empresa demanda. Retornamos com clareza técnica e primeiro passo objetivo.
+            </p>
 
-    <!-- 7. EXECUTIVE FAQ -->
-    <section class="section section--alt" id="faq" aria-labelledby="faq-heading">
-      <div class="container">
-        <header class="section-header section-header--center reveal-item">
-          <div class="eyebrow">
-            <span class="eyebrow__dot" aria-hidden="true"></span>
-            <span data-i18n="faq_eyebrow">STRAIGHT ANSWERS FOR INDUSTRIAL &amp; C-LEVEL LEADERS</span>
+            <div class="si-hq-grid">
+              <div>
+                <span class="si-hq-item__k" data-i18n="hq1_k">Sede de Engenharia</span>
+                <span class="si-hq-item__v" data-i18n="hq1_v">Pomerode — SC · Vale Europeu</span>
+              </div>
+              <div>
+                <span class="si-hq-item__k" data-i18n="hq2_k">WhatsApp Executivo</span>
+                <a href="https://wa.me/5585987875886" target="_blank" rel="noopener" class="si-hq-item__v">+55 85 98787 5886 ↗</a>
+              </div>
+              <div>
+                <span class="si-hq-item__k" data-i18n="hq3_k">Endereço</span>
+                <span class="si-hq-item__v" data-i18n="hq3_v">R. Pres. Costa e Silva, 203 — Testo Rega</span>
+              </div>
+              <div>
+                <span class="si-hq-item__k" data-i18n="hq4_k">Alcance de Atuação</span>
+                <span class="si-hq-item__v" data-i18n="hq4_v">Brasil · América Latina · EUA &amp; Europa</span>
+              </div>
+            </div>
           </div>
-          <h2 class="section-title" id="faq-heading" data-i18n-html="faq_title_html">
-            Executive <span class="text-metallic">Frequently Asked Questions</span>
-          </h2>
-          <p class="section-lead" data-i18n="faq_lead">
-            How we structure maturity diagnostics, legacy shop-floor connectivity, ISO AI governance, and custom software delivery.
-          </p>
-        </header>
 
-        <div class="faq-list reveal-item">
-          <details class="faq-item" open>
-            <summary class="faq-question">
-              <h3 class="faq-question__heading" data-i18n="faq1_q">Where should a manufacturer start when machines are not connected and operational KPIs are unreliable?</h3>
-              <span class="faq-chevron" aria-hidden="true">▾</span>
-            </summary>
-            <div class="faq-answer" data-i18n-html="faq1_a_html">
-              Start with our fixed-scope <a href="#eixos-acatech">ACATECH Digital Maturity Assessment</a>. Instead of buying isolated sensors or AI licenses in the dark, we audit all 6 Industry 4.0 stages in the field, map where operational data dies today, and deliver an <strong>ROI-prioritized roadmap</strong> paired with a low-risk pilot blueprint.
+          <form class="si-form" id="si-diagnostic-form" novalidate>
+            <input type="text" name="_honey" id="si-honey" class="si-sr-only" tabindex="-1" autocomplete="off" />
+            <div class="si-field">
+              <label data-i18n="form_lbl_topic">Frente Prioritária</label>
+              <div class="si-topic-chips" role="group">
+                <button type="button" class="si-topic-chip is-active" data-i18n="topic_1">IA &amp; Agentes</button>
+                <button type="button" class="si-topic-chip" data-i18n="topic_2">Simulador &amp; Otimização</button>
+                <button type="button" class="si-topic-chip" data-i18n="topic_3">Sistema Sob Medida</button>
+                <button type="button" class="si-topic-chip" data-i18n="topic_4">Diagnóstico ACATECH</button>
+                <button type="button" class="si-topic-chip" data-i18n="topic_5">IoT / CNC → ERP</button>
+              </div>
             </div>
-          </details>
 
-          <details class="faq-item">
-            <summary class="faq-question">
-              <h3 class="faq-question__heading" data-i18n="faq2_q">Can legacy CNC machining centers and industrial equipment be connected to our ERP without replacing heavy machinery?</h3>
-              <span class="faq-chevron" aria-hidden="true">▾</span>
-            </summary>
-            <div class="faq-answer" data-i18n-html="faq2_a_html">
-              Yes. Combining hands-on <a href="#conectividade-ia">machine-tool retrofitting, M2M telemetry, and LPWAN / IoT networks</a>, we capture real-time signals from legacy equipment and integrate them directly into cloud storage and your corporate ERP.
+            <div class="si-form-row">
+              <div class="si-field">
+                <label for="si-name" data-i18n="form_lbl_name">Nome &amp; Cargo</label>
+                <input id="si-name" name="name" type="text" placeholder="Ex.: Diretor Industrial / CTO" data-i18n-ph="form_ph_name" required />
+              </div>
+              <div class="si-field">
+                <label for="si-org" data-i18n="form_lbl_org">Empresa</label>
+                <input id="si-org" name="org" type="text" placeholder="Organização ou planta" data-i18n-ph="form_ph_org" required />
+              </div>
             </div>
-          </details>
 
-          <details class="faq-item">
-            <summary class="faq-question">
-              <h3 class="faq-question__heading" data-i18n="faq3_q">How does SmartInovaT differ from traditional management consultancies and pure software agencies?</h3>
-              <span class="faq-chevron" aria-hidden="true">▾</span>
-            </summary>
-            <div class="faq-answer" data-i18n-html="faq3_a_html">
-              SmartInovaT is a next-generation firm built on <a href="#qualificacoes">over 30 years of verified industrial expertise</a> — including commissioning 850 t/month and 1,500 t/month plants, German molding lines, and 100% of Mercedes-Benz Trucks brake-drum machining — combined with in-house engineering demonstrated across our <a href="#portfolio">11 integrated web &amp; AI applications</a>.
+            <div class="si-field">
+              <label for="si-email" data-i18n="form_lbl_email">E-mail ou WhatsApp de Retorno</label>
+              <input id="si-email" name="email" type="text" placeholder="nome@empresa.com.br ou (DDD) 9XXXX-XXXX" data-i18n-ph="form_ph_email" required />
             </div>
-          </details>
 
-          <details class="faq-item">
-            <summary class="faq-question">
-              <h3 class="faq-question__heading" data-i18n="faq4_q">What concrete business deliverables do ISO 56002 and ISO 42001 governance provide?</h3>
-              <span class="faq-chevron" aria-hidden="true">▾</span>
-            </summary>
-            <div class="faq-answer" data-i18n-html="faq4_a_html">
-              In our <a href="#governanca">ISO 56002 &amp; ISO 42001 Governance</a> practice, ISO 56002 structures innovation into a continuous management system with clear metrics, while ISO 42001 establishes corporate policies, risk controls, and auditable traceability for responsible AI deployment.
+            <div class="si-field">
+              <label for="si-brief" data-i18n="form_lbl_brief">Contexto do Desafio</label>
+              <textarea id="si-brief" name="brief" placeholder="Conte brevemente o processo, gargalo ou sistema que deseja otimizar, simular ou desenvolver..." data-i18n-ph="form_ph_brief"></textarea>
             </div>
-          </details>
 
-          <details class="faq-item">
-            <summary class="faq-question">
-              <h3 class="faq-question__heading" data-i18n="faq5_q">Does SmartInovaT build custom web applications and AI agents for sectors beyond manufacturing?</h3>
-              <span class="faq-chevron" aria-hidden="true">▾</span>
-            </summary>
-            <div class="faq-answer" data-i18n-html="faq5_a_html">
-              Yes. Our <a href="#portfolio">11 proprietary applications</a> span process productivity, gamified corporate training, WhatsApp AI concierges, digital avatar video studios, real-time quantitative analytics, Keycloak federated portals, wellness, and vector audio rendering. Share your scenario in the <a href="#contato">Executive Contact Desk</a>.
+            <div class="si-contact-actions">
+              <button type="submit" class="si-btn si-btn--primary" id="si-submit-btn" style="width: 100%;">
+                <span id="si-submit-label" data-i18n="form_submit">Solicitar Diagnóstico Executivo</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <a href="https://wa.me/5585987875886?text=Ol%C3%A1%2C%20vim%20pelo%20site%20www.smartinovat.com%20e%20gostaria%20de%20falar%20com%20a%20engenharia%20da%20SmartInovaT." target="_blank" rel="noopener" class="si-btn si-btn--emerald">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color:#10B981;" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.998 4.486-10 10.004a9.97 9.97 0 0 0 1.491 5.263L2 22l4.888-1.448a9.978 9.978 0 0 0 5.14 1.417h.004c5.515 0 9.997-4.486 9.999-10.004A9.963 9.963 0 0 0 19.104 4.93 9.946 9.946 0 0 0 12.031 2zm5.826 14.122c-.245.691-1.425 1.321-1.988 1.406-.508.076-1.152.108-1.86-.117-.43-.136-.98-.319-1.686-.624-2.969-1.281-4.907-4.274-5.055-4.472-.148-.197-1.207-1.606-1.207-3.063 0-1.457.763-2.173 1.034-2.469.271-.296.591-.37.788-.37.197 0 .394.002.567.01.182.009.425-.069.665.508.246.593.837 2.049.911 2.197.074.148.123.321.025.518-.099.198-.148.321-.296.494-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.173.296.766 1.265 1.645 2.048 1.13 1.008 2.083 1.32 2.379 1.468.296.148.468.123.641-.074.173-.198.739-.864.936-1.16.197-.296.394-.247.665-.148.271.099 1.725.814 2.02.962.296.148.493.222.567.346.074.123.074.716-.171 1.407z"/></svg>
+                <span data-i18n="form_wa_btn">WhatsApp Direto</span>
+              </a>
             </div>
-          </details>
+
+            <div class="si-form-status" id="si-form-status" role="status" aria-live="polite"></div>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- 8. INSTITUTIONAL FOOTER -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand-card">
-          <div class="footer-brand-img-wrap">
-            <picture>
-              <source srcset="../assets/images/logo-smartinovat-convergencia.webp" type="image/webp" />
-              <img
-                src="../assets/images/logo-smartinovat-convergencia.jpg"
-                alt="SmartInovaT Enterprise Solutions institutional logo with spectral wave across brushed metallic beam"
-                loading="lazy"
-                decoding="async"
-                width="310"
-                height="174"
-              />
-            </picture>
-          </div>
-          <p class="footer-brand-desc" data-i18n="footer_desc">
-            Next-generation firm built on 30+ years of real industrial expertise: shop-floor data from the physical world to the logical world, proprietary AI software in production, and executive ISO governance.
+  <!-- =======================================================================
+       SENIOR MINIMAL FOOTER
+       ======================================================================= -->
+  <footer class="si-footer">
+    <div class="si-container">
+      <div class="si-footer__top">
+        <div>
+          <a href="#topo" class="si-brand" aria-label="SmartInovaT">
+            <img src="../assets/images/favicon-simbolo-192.png" srcset="../assets/images/favicon-simbolo-192.png 1x, ../assets/images/favicon-simbolo-512.png 2x" alt="Símbolo oficial SmartInovaT" class="si-brand__mark" width="38" height="38" />
+            <span class="si-brand__text">
+              <span class="si-brand__name">SmartInovaT</span>
+              <span class="si-brand__sub" data-i18n="ft_sub">Soluções Empresariais</span>
+            </span>
+          </a>
+          <p class="si-footer__desc" data-i18n="ft_desc">
+            Engenharia de IA Aplicada, Desenvolvimento de Sistemas Sob Medida e Simuladores de Otimização apoiados em +30 anos de expertise industrial real.
           </p>
         </div>
 
         <div>
-          <h3 class="footer-col__title" data-i18n="footer_col1">Executive Navigation</h3>
-          <ul class="footer-links">
-            <li><a href="#qualificacoes" data-i18n="f_link_qual">Credentials &amp; 30+ Yrs Expertise</a></li>
-            <li><a href="#portfolio" data-i18n="f_link_port">Live Portfolio (11 Integrated Demos)</a></li>
-            <li><a href="#eixos-acatech" data-i18n="f_link_axes">4 Solution Axes &amp; ACATECH</a></li>
-            <li><a href="#conectividade-ia" data-i18n="f_link_conn">IoT, CNC Retrofitting &amp; Vision AI</a></li>
-            <li><a href="#catalogo-dores" data-i18n="f_link_pain">Solutions by Operational Pain</a></li>
-            <li><a href="#arquitetura" data-i18n="f_link_arch">6-Layer Technology Stack</a></li>
-            <li><a href="#governanca" data-i18n="f_link_gov">ISO 56002 &amp; ISO 42001 Governance</a></li>
-            <li><a href="#faq" data-i18n="f_link_faq">Executive FAQ</a></li>
+          <h3 class="si-footer__col-title" data-i18n="ft_c1">Engenharia &amp; IA</h3>
+          <ul class="si-footer__links">
+            <li><a href="#pilares" data-i18n="ft_l1">01. Pilares Bento</a></li>
+            <li><a href="#simulador" data-i18n="ft_l2">02. Simulador ao Vivo</a></li>
+            <li><a href="#solucoes" data-i18n="ft_l3">03. 11+ Soluções Próprias</a></li>
+            <li><a href="#engenharia" data-i18n="ft_l4">04. Visão, Sistemas &amp; IoT</a></li>
           </ul>
         </div>
 
         <div>
-          <h3 class="footer-col__title" data-i18n="footer_col2">Interactive Demos</h3>
-          <ul class="footer-links">
-            <li><button type="button" data-open-portfolio="produthivia">ProduthivIA — Process Twin &amp; ROI</button></li>
-            <li><button type="button" data-open-portfolio="capacittai">CapacittAI — Corporate AI Training</button></li>
-            <li><button type="button" data-open-portfolio="presenthia">Presenthia — WhatsApp AI Concierge</button></li>
-            <li><button type="button" data-open-portfolio="eckkoai">Eckko AI — Digital Avatar Video Studio</button></li>
-            <li><button type="button" data-open-portfolio="strikeflow3">StrikeFlow3 — Real-Time Quant Engine</button></li>
-            <li><button type="button" data-open-portfolio="edumaxia">EduMaxia — Keycloak Federated Portal</button></li>
-            <li><a href="#portfolio" data-i18n="f_link_all_apps">Explore all 11 applications →</a></li>
+          <h3 class="si-footer__col-title" data-i18n="ft_c2">Arquitetura &amp; Normas</h3>
+          <ul class="si-footer__links">
+            <li><a href="#arquitetura" data-i18n="ft_l5">05. Diagnóstico &amp; Stack</a></li>
+            <li><a href="#governanca" data-i18n="ft_l6">06. ACATECH Maturity Index</a></li>
+            <li><a href="#governanca" data-i18n="ft_l7">ISO / IEC 42001 (IA)</a></li>
+            <li><a href="#governanca" data-i18n="ft_l8">ISO 56002 (Inovação)</a></li>
           </ul>
         </div>
 
         <div>
-          <h3 class="footer-col__title" data-i18n="footer_col3">Contact &amp; Global Reach</h3>
-          <ul class="footer-links">
-            <li><a href="#pomerode-heading" data-i18n="f_loc">R. Presidente Costa e Silva, 203 — Testo Rega, Pomerode — SC, Brazil</a></li>
-            <li><a href="#contato" data-i18n="f_contact_box">Executive Contact Desk</a></li>
-            <li><a href="../" data-i18n="f_alt_lang_link" data-alt-lang-href="true">Versão em Português (Brasil) ↗</a></li>
-            <li><button type="button" data-prefill-topic="Diagnóstico ACATECH" data-i18n="f_book_aca">Book ACATECH Assessment</button></li>
-            <li><button type="button" id="open-consent-settings" data-i18n="f_privacy_prefs">Privacy &amp; Cookie Preferences</button></li>
+          <h3 class="si-footer__col-title" data-i18n="ft_c3">Sede &amp; Contato</h3>
+          <ul class="si-footer__links">
+            <li><a href="#contato" data-i18n="ft_l9">07. Diagnóstico Executivo</a></li>
+            <li><a href="https://wa.me/5585987875886" target="_blank" rel="noopener" data-i18n="ft_l10">WhatsApp +55 85 98787 5886 ↗</a></li>
+            <li><span data-i18n="ft_l11">R. Pres. Costa e Silva, 203 — Testo Rega</span></li>
+            <li><span data-i18n="ft_l12">Pomerode — SC, Brasil</span></li>
+            <li><button type="button" class="si-footer-btn-link" id="si-open-privacy" data-i18n="ft_privacy">Preferências de Privacidade</button></li>
           </ul>
         </div>
       </div>
 
-      <div class="footer-bottom">
-        <span data-i18n="footer_copy">© 2026 SmartInovaT Enterprise Solutions • www.smartinovat.com • Pomerode — SC, Brazil.</span>
-        <div class="footer-norms">
-          <span class="norm-chip">ACATECH Maturity Index</span>
-          <span class="norm-chip">ISO 56002</span>
-          <span class="norm-chip">ISO 42001</span>
-          <span class="norm-chip">ISO 9001 &amp; 14000</span>
-          <span class="norm-chip">Industry 4.0</span>
+      <div class="si-footer__bottom">
+        <span data-i18n="ft_copy">© 2026 SmartInovaT Soluções Empresariais · www.smartinovat.com · Pomerode — SC, Brasil.</span>
+        <div class="si-footer__norms">
+          <span class="si-norm-pill">ACATECH</span>
+          <span class="si-norm-pill">ISO 42001</span>
+          <span class="si-norm-pill">ISO 56002</span>
+          <span class="si-norm-pill">11+ APPS LIVE</span>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- BOTTOM-LEFT PRIVACY CONSENT BANNER (GOOGLE CONSENT MODE V2 / GDPR / LGPD) -->
-  <aside class="consent-banner" id="cookie-consent-banner" aria-label="Privacy and cookie preferences">
-    <h3 class="consent-banner__title" data-i18n="consent_title">Privacy &amp; Analytics (GDPR / LGPD)</h3>
-    <p class="consent-banner__text" data-i18n="consent_text">
-      We use essential functional cookies and, with your permission, analytics and advertising measurement signals (Google Consent Mode v2) to enhance our executive platform.
+  <!-- Discreet Tactile Cookie Consent Banner (Google Consent Mode v2 / LGPD / GDPR) -->
+  <aside class="si-consent-banner" id="si-consent-banner" aria-label="Preferências de privacidade e cookies">
+    <h3 class="si-consent-banner__title" data-i18n="consent_title">Privacidade &amp; Métricas (LGPD / GDPR)</h3>
+    <p class="si-consent-banner__text" data-i18n="consent_text">
+      Utilizamos cookies essenciais e, mediante sua autorização, métricas analíticas (Google Consent Mode v2) para aprimorar a experiência executiva.
     </p>
-    <div class="consent-banner__actions">
-      <button type="button" class="consent-btn consent-btn--accept" id="consent-accept-btn" data-i18n="consent_accept">Accept All</button>
-      <button type="button" class="consent-btn consent-btn--essential" id="consent-essential-btn" data-i18n="consent_essential">Essential Only</button>
+    <div class="si-consent-banner__actions">
+      <button type="button" class="si-btn si-btn--cyan si-btn--sm" id="si-consent-accept" data-i18n="consent_accept">Aceitar Todos</button>
+      <button type="button" class="si-btn si-btn--ghost si-btn--sm" id="si-consent-essential" data-i18n="consent_essential">Apenas Essenciais</button>
     </div>
   </aside>
 
-  <!-- FIXED BOTTOM-RIGHT WHATSAPP BUTTON (+55 85 98787 5886) -->
+  <!-- Subtle Floating Bottom-Right Tactile WhatsApp Pill -->
   <a
-    href="https://wa.me/5585987875886?text=Hello%2C%20I%20visited%20www.smartinovat.com%20and%20would%20like%20to%20speak%20with%20SmartInovaT%20engineering."
-    class="whatsapp-float"
-    id="whatsapp-float-btn"
+    href="https://wa.me/5585987875886?text=Ol%C3%A1%2C%20vim%20pelo%20site%20www.smartinovat.com%20e%20gostaria%20de%20falar%20com%20a%20SmartInovaT."
+    class="si-wa-float"
+    id="si-wa-float"
     target="_blank"
     rel="noopener"
-    aria-label="Direct WhatsApp contact +55 85 98787 5886"
+    aria-label="WhatsApp +55 85 98787 5886"
   >
-    <span class="whatsapp-float__tooltip" role="tooltip" data-i18n="wa_tooltip">Direct WhatsApp • +55 85 98787 5886</span>
-    <svg class="whatsapp-float__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
       <path d="M12.031 2c-5.516 0-9.998 4.486-10 10.004a9.97 9.97 0 0 0 1.491 5.263L2 22l4.888-1.448a9.978 9.978 0 0 0 5.14 1.417h.004c5.515 0 9.997-4.486 9.999-10.004A9.963 9.963 0 0 0 19.104 4.93 9.946 9.946 0 0 0 12.031 2zm5.826 14.122c-.245.691-1.425 1.321-1.988 1.406-.508.076-1.152.108-1.86-.117-.43-.136-.98-.319-1.686-.624-2.969-1.281-4.907-4.274-5.055-4.472-.148-.197-1.207-1.606-1.207-3.063 0-1.457.763-2.173 1.034-2.469.271-.296.591-.37.788-.37.197 0 .394.002.567.01.182.009.425-.069.665.508.246.593.837 2.049.911 2.197.074.148.123.321.025.518-.099.198-.148.321-.296.494-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.173.296.766 1.265 1.645 2.048 1.13 1.008 2.083 1.32 2.379 1.468.296.148.468.123.641-.074.173-.198.739-.864.936-1.16.197-.296.394-.247.665-.148.271.099 1.725.814 2.02.962.296.148.493.222.567.346.074.123.074.716-.171 1.407z" />
     </svg>
+    <span class="si-wa-float__label" data-i18n="wa_float_lbl">WhatsApp</span>
   </a>
-
-  <!-- Integrated Modules -->
-  <script src="../assets/js/portfolio-viewer.js?v=20261218e"></script>
-  <script src="../assets/js/infographics.js?v=20261218b"></script>
-  <script src="../assets/js/main.js?v=20261218a"></script>
 </body>
 </html>
